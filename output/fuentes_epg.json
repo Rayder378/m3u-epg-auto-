@@ -2,18 +2,18 @@
   {
     "url": "https://worker-9dd4.onrender.com/guide.xml",
     "formato": "XML",
-    "estado": "XMLTV válido",
+    "estado": "fallo",
     "canales_encontrados": 0,
     "programas_nuevos": 0,
-    "error": ""
+    "error": "HTTP Error 503: Service Unavailable"
   },
   {
     "url": "https://worker-9dd4.onrender.com/guide.xml.gz",
     "formato": "GZIP",
-    "estado": "XMLTV válido",
+    "estado": "fallo",
     "canales_encontrados": 0,
     "programas_nuevos": 0,
-    "error": ""
+    "error": "HTTP Error 503: Service Unavailable"
   },
   {
     "url": "https://epg.kanya.io/us/guide.xml",
