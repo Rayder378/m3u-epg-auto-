@@ -96,7 +96,7 @@
     "feed_id": "",
     "coincidencia": "sí",
     "guias_catalogo": 81,
-    "programas_encontrados": 127
+    "programas_encontrados": 110
   },
   {
     "canal_lista": "BETHEL TV",
@@ -628,12 +628,12 @@
   },
   {
     "canal_lista": "GLOBAL",
-    "tvg_id": "",
-    "tvg_name": "",
-    "catalog_id": "",
-    "pais_catalogo": "",
+    "tvg_id": "GlobalTelevisionNetwork.ca",
+    "tvg_name": "Global Television Network",
+    "catalog_id": "GlobalTelevisionNetwork.ca",
+    "pais_catalogo": "CA",
     "feed_id": "",
-    "coincidencia": "sin ID",
+    "coincidencia": "sí",
     "guias_catalogo": 0,
     "programas_encontrados": 0
   },
@@ -767,7 +767,7 @@
     "feed_id": "",
     "coincidencia": "sí",
     "guias_catalogo": 0,
-    "programas_encontrados": 55
+    "programas_encontrados": 51
   },
   {
     "canal_lista": "Home & Health HD",
@@ -888,7 +888,7 @@
     "feed_id": "",
     "coincidencia": "sí",
     "guias_catalogo": 41,
-    "programas_encontrados": 49
+    "programas_encontrados": 51
   },
   {
     "canal_lista": "MEGA HD",

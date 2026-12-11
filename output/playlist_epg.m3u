@@ -113,7 +113,7 @@ http://38.210.3.64:8090/play/a0kq/index.m3u8
 http://38.210.3.64:8090/play/a0o0/index.m3u8
 #EXTINF:-1 tvg-id="France24.fr" tvg-name="France 24" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/France%2024.png",France 24
 http://38.210.3.64:8090/play/a0kj/index.m3u8
-#EXTINF:-1,GLOBAL
+#EXTINF:-1 tvg-id="GlobalTelevisionNetwork.ca" tvg-name="Global Television Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Global_Television_Network_Logo.svg/960px-Global_Television_Network_Logo.svg.png",GLOBAL
 http://38.210.3.64:8090/play/a0dc/index.m3u8
 #EXTINF:-1 tvg-id="GoldenEdge.mx" tvg-name="Golden Edge" tvg-logo="https://i.imgur.com/SlSbcp3.png",Golden Edge
 http://38.210.3.64:8090/play/a0co/index.m3u8
