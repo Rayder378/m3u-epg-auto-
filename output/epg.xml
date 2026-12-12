@@ -20,17 +20,17 @@
     <display-name>Telemundo</display-name>
     <icon src="https://www.mediamoves.com/wp-content/uploads/2012/11/Telemundo-logo-2012-e1358145354448.jpg" />
   </channel>
-  <programme start="20261211000000 +0000" stop="20261211003000 +0000" channel="BBCNews.uk">
+  <programme start="20261212000000 +0000" stop="20261212003000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20261211</date>
+    <date>20261212</date>
     <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
   </programme>
-  <programme start="20261211000000 +0000" stop="20261211044500 +0000" channel="BBCNews.uk">
+  <programme start="20261212000000 +0000" stop="20261212043000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <sub-title lang="en">BBC News</sub-title>
     <desc lang="en">no info available</desc>
-    <date>20261211</date>
+    <date>20261212</date>
     <category lang="en">no info available</category>
     <category lang="en">no info available</category>
     <icon src="https://images.pluto.tv/channels/65d92a8c8b24c80008e285c0/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
@@ -38,720 +38,58 @@
       <value>no rating</value>
     </rating>
   </programme>
-  <programme start="20261211003000 +0000" stop="20261211010000 +0000" channel="BBCNews.uk">
-    <title lang="en">Newscast</title>
-    <desc lang="en">Political coverage and analysis with the Brexitcast team.</desc>
-    <date>20261211</date>
-    <image>https://metadata-static.plex.tv/3/gracenote/31e0231267d1cd6321e895d742d163a4.jpg</image>
-  </programme>
-  <programme start="20261211010000 +0000" stop="20261211013000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20261211</date>
-    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
-  </programme>
-  <programme start="20261211013000 +0000" stop="20261211020000 +0000" channel="BBCNews.uk">
-    <title lang="en">The Interface</title>
-    <desc lang="en">"The Interface" dives into the stories, trends, apps, gadgets, algorithms and internet obsessions shaping how we live, work, think and connect.</desc>
-    <date>20261211</date>
-    <image>https://metadata-static.plex.tv/1/gracenote/10c9f142323c0a864f3b582b8151edce.jpg</image>
-  </programme>
-  <programme start="20261211020000 +0000" stop="20261211023000 +0000" channel="BBCNews.uk">
-    <title lang="en">Newsday</title>
-    <desc lang="en">International news from London and Singapore.</desc>
-    <date>20261211</date>
-    <image>https://metadata-static.plex.tv/c/gracenote/c11a08122acb03370979cc71b1be18e5.jpg</image>
-  </programme>
-  <programme start="20261211023000 +0000" stop="20261211024500 +0000" channel="BBCNews.uk">
-    <title lang="en">Business Today</title>
-    <desc lang="en">Bringing the relevant business news and up-to-date informed analysis from Singapore and around the world.</desc>
-    <date>20261211</date>
-    <image>https://metadata-static.plex.tv/3/gracenote/3818fed379e95d7216d8cecea10e42d7.jpg</image>
-  </programme>
-  <programme start="20261211024500 +0000" stop="20261211030000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC Sport</title>
-    <desc lang="en">Coverage, commentary highlights and more from the world's biggest sporting events.</desc>
-    <date>20261211</date>
-    <image>https://metadata-static.plex.tv/5/gracenote/5657e279cae714a2a5c75794f803ece4.jpg</image>
-  </programme>
-  <programme start="20261211030000 +0000" stop="20261211033000 +0000" channel="BBCNews.uk">
-    <title lang="en">Newsday</title>
-    <desc lang="en">International news from London and Singapore.</desc>
-    <date>20261211</date>
-    <image>https://metadata-static.plex.tv/c/gracenote/c11a08122acb03370979cc71b1be18e5.jpg</image>
-  </programme>
-  <programme start="20261211033000 +0000" stop="20261211034500 +0000" channel="BBCNews.uk">
-    <title lang="en">Business Today</title>
-    <desc lang="en">Bringing the relevant business news and up-to-date informed analysis from Singapore and around the world.</desc>
-    <date>20261211</date>
-    <image>https://metadata-static.plex.tv/3/gracenote/3818fed379e95d7216d8cecea10e42d7.jpg</image>
-  </programme>
-  <programme start="20261211034500 +0000" stop="20261211040000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC Sport</title>
-    <desc lang="en">Coverage, commentary highlights and more from the world's biggest sporting events.</desc>
-    <date>20261211</date>
-    <image>https://metadata-static.plex.tv/5/gracenote/5657e279cae714a2a5c75794f803ece4.jpg</image>
-  </programme>
-  <programme start="20261211040000 +0000" stop="20261211043000 +0000" channel="BBCNews.uk">
-    <title lang="en">Newsday</title>
-    <desc lang="en">International news from London and Singapore.</desc>
-    <date>20261211</date>
-    <image>https://metadata-static.plex.tv/c/gracenote/c11a08122acb03370979cc71b1be18e5.jpg</image>
-  </programme>
-  <programme start="20261211043000 +0000" stop="20261211044500 +0000" channel="BBCNews.uk">
-    <title lang="en">Business Today</title>
-    <desc lang="en">Bringing the relevant business news and up-to-date informed analysis from Singapore and around the world.</desc>
-    <date>20261211</date>
-    <image>https://metadata-static.plex.tv/3/gracenote/3818fed379e95d7216d8cecea10e42d7.jpg</image>
-  </programme>
-  <programme start="20261211044500 +0000" stop="20261211050000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC Sport</title>
-    <sub-title lang="en">BBC Sport</sub-title>
-    <desc lang="en">Coverage, commentary highlights and more from the world's biggest sporting events.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/68811c5163893d441e8b5126/tile_1754312957589.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211050000 +0000" stop="20261211053000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211053000 +0000" stop="20261211060000 +0000" channel="BBCNews.uk">
-    <title lang="en">Business Today</title>
-    <sub-title lang="en">Business Today</sub-title>
-    <desc lang="en">Bringing the latest business news and up-to-date informed analysis from London and around the world.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/662bddac1ed2fc00135c6ba9/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211060000 +0000" stop="20261211063000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211063000 +0000" stop="20261211065500 +0000" channel="BBCNews.uk">
-    <title lang="en">Business Today</title>
-    <sub-title lang="en">Business Today</sub-title>
-    <desc lang="en">Bringing the latest business news and up-to-date informed analysis from London and around the world.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/662bddac1ed2fc00135c6ba9/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211065500 +0000" stop="20261211070000 +0000" channel="BBCNews.uk">
-    <title lang="en">The Travel Show</title>
-    <sub-title lang="en">The Travel Show</sub-title>
-    <desc lang="en">Emeline Nsingi Nkosi continues her adventure in Gorongosa National Park, Mozambique; on her journey, she encounters the rangers with the job of protecting animals from poachers.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260e16305f0013e0f759/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211070000 +0000" stop="20261211073000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211073000 +0000" stop="20261211075500 +0000" channel="BBCNews.uk">
-    <title lang="en">Business Today</title>
-    <sub-title lang="en">Business Today</sub-title>
-    <desc lang="en">Bringing the latest business news and up-to-date informed analysis from London and around the world.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/662bddac1ed2fc00135c6ba9/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211075500 +0000" stop="20261211080000 +0000" channel="BBCNews.uk">
-    <title lang="en">The Travel Show</title>
-    <sub-title lang="en">The Travel Show</sub-title>
-    <desc lang="en">Exploring new destinations around the globe and uncovering hidden sides to some of the world's favorite holiday hotspots.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260e16305f0013e0f759/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211080000 +0000" stop="20261211083000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211083000 +0000" stop="20261211090000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211090000 +0000" stop="20261211093000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211093000 +0000" stop="20261211095500 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211095500 +0000" stop="20261211100000 +0000" channel="BBCNews.uk">
-    <title lang="en">The Travel Show</title>
-    <sub-title lang="en">The Travel Show</sub-title>
-    <desc lang="en">Exploring new destinations around the globe and uncovering hidden sides to some of the world's favorite holiday hotspots.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260e16305f0013e0f759/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211100000 +0000" stop="20261211103000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211103000 +0000" stop="20261211110000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211110000 +0000" stop="20261211113000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211113000 +0000" stop="20261211114500 +0000" channel="BBCNews.uk">
-    <title lang="en">Business Today</title>
-    <sub-title lang="en">Business Today</sub-title>
-    <desc lang="en">Bringing the latest business news and up-to-date informed analysis from London and around the world.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/662bddac1ed2fc00135c6ba9/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211114500 +0000" stop="20261211115500 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211115500 +0000" stop="20261211120000 +0000" channel="BBCNews.uk">
-    <title lang="en">The Travel Show</title>
-    <sub-title lang="en">The Travel Show</sub-title>
-    <desc lang="en">Exploring new destinations around the globe and uncovering hidden sides to some of the world's favorite holiday hotspots.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260e16305f0013e0f759/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211120000 +0000" stop="20261211123000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News Now</title>
-    <sub-title lang="en">BBC News Now</sub-title>
-    <desc lang="en">All the big stories, live as they happen, presented by Lucy Hockings.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260e16305f0013e0f803/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211123000 +0000" stop="20261211130000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News Now</title>
-    <sub-title lang="en">BBC News Now</sub-title>
-    <desc lang="en">All the big stories, live as they happen, presented by Lucy Hockings.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260e16305f0013e0f803/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211130000 +0000" stop="20261211133000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News Now</title>
-    <sub-title lang="en">BBC News Now</sub-title>
-    <desc lang="en">All the big stories, live as they happen, presented by Lucy Hockings.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260e16305f0013e0f803/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211133000 +0000" stop="20261211135500 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News Now</title>
-    <sub-title lang="en">BBC News Now</sub-title>
-    <desc lang="en">All the big stories, live as they happen, presented by Lucy Hockings.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260e16305f0013e0f803/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211135500 +0000" stop="20261211140000 +0000" channel="BBCNews.uk">
-    <title lang="en">The Travel Show</title>
-    <sub-title lang="en">The Travel Show</sub-title>
-    <desc lang="en">Exploring new destinations around the globe and uncovering hidden sides to some of the world's favorite holiday hotspots.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260e16305f0013e0f759/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211140000 +0000" stop="20261211143000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News Now</title>
-    <sub-title lang="en">BBC News Now</sub-title>
-    <desc lang="en">All the big stories, live as they happen, presented by Lucy Hockings.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260e16305f0013e0f803/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211143000 +0000" stop="20261211144500 +0000" channel="BBCNews.uk">
-    <title lang="en">Business Today USA</title>
-    <sub-title lang="en">Business Today USA</sub-title>
-    <desc lang="en">The latest business news and up-to-date informed analysis from New York and around the world.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/662bddad1ed2fc00135c6c31/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211144500 +0000" stop="20261211150000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News Now</title>
-    <sub-title lang="en">BBC News Now</sub-title>
-    <desc lang="en">All the big stories, live as they happen, presented by Lucy Hockings.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260e16305f0013e0f803/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211150000 +0000" stop="20261211153000 +0000" channel="BBCNews.uk">
-    <title lang="en">Verified Live</title>
-    <sub-title lang="en">Verified Live</sub-title>
-    <desc lang="en">Matthew Amroliwala presents all the latest global and UK news, live from London.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260e16305f0013e0f86d/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211153000 +0000" stop="20261211160000 +0000" channel="BBCNews.uk">
-    <title lang="en">Verified Live</title>
-    <sub-title lang="en">Verified Live</sub-title>
-    <desc lang="en">Matthew Amroliwala presents all the latest global and UK news, live from London.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260e16305f0013e0f86d/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211160000 +0000" stop="20261211163000 +0000" channel="BBCNews.uk">
-    <title lang="en">Verified Live</title>
-    <sub-title lang="en">Verified Live</sub-title>
-    <desc lang="en">Matthew Amroliwala presents all the latest global and UK news, live from London.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260e16305f0013e0f86d/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211163000 +0000" stop="20261211165500 +0000" channel="BBCNews.uk">
-    <title lang="en">Verified Live</title>
-    <sub-title lang="en">Verified Live</sub-title>
-    <desc lang="en">Matthew Amroliwala presents all the latest global and UK news, live from London.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260e16305f0013e0f86d/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211165500 +0000" stop="20261211170000 +0000" channel="BBCNews.uk">
-    <title lang="en">The Travel Show</title>
-    <sub-title lang="en">The Travel Show</sub-title>
-    <desc lang="en">Exploring new destinations around the globe and uncovering hidden sides to some of the world's favorite holiday hotspots.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260e16305f0013e0f759/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211170000 +0000" stop="20261211173000 +0000" channel="BBCNews.uk">
-    <title lang="en">Verified Live</title>
-    <sub-title lang="en">Verified Live</sub-title>
-    <desc lang="en">Matthew Amroliwala presents all the latest global and UK news, live from London.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260e16305f0013e0f86d/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211173000 +0000" stop="20261211180000 +0000" channel="BBCNews.uk">
-    <title lang="en">Focus on Africa</title>
-    <sub-title lang="en">Focus on Africa</sub-title>
-    <desc lang="en">The anchors deliver the latest stories and developments on a wide range of topics from all over Africa and around the world.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260f16305f0013e0f8b8/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211180000 +0000" stop="20261211183000 +0000" channel="BBCNews.uk">
-    <title lang="en">The World Today with Maryam Moshiri</title>
-    <sub-title lang="en">The World Today with Maryam Moshiri</sub-title>
-    <desc lang="en">Maryam Moshiri delivers the latest stories from around the world and interviews prominent figures to analyze various issues from multiple perspectives.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd261e16305f0013e11232/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211183000 +0000" stop="20261211190000 +0000" channel="BBCNews.uk">
-    <title lang="en">The World Today with Maryam Moshiri</title>
-    <sub-title lang="en">The World Today with Maryam Moshiri</sub-title>
-    <desc lang="en">Maryam Moshiri delivers the latest stories from around the world and interviews prominent figures to analyze various issues from multiple perspectives.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd261e16305f0013e11232/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211190000 +0000" stop="20261211193000 +0000" channel="BBCNews.uk">
-    <title lang="en">The World Today with Maryam Moshiri</title>
-    <sub-title lang="en">The World Today with Maryam Moshiri</sub-title>
-    <desc lang="en">Maryam Moshiri delivers the latest stories from around the world and interviews prominent figures to analyze various issues from multiple perspectives.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd261e16305f0013e11232/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211193000 +0000" stop="20261211195500 +0000" channel="BBCNews.uk">
-    <title lang="en">The World Today with Maryam Moshiri</title>
-    <sub-title lang="en">The World Today with Maryam Moshiri</sub-title>
-    <desc lang="en">Maryam Moshiri delivers the latest stories from around the world and interviews prominent figures to analyze various issues from multiple perspectives.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd261e16305f0013e11232/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211195500 +0000" stop="20261211200000 +0000" channel="BBCNews.uk">
-    <title lang="en">The Travel Show</title>
-    <sub-title lang="en">The Travel Show</sub-title>
-    <desc lang="en">Exploring new destinations around the globe and uncovering hidden sides to some of the world's favorite holiday hotspots.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260e16305f0013e0f759/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211200000 +0000" stop="20261211203000 +0000" channel="BBCNews.uk">
-    <title lang="en">The Context USA</title>
-    <sub-title lang="en">The Context USA</sub-title>
-    <desc lang="en">Experts from both sides of the Atlantic examine how US politics, policy and public sentiment shape domestic outcomes and influence global dynamics.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/686e92258eef10068fde794f/tile_1752076848540.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211203000 +0000" stop="20261211210000 +0000" channel="BBCNews.uk">
-    <title lang="en">The Context USA</title>
-    <sub-title lang="en">The Context USA</sub-title>
-    <desc lang="en">Experts from both sides of the Atlantic examine how US politics, policy and public sentiment shape domestic outcomes and influence global dynamics.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/686e92258eef10068fde794f/tile_1752076848540.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211210000 +0000" stop="20261211213000 +0000" channel="BBCNews.uk">
-    <title lang="en">The Context</title>
-    <sub-title lang="en">The Context</sub-title>
-    <desc lang="en">A regular panel of guests from across the political spectrum discuss the biggest international stories of the day.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/67e47ffec0cd0556402fda09/tile_1795562313706.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211213000 +0000" stop="20261211215500 +0000" channel="BBCNews.uk">
-    <title lang="en">The Context</title>
-    <sub-title lang="en">The Context</sub-title>
-    <desc lang="en">A regular panel of guests from across the political spectrum discuss the biggest international stories of the day.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/67e47ffec0cd0556402fda09/tile_1795562313706.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211215500 +0000" stop="20261211220000 +0000" channel="BBCNews.uk">
-    <title lang="en">The Travel Show</title>
-    <sub-title lang="en">The Travel Show</sub-title>
-    <desc lang="en">Exploring new destinations around the globe and uncovering hidden sides to some of the world's favorite holiday hotspots.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260e16305f0013e0f759/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211220000 +0000" stop="20261211223000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC World News America</title>
-    <sub-title lang="en">BBC World News America</sub-title>
-    <desc lang="en">The hosts shed light on political, economic and social issues in the United States and other notable events across the globe.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260f16305f0013e0f952/tile_1790796879885.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211223000 +0000" stop="20261211230000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211230000 +0000" stop="20261211233000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC World News America</title>
-    <sub-title lang="en">BBC World News America</sub-title>
-    <desc lang="en">The hosts shed light on political, economic and social issues in the United States and other notable events across the globe.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260f16305f0013e0f952/tile_1790796879885.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211233000 +0000" stop="20261211234500 +0000" channel="BBCNews.uk">
-    <title lang="en">The President's Path</title>
-    <sub-title lang="en">The President's Path</sub-title>
-    <desc lang="en">Caitriona Perry, Sumi Somaskanda and Katty Kay discuss the state of the 2024 US election and how they prepare for the election night.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/66e32530e087310013fe2485/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261211234500 +0000" stop="20261212000000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20261212000000 +0000" stop="20261212003000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
   <programme start="20261212003000 +0000" stop="20261212010000 +0000" channel="BBCNews.uk">
     <title lang="en">Tech Now</title>
-    <sub-title lang="en">Tech Now</sub-title>
     <desc lang="en">Exploring the innovation and technology shaping our lives; bringing you the inside track on global trends and advancements happening in the tech space, from AI and robotics to health, climate, transport and gaming.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/67cbb2cd75fa845700f076b3/tile_1747994977715.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
+    <date>20261212</date>
+    <image>https://metadata-static.plex.tv/5/gracenote/56f84dde048ccd6c6515ec5d686cdb4a.jpg</image>
   </programme>
   <programme start="20261212010000 +0000" stop="20261212013000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
+    <date>20261212</date>
+    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
   </programme>
   <programme start="20261212013000 +0000" stop="20261212020000 +0000" channel="BBCNews.uk">
     <title lang="en">China's Greatest Treasures</title>
     <sub-title lang="en">The Art of Ancient Music and Dance</sub-title>
     <desc lang="en">In this episode, Alastair explores some of the most iconic forms of ancient Chinese music and dance, he also discovers how they are celebrated and kept alive today.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/679a8fe1db474a001477a999/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
+    <date>20260704</date>
+    <category lang="en">History</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Bingeworthy</category>
+    <category lang="en">Explore</category>
+    <image>https://metadata-static.plex.tv/8/gracenote/81c45c1229fb8a3cb6977358b3fce7ef.jpg</image>
   </programme>
   <programme start="20261212020000 +0000" stop="20261212023000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
+    <date>20261212</date>
+    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
   </programme>
   <programme start="20261212023000 +0000" stop="20261212030000 +0000" channel="BBCNews.uk">
     <title lang="en">John Simpson: 60 Years at the BBC</title>
-    <sub-title lang="en">John Simpson: 60 Years at the BBC</sub-title>
-    <desc lang="en">John Simpson looks back at his extraordinary 60-year career at the BBC - reporting on the biggest global news stories of our times.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/6b173a91de814ee7f1e2ca42/tile_1796684533920.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
+    <sub-title lang="en">To Be Announced</sub-title>
+    <date>20261212</date>
+    <image>https://metadata-static.plex.tv/0/gracenote/0204fd56bbda8d8e42b7210f8aa18aef.jpg</image>
   </programme>
   <programme start="20261212030000 +0000" stop="20261212033000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
+    <date>20261212</date>
+    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
   </programme>
   <programme start="20261212033000 +0000" stop="20261212040000 +0000" channel="BBCNews.uk">
     <title lang="en">The Media Show</title>
-    <sub-title lang="en">The Media Show</sub-title>
     <desc lang="en">Journalists shed light on global affairs and analyze the ways media organizations present controversial topics and social issues.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65f527725c25f60013027145/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
+    <date>20261212</date>
+    <image>https://metadata-static.plex.tv/b/gracenote/b01e0eddd543acbb0177cdf624d640bc.jpg</image>
   </programme>
   <programme start="20261212040000 +0000" stop="20261212043000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
+    <date>20261212</date>
+    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
   </programme>
   <programme start="20261212043000 +0000" stop="20261212050000 +0000" channel="BBCNews.uk">
     <title lang="en">The Travel Show</title>
@@ -799,105 +137,530 @@
   </programme>
   <programme start="20261212063000 +0000" stop="20261212070000 +0000" channel="BBCNews.uk">
     <title lang="en">Tech Now</title>
+    <sub-title lang="en">Tech Now</sub-title>
     <desc lang="en">Alasdair Keane visits Schiphol Airport to see how self-driving vehicles are being trialled; Nick Kwek is at the Imperial War Museum in London to hear how survivor stories are brought to life.</desc>
-    <date>20251031</date>
-    <category lang="en">Documentary</category>
-    <category lang="en">Technology</category>
-    <category lang="en">Science</category>
-    <category lang="en">Entertainment</category>
-    <category lang="en">History + Science</category>
-    <image>https://metadata-static.plex.tv/7/gracenote/705eae959497186ffef9dfdc2fc7bc54.jpg</image>
-  </programme>
-  <programme start="20261212063000 +0000" stop="20261214233000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">no info available</desc>
-    <date>20261211</date>
-    <category lang="en">no info available</category>
-    <category lang="en">no info available</category>
-    <icon src="https://images.pluto.tv/channels/65d92a8c8b24c80008e285c0/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/67cbb2cd75fa845700f076b3/tile_1796987804627.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     <rating>
-      <value>no rating</value>
-    </rating>
-  </programme>
-  <programme start="20261212063000 +0000" stop="20261215233000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">no info available</desc>
-    <date>20261211</date>
-    <category lang="en">no info available</category>
-    <category lang="en">no info available</category>
-    <icon src="https://images.pluto.tv/channels/65d92a8c8b24c80008e285c0/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
-    <rating>
-      <value>no rating</value>
+      <value>Not Rated</value>
     </rating>
   </programme>
   <programme start="20261212070000 +0000" stop="20261212073000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20261212</date>
-    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
   </programme>
   <programme start="20261212073000 +0000" stop="20261212080000 +0000" channel="BBCNews.uk">
     <title lang="en">China's Greatest Treasures</title>
     <sub-title lang="en">The Art of Ancient Music and Dance</sub-title>
     <desc lang="en">In this episode, Alastair explores some of the most iconic forms of ancient Chinese music and dance, he also discovers how they are celebrated and kept alive today.</desc>
-    <date>20260704</date>
-    <category lang="en">History</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Bingeworthy</category>
-    <category lang="en">Explore</category>
-    <image>https://metadata-static.plex.tv/8/gracenote/81c45c1229fb8a3cb6977358b3fce7ef.jpg</image>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/679a8fe1db474a001477a999/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
   </programme>
   <programme start="20261212080000 +0000" stop="20261212083000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20261212</date>
-    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
   </programme>
   <programme start="20261212083000 +0000" stop="20261212090000 +0000" channel="BBCNews.uk">
     <title lang="en">Global Eye</title>
+    <sub-title lang="en">Global Eye</sub-title>
     <desc lang="en">Global reporters deliver in-depth, investigative coverage of major world events, uncovering crucial details in international news.</desc>
-    <date>20261212</date>
-    <image>https://metadata-static.plex.tv/3/gracenote/3e8394f10549dbf6bcdf81ec8ac3447d.jpg</image>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/68cc1093f1f80c8151537859/tile_1783548640555.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
   </programme>
   <programme start="20261212090000 +0000" stop="20261212100000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20261212</date>
-    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
   </programme>
   <programme start="20261212100000 +0000" stop="20261212103000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20261212</date>
-    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
   </programme>
   <programme start="20261212103000 +0000" stop="20261212110000 +0000" channel="BBCNews.uk">
     <title lang="en">Talking Business</title>
+    <sub-title lang="en">Talking Business</sub-title>
     <desc lang="en">The host sits down with experts to shed light on various issues from the business world and interviews them on the latest innovations in technology.</desc>
-    <date>20261212</date>
-    <image>https://metadata-static.plex.tv/5/gracenote/5cd168d729371271e3c4721f24b2ff1e.jpg</image>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260f16305f0013e0f99f/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
   </programme>
   <programme start="20261212110000 +0000" stop="20261212113000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20261212</date>
-    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
   </programme>
   <programme start="20261212113000 +0000" stop="20261212120000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20261212</date>
-    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
   </programme>
   <programme start="20261212120000 +0000" stop="20261212123000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20261212</date>
-    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
   </programme>
   <programme start="20261212123000 +0000" stop="20261212130000 +0000" channel="BBCNews.uk">
+    <title lang="en">Arts in Motion</title>
+    <sub-title lang="en">Toronto International Film Festival</sub-title>
+    <desc lang="en">Showcasing renowned cultural figures sharing their insights with the next generation through a series of masterclasses focused on various performing arts disciplines such as dance and music.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/669b28472fca06001399a56b/tile_1793596639626.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20261212130000 +0000" stop="20261212133000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20261212133000 +0000" stop="20261212140000 +0000" channel="BBCNews.uk">
+    <title lang="en">The Interview: Navi Pillay</title>
+    <sub-title lang="en">The Interview: Navi Pillay</sub-title>
+    <desc lang="en">Lucy Hockings speaks to Navi Pillay, winner of the 2026 Nobel Peace Prize.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/6b173a91de814ee7f1e2caaa/tile_1796717929464.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20261212140000 +0000" stop="20261212143000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20261212143000 +0000" stop="20261212150000 +0000" channel="BBCNews.uk">
+    <title lang="en">The Media Show</title>
+    <sub-title lang="en">The Media Show</sub-title>
+    <desc lang="en">Journalists shed light on global affairs and analyze the ways media organizations present controversial topics and social issues.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65f527725c25f60013027145/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20261212150000 +0000" stop="20261212153000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20261212153000 +0000" stop="20261212160000 +0000" channel="BBCNews.uk">
+    <title lang="en">John Simpson: 60 Years at the BBC</title>
+    <sub-title lang="en">John Simpson: 60 Years at the BBC</sub-title>
+    <desc lang="en">John Simpson looks back at his extraordinary 60-year career at the BBC - reporting on the biggest global news stories of our times.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/6b173a91de814ee7f1e2ca42/tile_1796684533920.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20261212160000 +0000" stop="20261212163000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20261212163000 +0000" stop="20261212170000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20261212170000 +0000" stop="20261212180000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20261212180000 +0000" stop="20261212183000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20261212183000 +0000" stop="20261212190000 +0000" channel="BBCNews.uk">
+    <title lang="en">Tech Now</title>
+    <sub-title lang="en">Tech Now</sub-title>
+    <desc lang="en">Alasdair Keane visits Schiphol Airport to see how self-driving vehicles are being trialled; Nick Kwek is at the Imperial War Museum in London to hear how survivor stories are brought to life.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/67cbb2cd75fa845700f076b3/tile_1796987804627.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20261212190000 +0000" stop="20261212193000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20261212193000 +0000" stop="20261212200000 +0000" channel="BBCNews.uk">
+    <title lang="en">The Travel Show</title>
+    <sub-title lang="en">Southern Wales: Heart Of Steel</sub-title>
+    <desc lang="en">Rob Bell visits Port Talbot and Pontypridd as they vie to become the UK's Town of Culture.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260e16305f0013e0f759/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20261212200000 +0000" stop="20261212203000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20261212203000 +0000" stop="20261212210000 +0000" channel="BBCNews.uk">
+    <title lang="en">The Interview: Navi Pillay</title>
+    <sub-title lang="en">The Interview: Navi Pillay</sub-title>
+    <desc lang="en">Lucy Hockings speaks to Navi Pillay, winner of the 2026 Nobel Peace Prize.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/6b173a91de814ee7f1e2caaa/tile_1796717929464.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20261212210000 +0000" stop="20261212220000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20261212220000 +0000" stop="20261212230000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20261212230000 +0000" stop="20261212233000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20261212233000 +0000" stop="20261213000000 +0000" channel="BBCNews.uk">
+    <title lang="en">Talking Business</title>
+    <sub-title lang="en">Talking Business</sub-title>
+    <desc lang="en">The host sits down with experts to shed light on various issues from the business world and interviews them on the latest innovations in technology.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260f16305f0013e0f99f/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20261213000000 +0000" stop="20261213003000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20261213003000 +0000" stop="20261213010000 +0000" channel="BBCNews.uk">
+    <title lang="en">Arts in Motion</title>
+    <sub-title lang="en">Toronto International Film Festival</sub-title>
+    <desc lang="en">Showcasing renowned cultural figures sharing their insights with the next generation through a series of masterclasses focused on various performing arts disciplines such as dance and music.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/669b28472fca06001399a56b/tile_1793596639626.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20261213010000 +0000" stop="20261213013000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20261213013000 +0000" stop="20261213020000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20261213020000 +0000" stop="20261213023000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20261213023000 +0000" stop="20261213030000 +0000" channel="BBCNews.uk">
+    <title lang="en">The Interview: Navi Pillay</title>
+    <sub-title lang="en">The Interview: Navi Pillay</sub-title>
+    <desc lang="en">Lucy Hockings speaks to Navi Pillay, winner of the 2026 Nobel Peace Prize.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/6b173a91de814ee7f1e2caaa/tile_1796717929464.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20261213030000 +0000" stop="20261213033000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20261213033000 +0000" stop="20261213040000 +0000" channel="BBCNews.uk">
+    <title lang="en">Global Eye</title>
+    <sub-title lang="en">Global Eye</sub-title>
+    <desc lang="en">Global reporters deliver in-depth, investigative coverage of major world events, uncovering crucial details in international news.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/68cc1093f1f80c8151537859/tile_1783548640555.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20261213040000 +0000" stop="20261213043000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20261213043000 +0000" stop="20261213050000 +0000" channel="BBCNews.uk">
+    <title lang="en">China's Greatest Treasures</title>
+    <sub-title lang="en">The Art of Ancient Music and Dance</sub-title>
+    <desc lang="en">In this episode, Alastair explores some of the most iconic forms of ancient Chinese music and dance, he also discovers how they are celebrated and kept alive today.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/679a8fe1db474a001477a999/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20261213050000 +0000" stop="20261213053000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20261213053000 +0000" stop="20261213060000 +0000" channel="BBCNews.uk">
+    <title lang="en">Talking Business</title>
+    <sub-title lang="en">Talking Business</sub-title>
+    <desc lang="en">The host sits down with experts to shed light on various issues from the business world and interviews them on the latest innovations in technology.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260f16305f0013e0f99f/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20261213060000 +0000" stop="20261213063000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20261213063000 +0000" stop="20261213070000 +0000" channel="BBCNews.uk">
+    <title lang="en">The Travel Show</title>
+    <sub-title lang="en">Southern Wales: Heart Of Steel</sub-title>
+    <desc lang="en">Rob Bell visits Port Talbot and Pontypridd as they vie to become the UK's Town of Culture.</desc>
+    <date>20261017</date>
+    <category lang="en">Travel</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Bingeworthy</category>
+    <category lang="en">Explore</category>
+    <image>https://metadata-static.plex.tv/1/gracenote/1d11ddac09af740237378d40c0aa02e7.jpg</image>
+  </programme>
+  <programme start="20261213063000 +0000" stop="20261215233000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">no info available</desc>
+    <date>20261212</date>
+    <category lang="en">no info available</category>
+    <category lang="en">no info available</category>
+    <icon src="https://images.pluto.tv/channels/65d92a8c8b24c80008e285c0/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
+    <rating>
+      <value>no rating</value>
+    </rating>
+  </programme>
+  <programme start="20261213063000 +0000" stop="20261216233000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">no info available</desc>
+    <date>20261212</date>
+    <category lang="en">no info available</category>
+    <category lang="en">no info available</category>
+    <icon src="https://images.pluto.tv/channels/65d92a8c8b24c80008e285c0/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
+    <rating>
+      <value>no rating</value>
+    </rating>
+  </programme>
+  <programme start="20261213070000 +0000" stop="20261213073000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <date>20261213</date>
+    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
+  </programme>
+  <programme start="20261213073000 +0000" stop="20261213080000 +0000" channel="BBCNews.uk">
     <title lang="en">Arts in Motion</title>
     <sub-title lang="en">Toronto International Film Festival</sub-title>
     <desc lang="en">Showcasing renowned cultural figures sharing their insights with the next generation through a series of masterclasses focused on various performing arts disciplines such as dance and music.</desc>
@@ -910,84 +673,66 @@
     <category lang="en">Explore</category>
     <image>https://metadata-static.plex.tv/f/gracenote/f50314634f18432f61d70d512af4f831.jpg</image>
   </programme>
-  <programme start="20261212130000 +0000" stop="20261212133000 +0000" channel="BBCNews.uk">
+  <programme start="20261213080000 +0000" stop="20261213083000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20261212</date>
+    <date>20261213</date>
     <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
   </programme>
-  <programme start="20261212133000 +0000" stop="20261212140000 +0000" channel="BBCNews.uk">
-    <title lang="en">The Interview: Navi Pillay</title>
-    <sub-title lang="en">To Be Announced</sub-title>
-    <date>20261212</date>
-    <image>https://metadata-static.plex.tv/2/gracenote/25c3aa052f18c4487d67949e59afb75e.jpg</image>
-  </programme>
-  <programme start="20261212140000 +0000" stop="20261212143000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20261212</date>
-    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
-  </programme>
-  <programme start="20261212143000 +0000" stop="20261212150000 +0000" channel="BBCNews.uk">
-    <title lang="en">The Media Show</title>
-    <desc lang="en">Journalists shed light on global affairs and analyze the ways media organizations present controversial topics and social issues.</desc>
-    <date>20261212</date>
-    <image>https://metadata-static.plex.tv/b/gracenote/b01e0eddd543acbb0177cdf624d640bc.jpg</image>
-  </programme>
-  <programme start="20261212150000 +0000" stop="20261212153000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20261212</date>
-    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
-  </programme>
-  <programme start="20261212153000 +0000" stop="20261212160000 +0000" channel="BBCNews.uk">
+  <programme start="20261213083000 +0000" stop="20261213090000 +0000" channel="BBCNews.uk">
     <title lang="en">John Simpson: 60 Years at the BBC</title>
     <sub-title lang="en">To Be Announced</sub-title>
-    <date>20261212</date>
+    <date>20261213</date>
     <image>https://metadata-static.plex.tv/0/gracenote/0204fd56bbda8d8e42b7210f8aa18aef.jpg</image>
   </programme>
-  <programme start="20261212160000 +0000" stop="20261212163000 +0000" channel="BBCNews.uk">
+  <programme start="20261213090000 +0000" stop="20261213100000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20261212</date>
+    <date>20261213</date>
     <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
   </programme>
-  <programme start="20261212163000 +0000" stop="20261212170000 +0000" channel="BBCNews.uk">
+  <programme start="20261213100000 +0000" stop="20261213103000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20261212</date>
+    <date>20261213</date>
     <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
   </programme>
-  <programme start="20261212170000 +0000" stop="20261212180000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20261212</date>
-    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
-  </programme>
-  <programme start="20261212180000 +0000" stop="20261212183000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20261212</date>
-    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
-  </programme>
-  <programme start="20261212183000 +0000" stop="20261212190000 +0000" channel="BBCNews.uk">
-    <title lang="en">Tech Now</title>
-    <desc lang="en">Alasdair Keane visits Schiphol Airport to see how self-driving vehicles are being trialled; Nick Kwek is at the Imperial War Museum in London to hear how survivor stories are brought to life.</desc>
-    <date>20251031</date>
+  <programme start="20261213103000 +0000" stop="20261213110000 +0000" channel="BBCNews.uk">
+    <title lang="en">Focus on Africa</title>
+    <sub-title lang="en">The Conversation</sub-title>
+    <desc lang="en">This week, Focus on Africa: The Conversation explores a shift in Africa's migration story, as diaspora Africans raised in the West return home, sharing personal experiences and perspectives.</desc>
+    <date>20260704</date>
     <category lang="en">Documentary</category>
-    <category lang="en">Technology</category>
-    <category lang="en">Science</category>
-    <category lang="en">Entertainment</category>
-    <category lang="en">History + Science</category>
-    <image>https://metadata-static.plex.tv/7/gracenote/705eae959497186ffef9dfdc2fc7bc54.jpg</image>
+    <category lang="en">Nature</category>
+    <category lang="en">Bingeworthy</category>
+    <category lang="en">Explore</category>
+    <image>https://metadata-static.plex.tv/d/gracenote/d056cf562de3e5d8112ea1f885bff352.jpg</image>
   </programme>
-  <programme start="20261212190000 +0000" stop="20261212193000 +0000" channel="BBCNews.uk">
+  <programme start="20261213110000 +0000" stop="20261213113000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20261212</date>
+    <date>20261213</date>
     <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
   </programme>
-  <programme start="20261212193000 +0000" stop="20261212200000 +0000" channel="BBCNews.uk">
+  <programme start="20261213113000 +0000" stop="20261213114500 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <date>20261213</date>
+    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
+  </programme>
+  <programme start="20261213114500 +0000" stop="20261213120000 +0000" channel="BBCNews.uk">
+    <title lang="en">The President's Path</title>
+    <desc lang="en">Caitriona Perry, Sumi Somaskanda and Katty Kay discuss the state of the 2024 US election and how they prepare for the election night.</desc>
+    <date>20261213</date>
+    <image>https://metadata-static.plex.tv/9/gracenote/9118d0891cbbb9bd1bb062e2180d5948.jpg</image>
+  </programme>
+  <programme start="20261213120000 +0000" stop="20261213123000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <date>20261213</date>
+    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
+  </programme>
+  <programme start="20261213123000 +0000" stop="20261213130000 +0000" channel="BBCNews.uk">
     <title lang="en">The Travel Show</title>
     <sub-title lang="en">Southern Wales: Heart Of Steel</sub-title>
     <desc lang="en">Rob Bell visits Port Talbot and Pontypridd as they vie to become the UK's Town of Culture.</desc>
@@ -998,215 +743,158 @@
     <category lang="en">Explore</category>
     <image>https://metadata-static.plex.tv/1/gracenote/1d11ddac09af740237378d40c0aa02e7.jpg</image>
   </programme>
-  <programme start="20261212200000 +0000" stop="20261212203000 +0000" channel="BBCNews.uk">
+  <programme start="20261213130000 +0000" stop="20261213133000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20261212</date>
+    <date>20261213</date>
     <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
   </programme>
-  <programme start="20261212203000 +0000" stop="20261212210000 +0000" channel="BBCNews.uk">
-    <title lang="en">The Interview: Navi Pillay</title>
-    <sub-title lang="en">To Be Announced</sub-title>
-    <date>20261212</date>
-    <image>https://metadata-static.plex.tv/2/gracenote/25c3aa052f18c4487d67949e59afb75e.jpg</image>
+  <programme start="20261213133000 +0000" stop="20261213140000 +0000" channel="BBCNews.uk">
+    <title lang="en">Tech Now</title>
+    <desc lang="en">Alasdair Keane visits Schiphol Airport to see how self-driving vehicles are being trialled; Nick Kwek is at the Imperial War Museum in London to hear how survivor stories are brought to life.</desc>
+    <date>20251031</date>
+    <category lang="en">Documentary</category>
+    <category lang="en">Technology</category>
+    <category lang="en">Science</category>
+    <category lang="en">Entertainment</category>
+    <category lang="en">History + Science</category>
+    <image>https://metadata-static.plex.tv/5/gracenote/56f84dde048ccd6c6515ec5d686cdb4a.jpg</image>
   </programme>
-  <programme start="20261212210000 +0000" stop="20261212220000 +0000" channel="BBCNews.uk">
+  <programme start="20261213140000 +0000" stop="20261213143000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20261212</date>
+    <date>20261213</date>
     <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
   </programme>
-  <programme start="20261212220000 +0000" stop="20261212230000 +0000" channel="BBCNews.uk">
+  <programme start="20261213143000 +0000" stop="20261213150000 +0000" channel="BBCNews.uk">
+    <title lang="en">China's Greatest Treasures</title>
+    <sub-title lang="en">The Art of Ancient Music and Dance</sub-title>
+    <desc lang="en">In this episode, Alastair explores some of the most iconic forms of ancient Chinese music and dance, he also discovers how they are celebrated and kept alive today.</desc>
+    <date>20260704</date>
+    <category lang="en">History</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Bingeworthy</category>
+    <category lang="en">Explore</category>
+    <image>https://metadata-static.plex.tv/8/gracenote/81c45c1229fb8a3cb6977358b3fce7ef.jpg</image>
+  </programme>
+  <programme start="20261213150000 +0000" stop="20261213153000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20261212</date>
+    <date>20261213</date>
     <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
   </programme>
-  <programme start="20261212230000 +0000" stop="20261212233000 +0000" channel="BBCNews.uk">
+  <programme start="20261213153000 +0000" stop="20261213160000 +0000" channel="BBCNews.uk">
+    <title lang="en">Global Eye</title>
+    <desc lang="en">Global reporters deliver in-depth, investigative coverage of major world events, uncovering crucial details in international news.</desc>
+    <date>20261213</date>
+    <image>https://metadata-static.plex.tv/3/gracenote/3e8394f10549dbf6bcdf81ec8ac3447d.jpg</image>
+  </programme>
+  <programme start="20261213160000 +0000" stop="20261213163000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20261212</date>
+    <date>20261213</date>
     <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
   </programme>
-  <programme start="20261212233000 +0000" stop="20261213000000 +0000" channel="BBCNews.uk">
+  <programme start="20261213163000 +0000" stop="20261213170000 +0000" channel="BBCNews.uk">
     <title lang="en">Talking Business</title>
     <desc lang="en">The host sits down with experts to shed light on various issues from the business world and interviews them on the latest innovations in technology.</desc>
-    <date>20261212</date>
+    <date>20261213</date>
     <image>https://metadata-static.plex.tv/5/gracenote/5cd168d729371271e3c4721f24b2ff1e.jpg</image>
   </programme>
-  <programme start="20261213000000 +0000" stop="20261216233000 +0000" channel="BBCNews.uk">
+  <programme start="20261213170000 +0000" stop="20261213180000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <date>20261213</date>
+    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
+  </programme>
+  <programme start="20261213180000 +0000" stop="20261213183000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <date>20261213</date>
+    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
+  </programme>
+  <programme start="20261213183000 +0000" stop="20261213190000 +0000" channel="BBCNews.uk">
+    <title lang="en">Focus on Africa</title>
+    <sub-title lang="en">The Conversation</sub-title>
+    <desc lang="en">This week, Focus on Africa: The Conversation explores a shift in Africa's migration story, as diaspora Africans raised in the West return home, sharing personal experiences and perspectives.</desc>
+    <date>20260704</date>
+    <category lang="en">Documentary</category>
+    <category lang="en">Nature</category>
+    <category lang="en">Bingeworthy</category>
+    <category lang="en">Explore</category>
+    <image>https://metadata-static.plex.tv/d/gracenote/d056cf562de3e5d8112ea1f885bff352.jpg</image>
+  </programme>
+  <programme start="20261213190000 +0000" stop="20261213193000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <date>20261213</date>
+    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
+  </programme>
+  <programme start="20261213193000 +0000" stop="20261213200000 +0000" channel="BBCNews.uk">
+    <title lang="en">Arts in Motion</title>
+    <sub-title lang="en">Toronto International Film Festival</sub-title>
+    <desc lang="en">Showcasing renowned cultural figures sharing their insights with the next generation through a series of masterclasses focused on various performing arts disciplines such as dance and music.</desc>
+    <date>20261212</date>
+    <category lang="en">Performing arts</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Educational</category>
+    <category lang="en">Bingeworthy</category>
+    <category lang="en">Food + Home + Culture</category>
+    <category lang="en">Explore</category>
+    <image>https://metadata-static.plex.tv/f/gracenote/f50314634f18432f61d70d512af4f831.jpg</image>
+  </programme>
+  <programme start="20261213200000 +0000" stop="20261213203000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <date>20261213</date>
+    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
+  </programme>
+  <programme start="20261213203000 +0000" stop="20261213210000 +0000" channel="BBCNews.uk">
+    <title lang="en">China's Greatest Treasures</title>
+    <sub-title lang="en">The Art of Ancient Music and Dance</sub-title>
+    <desc lang="en">In this episode, Alastair explores some of the most iconic forms of ancient Chinese music and dance, he also discovers how they are celebrated and kept alive today.</desc>
+    <date>20260704</date>
+    <category lang="en">History</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Bingeworthy</category>
+    <category lang="en">Explore</category>
+    <image>https://metadata-static.plex.tv/8/gracenote/81c45c1229fb8a3cb6977358b3fce7ef.jpg</image>
+  </programme>
+  <programme start="20261213210000 +0000" stop="20261213220000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <date>20261213</date>
+    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
+  </programme>
+  <programme start="20261213220000 +0000" stop="20261213230000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <date>20261213</date>
+    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
+  </programme>
+  <programme start="20261213230000 +0000" stop="20261213233000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <date>20261213</date>
+    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
+  </programme>
+  <programme start="20261213233000 +0000" stop="20261214000000 +0000" channel="BBCNews.uk">
+    <title lang="en">Global Eye</title>
+    <desc lang="en">Global reporters deliver in-depth, investigative coverage of major world events, uncovering crucial details in international news.</desc>
+    <date>20261213</date>
+    <image>https://metadata-static.plex.tv/3/gracenote/3e8394f10549dbf6bcdf81ec8ac3447d.jpg</image>
+  </programme>
+  <programme start="20261214000000 +0000" stop="20261217233000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <sub-title lang="en">BBC News</sub-title>
     <desc lang="en">no info available</desc>
-    <date>20261211</date>
+    <date>20261212</date>
     <category lang="en">no info available</category>
     <category lang="en">no info available</category>
     <icon src="https://images.pluto.tv/channels/65d92a8c8b24c80008e285c0/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
     <rating>
       <value>no rating</value>
     </rating>
-  </programme>
-  <programme start="20261211060400 +0000" stop="20261211070600 +0000" channel="History.si">
-    <title lang="en">The UnXplained</title>
-    <sub-title lang="en">Life Beyond Death</sub-title>
-    <desc lang="en">What happens after death has been a topic of discussion among religions and philosophies across the world as one of life's greatest mysteries, but instances of near-death experiences and other strange</desc>
-    <category lang="en">Documentary</category>
-    <episode-num system="xmltv_ns">0.5.0/1</episode-num>
-    <episode-num system="onscreen">S01E06</episode-num>
-  </programme>
-  <programme start="20261211070600 +0000" stop="20261211080500 +0000" channel="History.si">
-    <title lang="en">The UnXplained</title>
-    <sub-title lang="en">The Bermuda Triangle and Beyond</sub-title>
-    <desc lang="en">Examining various mysterious zones associated with supposed disappearances and other unearthly behavior to see if these forbidden areas share a connection.</desc>
-    <category lang="en">Documentary</category>
-    <episode-num system="xmltv_ns">2.24.0/1</episode-num>
-    <episode-num system="onscreen">S03E25</episode-num>
-  </programme>
-  <programme start="20261211080500 +0000" stop="20261211090100 +0000" channel="History.si">
-    <title lang="en">The UnXplained</title>
-    <sub-title lang="en">Secrets Of The Civil War</sub-title>
-    <desc lang="en">Exploring myths and legends from the American Civil War, including rumored lost treasures, battlefields said to be haunted by spirits, meddlesome secret societies and more.</desc>
-    <category lang="en">Documentary</category>
-    <episode-num system="xmltv_ns">9.11.0/1</episode-num>
-    <episode-num system="onscreen">S10E12</episode-num>
-  </programme>
-  <programme start="20261211090100 +0000" stop="20261211093000 +0000" channel="History.si">
-    <title lang="en">Paid Program</title>
-    <desc lang="en">Sponsored television programming.</desc>
-  </programme>
-  <programme start="20261211093000 +0000" stop="20261211100000 +0000" channel="History.si">
-    <title lang="en">Paid Program</title>
-    <desc lang="en">Sponsored television programming.</desc>
-  </programme>
-  <programme start="20261211100000 +0000" stop="20261211103000 +0000" channel="History.si">
-    <title lang="en">Paid Program</title>
-    <desc lang="en">Sponsored television programming.</desc>
-  </programme>
-  <programme start="20261211103000 +0000" stop="20261211110000 +0000" channel="History.si">
-    <title lang="en">Paid Program</title>
-    <desc lang="en">Sponsored television programming.</desc>
-  </programme>
-  <programme start="20261211110000 +0000" stop="20261211113000 +0000" channel="History.si">
-    <title lang="en">Amazing Facts</title>
-    <desc lang="en">World-renowned pastor Doug Batchelor presents interested viewers and members of his faithful congregation with a studious hour of spiritually relevant topics, including Bible prophecies, messages from</desc>
-    <category lang="en">Documentary</category>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20261211113000 +0000" stop="20261211120000 +0000" channel="History.si">
-    <title lang="en">David Jeremiah</title>
-    <desc lang="en">A message of hope from David Jeremiah of Turning Point.</desc>
-  </programme>
-  <programme start="20261211120000 +0000" stop="20261211130000 +0000" channel="History.si">
-    <title lang="en">The UnXplained Special Presentation</title>
-    <sub-title lang="en">Meteor Mysteries</sub-title>
-    <desc lang="en">Over the centuries, the night sky sparks wonder about existence and humanity's place in the universe. A quick flash and flaming tail mark a falling meteor.</desc>
-    <category lang="en">Documentary</category>
-    <episode-num system="xmltv_ns">1.11.0/1</episode-num>
-    <episode-num system="onscreen">S02E12</episode-num>
-  </programme>
-  <programme start="20261211130000 +0000" stop="20261211140000 +0000" channel="History.si">
-    <title lang="en">The UnXplained Special Presentation</title>
-    <sub-title lang="en">Powerful Objects</sub-title>
-    <desc lang="en">Over the centuries, there are certain objects of power that rise above all the rest.</desc>
-    <category lang="en">Documentary</category>
-    <episode-num system="xmltv_ns">1.12.0/1</episode-num>
-    <episode-num system="onscreen">S02E13</episode-num>
-  </programme>
-  <programme start="20261211140000 +0000" stop="20261211150000 +0000" channel="History.si">
-    <title lang="en">The UnXplained Special Presentation</title>
-    <sub-title lang="en">Lost Fortunes</sub-title>
-    <desc lang="en">There are countless stories about hidden jewels, confiscated coins and priceless artifacts that remain tantalizingly elusive and hidden from view.</desc>
-    <category lang="en">Documentary</category>
-    <episode-num system="xmltv_ns">1.15.0/1</episode-num>
-    <episode-num system="onscreen">S02E16</episode-num>
-  </programme>
-  <programme start="20261211150000 +0000" stop="20261211160000 +0000" channel="History.si">
-    <title lang="en">The UnXplained Special Presentation</title>
-    <sub-title lang="en">Signs of Alien Life</sub-title>
-    <desc lang="en">Interviews and analysis explore claimed UFO sightings, supposed structures on Mars and more held to be proof of the existence of aliens from outer space.</desc>
-    <category lang="en">Documentary</category>
-    <episode-num system="xmltv_ns">0.5.0/1</episode-num>
-    <episode-num system="onscreen">S01E06</episode-num>
-  </programme>
-  <programme start="20261211160000 +0000" stop="20261211170000 +0000" channel="History.si">
-    <title lang="en">The UnXplained Special Presentation</title>
-    <sub-title lang="en">Ritual Practices</sub-title>
-    <desc lang="en">Cultures all around the world participate in unique practices known as rituals often involving prayer, singing, dancing and sacred artifacts. While some are meant to unite a society or honor a certain</desc>
-    <category lang="en">Documentary</category>
-    <episode-num system="xmltv_ns">1.16.0/1</episode-num>
-    <episode-num system="onscreen">S02E17</episode-num>
-  </programme>
-  <programme start="20261211170000 +0000" stop="20261211180000 +0000" channel="History.si">
-    <title lang="en">The UnXplained Special Presentation</title>
-    <sub-title lang="en">Extraordinary Abilities</sub-title>
-    <desc lang="en">Examining historical and current claims surrounding humans with supposedly supernatural or magical abilities.</desc>
-    <category lang="en">Documentary</category>
-    <episode-num system="xmltv_ns">0.4.0/1</episode-num>
-    <episode-num system="onscreen">S01E05</episode-num>
-  </programme>
-  <programme start="20261211180000 +0000" stop="20261211190000 +0000" channel="History.si">
-    <title lang="en">The UnXplained Special Presentation</title>
-    <sub-title lang="en">Strange Forces of Nature</sub-title>
-    <desc lang="en">Exploring natural disasters and otherworldly catastrophes claimed to have ended past civilizations, including fish raining from the sky, endless darkness and more.</desc>
-    <category lang="en">Documentary</category>
-    <episode-num system="xmltv_ns">0.16.0/1</episode-num>
-    <episode-num system="onscreen">S01E17</episode-num>
-  </programme>
-  <programme start="20261211190000 +0000" stop="20261211200000 +0000" channel="History.si">
-    <title lang="en">The UnXplained Special Presentation</title>
-    <sub-title lang="en">Malevolent Curses</sub-title>
-    <desc lang="en">What does it mean when a certain location or mysterious object is referred to as "cursed"?</desc>
-    <category lang="en">Documentary</category>
-    <episode-num system="xmltv_ns">1.9.0/1</episode-num>
-    <episode-num system="onscreen">S02E10</episode-num>
-  </programme>
-  <programme start="20261211200000 +0000" stop="20261211210000 +0000" channel="History.si">
-    <title lang="en">The UnXplained Special Presentation</title>
-    <sub-title lang="en">Strange Experiments</sub-title>
-    <desc lang="en">The pursuit of knowledge and understanding is a lifelong endeavor as society moves forward. We continue to push boundaries, test new ideas and ask new questions about what's possible.</desc>
-    <category lang="en">Documentary</category>
-    <episode-num system="xmltv_ns">1.17.0/1</episode-num>
-    <episode-num system="onscreen">S02E18</episode-num>
-  </programme>
-  <programme start="20261211210000 +0000" stop="20261211220000 +0000" channel="History.si">
-    <title lang="en">The UnBelievable with Dan Aykroyd</title>
-    <desc lang="en">Dan Aykroyd explores the "Lake Michigan Triangle," a creepy doll island, the most haunted places in the United States, and more.</desc>
-  </programme>
-  <programme start="20261211220000 +0000" stop="20261211230000 +0000" channel="History.si">
-    <title lang="en">The UnBelievable with Dan Aykroyd</title>
-    <desc lang="en">When the world throws a bizarre problem your way... sometimes the solution is even more ridiculous. From a coastal cleanup plan that ends with an earth-shaking surprise, to a fugitive's fiery fix for</desc>
-  </programme>
-  <programme start="20261211230000 +0000" stop="20261212000000 +0000" channel="History.si">
-    <title lang="en">The UnBelievable with Dan Aykroyd</title>
-    <desc lang="en">From a doctor who swallowed Yellow Fever vomit to prove a theory, to another who stitched together a two-headed dog, history's boldest experiments reveal just how far some minds will go.</desc>
-  </programme>
-  <programme start="20261212000000 +0000" stop="20261212010000 +0000" channel="History.si">
-    <title lang="en">The UnBelievable with Dan Aykroyd</title>
-    <desc lang="en">Exploring strange mysteries of the body, including a headless chicken, a planet where it rains molten glass and a petrifying lake.</desc>
-  </programme>
-  <programme start="20261212010000 +0000" stop="20261212020000 +0000" channel="History.si">
-    <title lang="en">The UnBelievable with Dan Aykroyd</title>
-    <desc lang="en">Appearances can be deceiving; like a trusted surgeon with a hidden secret or a quiet American neighborhood concealing the unimaginable; these are the shocking true stories that prove nothing is ever q</desc>
-  </programme>
-  <programme start="20261212020000 +0000" stop="20261212030300 +0000" channel="History.si">
-    <title lang="en">The UnBelievable with Dan Aykroyd</title>
-    <desc lang="en">Actor Dan Aykroyd hosts explorations of unbelievable inventions, creatures and more.</desc>
-  </programme>
-  <programme start="20261212030300 +0000" stop="20261212040500 +0000" channel="History.si">
-    <title lang="en">Mysteries from Above</title>
-    <sub-title lang="en">Just Plain Bizarre</sub-title>
-    <desc lang="en">With the help of drone technology and satellite imagery, enthusiasts search the world for historical and contemporary landmarks in hopes of revealing long lost secrets and facts buried over time in so</desc>
-    <category lang="en">Documentary</category>
-    <episode-num system="xmltv_ns">4.9.0/1</episode-num>
-    <episode-num system="onscreen">S05E10</episode-num>
-  </programme>
-  <programme start="20261212040500 +0000" stop="20261212050300 +0000" channel="History.si">
-    <title lang="en">The UnBelievable with Dan Aykroyd</title>
-    <desc lang="en">Host Dan Aykroyd explores tales of ridiculous crimes, including the theft of renowned physicist Albert Einstein's brain, a phony Santa Claus and his haul of stolen cash, the high price of litter charg</desc>
-  </programme>
-  <programme start="20261212050300 +0000" stop="20261212060500 +0000" channel="History.si">
-    <title lang="en">The UnBelievable with Dan Aykroyd</title>
-    <desc lang="en">Actor Dan Aykroyd hosts explorations of unbelievable inventions, creatures and more.</desc>
   </programme>
   <programme start="20261212060500 +0000" stop="20261212070600 +0000" channel="History.si">
     <title lang="en">Mysteries from Above</title>
@@ -1376,300 +1064,187 @@
     <episode-num system="xmltv_ns">0.15.0/1</episode-num>
     <episode-num system="onscreen">S01E16</episode-num>
   </programme>
-  <programme start="20261210235736 +0000" stop="20261211005546 +0000" channel="LoveNature.ca">
-    <title lang="en">Africa's Wild Horizons</title>
-    <sub-title lang="en">Africa's Great Oasis - The Okavango</sub-title>
-    <desc lang="en">Experience a lush, beautiful, and life-giving delta in the Kalahari Desert.</desc>
-    <date>20160326</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
-    <episode-num system="onscreen">S01E03</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>https://image.tmdb.org/t/p/original/yb9IOu3Okce3VtzaeOeA7ITiKPQ.jpg</image>
+  <programme start="20261213070600 +0000" stop="20261213080500 +0000" channel="History.si">
+    <title lang="en">The UnXplained</title>
+    <sub-title lang="en">Outrageous Robberies</sub-title>
+    <desc lang="en">Experts and researchers delve into the criminal mind in the hopes of learning more about the motives that drive them to commit daring robberies, which often require them to face dangers from their own</desc>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">1.17.0/1</episode-num>
+    <episode-num system="onscreen">S02E18</episode-num>
   </programme>
-  <programme start="20261211005546 +0000" stop="20261211015732 +0000" channel="LoveNature.ca">
-    <title lang="en">Survival of the Beast</title>
-    <sub-title lang="en">Leopard</sub-title>
-    <desc lang="en">Slink across the Sri Lankan jungle with the leopard, who is a camouflage master.</desc>
-    <date>20250607</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.5.0/1</episode-num>
-    <episode-num system="onscreen">S01E06</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>http://d190bhqtoid3b.cloudfront.net/Images/S3/LNENG/HF_A01059155.jpg</image>
+  <programme start="20261213080500 +0000" stop="20261213090100 +0000" channel="History.si">
+    <title lang="en">The UnXplained</title>
+    <sub-title lang="en">Mysteries of Ancient Africa</sub-title>
+    <desc lang="en">Africa is the birthplace of humanity and remains one of the most mysterious continents on Earth. From lost cities buried beneath shifting sands, to abandoned ruins steeped in fascinating folklore, to</desc>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">7.3.0/1</episode-num>
+    <episode-num system="onscreen">S08E04</episode-num>
   </programme>
-  <programme start="20261211015732 +0000" stop="20261211025721 +0000" channel="LoveNature.ca">
-    <title lang="en">Brazil Untamed</title>
-    <sub-title lang="en">Jaguar Den</sub-title>
-    <desc lang="en">See a young jaguar test his hunting skills on a surprisingly powerful caiman.</desc>
-    <date>20160507</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
-    <episode-num system="onscreen">S01E04</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>https://image.tmdb.org/t/p/original/jMqsB3OIpMwVJilZHGX6wtIqTJz.jpg</image>
+  <programme start="20261213090100 +0000" stop="20261213110000 +0000" channel="History.si">
+    <title lang="en">CSN Mint</title>
+    <desc lang="en">Learn about the wonderful world of Coin Collecting.</desc>
   </programme>
-  <programme start="20261211025721 +0000" stop="20261211035711 +0000" channel="LoveNature.ca">
-    <title lang="en">Brazil Untamed</title>
-    <sub-title lang="en">Cat Country</sub-title>
-    <desc lang="en">See how scientists track elusive ocelots, which are coming back to the Pantanal.</desc>
-    <date>20160514</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.4.0/1</episode-num>
-    <episode-num system="onscreen">S01E05</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>https://image.tmdb.org/t/p/original/fJAYikk5YTAWiI84Abw5CFV61rb.jpg</image>
+  <programme start="20261213110000 +0000" stop="20261213120000 +0000" channel="History.si">
+    <title lang="en">CSN Mint</title>
+    <desc lang="en">Learn about the wonderful world of Coin Collecting.</desc>
   </programme>
-  <programme start="20261211035711 +0000" stop="20261211045702 +0000" channel="LoveNature.ca">
-    <title lang="en">Africa's Hunters</title>
-    <sub-title lang="en">The Hungry Leopard</sub-title>
-    <desc lang="en">An older leopard struggles to survive a pride of scavenging lions.</desc>
-    <date>20170330</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>https://image.tmdb.org/t/p/original/4tQQ1uv3HKA0pYXyaQX7AhfZHyK.jpg</image>
+  <programme start="20261213120000 +0000" stop="20261213130000 +0000" channel="History.si">
+    <title lang="en">The Food That Built America</title>
+    <sub-title lang="en">Asian Food Invasion</sub-title>
+    <desc lang="en">Exploring the introduction of Asian food to the U.S. market from its earliest beginnings with a down-on-his-luck Japanese immigrant, a Chinese immigrant and her son, and more.</desc>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">5.8.0/1</episode-num>
+    <episode-num system="onscreen">S06E09</episode-num>
   </programme>
-  <programme start="20261211045702 +0000" stop="20261211055652 +0000" channel="LoveNature.ca">
-    <title lang="en">Africa's Hunters</title>
-    <sub-title lang="en">A Leopard's Last Stand</sub-title>
-    <desc lang="en">An older leopard faces her most serious challenge: a younger, healthier rival.</desc>
-    <date>20170406</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
-    <episode-num system="onscreen">S01E02</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>https://image.tmdb.org/t/p/original/3fztDAEKjWwGCTXe8EEwGUchfoQ.jpg</image>
+  <programme start="20261213130000 +0000" stop="20261213140000 +0000" channel="History.si">
+    <title lang="en">The Food That Built America</title>
+    <sub-title lang="en">The Chocolate Rush</sub-title>
+    <desc lang="en">A drop in the price of sugar after World War I interrupts Milton Hershey's chocolate industry dominance as newfound competitors are established, such as HB Reese and another savvy marketer who produce</desc>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">1.1.0/1</episode-num>
+    <episode-num system="onscreen">S02E02</episode-num>
   </programme>
-  <programme start="20261211055652 +0000" stop="20261211070043 +0000" channel="LoveNature.ca">
-    <title lang="en">Africa's Hunters</title>
-    <sub-title lang="en">Bound By Blood</sub-title>
-    <desc lang="en">Dry season in Zambia means new life for lions along the Luangwa River.</desc>
-    <date>20170413</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
-    <episode-num system="onscreen">S01E03</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>https://image.tmdb.org/t/p/original/3qUJGyfCR7jIZb7dO55wBXSDY4w.jpg</image>
+  <programme start="20261213140000 +0000" stop="20261213150000 +0000" channel="History.si">
+    <title lang="en">The Food That Built America</title>
+    <sub-title lang="en">Penny Candy Craze</sub-title>
+    <desc lang="en">The early 1900s sees the emergence of two titans of candy confections, the first penny candy, the Tootie Roll, and an experimental treat based on medicinal hard candies in a fun-sized multipack, Tropi</desc>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">4.5.0/1</episode-num>
+    <episode-num system="onscreen">S05E06</episode-num>
   </programme>
-  <programme start="20261211070043 +0000" stop="20261211080456 +0000" channel="LoveNature.ca">
-    <title lang="en">The Secret Life of the Hermit Crab</title>
-    <desc lang="en">The Secret Life of the Hermit Crab chronicles the journey of a small community of Hermit crabs in Guadeloupe.</desc>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>http://d190bhqtoid3b.cloudfront.net/Images/S3/LNENG/HF_A01054820.jpg</image>
+  <programme start="20261213150000 +0000" stop="20261213160000 +0000" channel="History.si">
+    <title lang="en">The Food That Built America</title>
+    <sub-title lang="en">Movie Theater Munchies</sub-title>
+    <desc lang="en">Exploring the origins of some of the world's most famous movie theater snacks.</desc>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">5.1.0/1</episode-num>
+    <episode-num system="onscreen">S06E02</episode-num>
   </programme>
-  <programme start="20261211080456 +0000" stop="20261211090308 +0000" channel="LoveNature.ca">
-    <title lang="en">Africa's Hidden Kingdoms</title>
-    <sub-title lang="en">The Drakensberg: Barrier of Spears</sub-title>
-    <desc lang="en">Life is no easy feat on a mountain range whose beauty is matched by its danger.</desc>
-    <date>20150510</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>https://m.media-amazon.com/images/M/MV5BMzI0YjMzMTctMmMwNS00YmMwLTkyNTktOTRlM2ZkZDA4YmUzXkEyXkFqcGc@._V1_.jpg</image>
+  <programme start="20261213160000 +0000" stop="20261213170000 +0000" channel="History.si">
+    <title lang="en">The Food That Built America</title>
+    <sub-title lang="en">Holiday Treats</sub-title>
+    <desc lang="en">Examining the early pioneers whose candies eventually became holiday powerhouses.</desc>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">3.1.0/1</episode-num>
+    <episode-num system="onscreen">S04E02</episode-num>
   </programme>
-  <programme start="20261211090308 +0000" stop="20261211100123 +0000" channel="LoveNature.ca">
-    <title lang="en">Surviving the Serengeti</title>
-    <desc lang="en">Watch seasonal rains push an epic animal migration into Serengeti National Park.</desc>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>http://d190bhqtoid3b.cloudfront.net/Images/S3/LNENG/HF_A01054943.jpg</image>
+  <programme start="20261213170000 +0000" stop="20261213180000 +0000" channel="History.si">
+    <title lang="en">American Pickers</title>
+    <sub-title lang="en">Something Weird Here</sub-title>
+    <desc lang="en">Mike and Frank make a trip to visit the state of North Carolina, where they try to make sure they are the first in line to search through an assortment of peculiar and unique sideshow and circus memor</desc>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <episode-num system="xmltv_ns">16.5.0/1</episode-num>
+    <episode-num system="onscreen">S17E06</episode-num>
   </programme>
-  <programme start="20261211100123 +0000" stop="20261211110000 +0000" channel="LoveNature.ca">
-    <title lang="en">Guardians Of The Wild</title>
-    <sub-title lang="en">Predators Uncovered</sub-title>
-    <desc lang="en">Learn what studying carnivores can tell scientists about the valley’s ecosystem.</desc>
-    <date>20180419</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
-    <episode-num system="onscreen">S01E03</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>https://image.tmdb.org/t/p/original/o9nzVqTcp5Wq5kGNUubQ1aO7gLu.jpg</image>
+  <programme start="20261213180000 +0000" stop="20261213190000 +0000" channel="History.si">
+    <title lang="en">American Pickers</title>
+    <sub-title lang="en">A Bronx Tale</sub-title>
+    <desc lang="en">The guys deal with two impressive picks from the east and west coasts, a boatyard in New York and an unaltered, 40-year-old man cave in Oregon.</desc>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <episode-num system="xmltv_ns">20.6.0/1</episode-num>
+    <episode-num system="onscreen">S21E07</episode-num>
   </programme>
-  <programme start="20261211110000 +0000" stop="20261211115839 +0000" channel="LoveNature.ca">
-    <title lang="en">Africa's Hidden Kingdoms</title>
-    <sub-title lang="en">Gardens in the Clouds</sub-title>
-    <desc lang="en">Indigenous forests provide sanctuary for life while opening a door to the past.</desc>
-    <date>20150518</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
-    <episode-num system="onscreen">S01E02</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>https://metadata-static.plex.tv/a/gracenote/a11f549bd4eb1be7e4fc36703343cb3a.jpg</image>
+  <programme start="20261213190000 +0000" stop="20261213200000 +0000" channel="History.si">
+    <title lang="en">American Pickers</title>
+    <sub-title lang="en">The Jersey Jaguar</sub-title>
+    <desc lang="en">Mike and Frank find a 1967 Jaguar inside a garage in New Jersey and visit a general store that boasts a special connection to a certain president.</desc>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <episode-num system="xmltv_ns">17.9.0/1</episode-num>
+    <episode-num system="onscreen">S18E10</episode-num>
   </programme>
-  <programme start="20261211115839 +0000" stop="20261211125720 +0000" channel="LoveNature.ca">
-    <title lang="en">Africa's Hidden Kingdoms</title>
-    <sub-title lang="en">The Sandveld: Land of Contrasts</sub-title>
-    <desc lang="en">Life on this harsh coastline is a fragile interplay between land and ocean.</desc>
-    <date>20150525</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
-    <episode-num system="onscreen">S01E03</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>https://metadata-static.plex.tv/c/gracenote/c9ca9859a93bf831b28ea5605a0ef669.jpg</image>
+  <programme start="20261213200000 +0000" stop="20261213210000 +0000" channel="History.si">
+    <title lang="en">American Pickers</title>
+    <sub-title lang="en">The $90,000 Question</sub-title>
+    <desc lang="en">When they uncover what they believe to be one of the rarest motorcycles in the world, Mike and Frank find themselves hard-pressed to come up with more cash, as they desperately attempt to finalize ter</desc>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <episode-num system="xmltv_ns">16.0.0/1</episode-num>
+    <episode-num system="onscreen">S17E01</episode-num>
   </programme>
-  <programme start="20261211125720 +0000" stop="20261211135911 +0000" channel="LoveNature.ca">
-    <title lang="en">My Best Friend's an Animal</title>
-    <sub-title lang="en">Spud, Digger, and Tommy</sub-title>
-    <desc lang="en">Cozy up to Tasmanian devils, play football with a bull, and meet a healing owl.</desc>
-    <date>20240302</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
-    <episode-num system="onscreen">S01E03</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>https://image.tmdb.org/t/p/original/zmE7bHgu2AdtroNb1ITBhxIhLed.jpg</image>
+  <programme start="20261213210000 +0000" stop="20261213220000 +0000" channel="History.si">
+    <title lang="en">American Pickers</title>
+    <sub-title lang="en">Wolfemen vs The Automatons</sub-title>
+    <desc lang="en">The Wolfe brothers visit a coin-op, private arcade in a former poultry barn; Mike and Robbie visit a huge hanger full of rare games and carnival relics.</desc>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <episode-num system="xmltv_ns">25.1.0/1</episode-num>
+    <episode-num system="onscreen">S26E02</episode-num>
   </programme>
-  <programme start="20261211135911 +0000" stop="20261211150102 +0000" channel="LoveNature.ca">
-    <title lang="en">My Best Friend's an Animal</title>
-    <sub-title lang="en">Toto, Banksi, and Lucy</sub-title>
-    <desc lang="en">Get acquainted with a bat’s human surrogate mom and learn to speak baboon.</desc>
-    <date>20240309</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
-    <episode-num system="onscreen">S01E04</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>https://image.tmdb.org/t/p/original/vdwaytoEUXJdfI1Pl3gfNJzVIBi.jpg</image>
+  <programme start="20261213220000 +0000" stop="20261213230000 +0000" channel="History.si">
+    <title lang="en">American Pickers</title>
+    <sub-title lang="en">Full Speedo Ahead</sub-title>
+    <desc lang="en">The guys meet a man with a unique nickname who hasn't discarded of anything since the 1950s, and Mike and Frank are taken slightly aback by his choice in underwear.</desc>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <episode-num system="xmltv_ns">13.46.0/1</episode-num>
+    <episode-num system="onscreen">S14E47</episode-num>
   </programme>
-  <programme start="20261211150102 +0000" stop="20261211160334 +0000" channel="LoveNature.ca">
-    <title lang="en">Land Of Primates</title>
-    <sub-title lang="en">Lemurs of Anja Mountain</sub-title>
-    <desc lang="en">Ring-tailed lemurs live their best life in Anja Reserve, Madagascar.</desc>
-    <date>20160616</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>http://d190bhqtoid3b.cloudfront.net/Images/S3/LNENG/HF_A01058716.jpg</image>
+  <programme start="20261213230000 +0000" stop="20261214000000 +0000" channel="History.si">
+    <title lang="en">American Pickers</title>
+    <sub-title lang="en">Picking Against Time</sub-title>
+    <desc lang="en">Mike looks for a Porsche in Sout Carolina while Rob and Jersey visit a motel collection.</desc>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <episode-num system="xmltv_ns">24.3.0/1</episode-num>
+    <episode-num system="onscreen">S25E04</episode-num>
   </programme>
-  <programme start="20261211160334 +0000" stop="20261211170409 +0000" channel="LoveNature.ca">
-    <title lang="en">Arctic Secrets</title>
-    <sub-title lang="en">Devon Island - Land of Ice</sub-title>
-    <desc lang="en">Polar bears and seals engage in a deadly struggle on a remote island.</desc>
-    <date>20161127</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
-    <episode-num system="onscreen">S01E02</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>https://image.tmdb.org/t/p/original/vX3YqiIANSkaSaYRmycpqoywnaX.jpg</image>
+  <programme start="20261214000000 +0000" stop="20261214010000 +0000" channel="History.si">
+    <title lang="en">American Pickers</title>
+    <sub-title lang="en">Big Bucks Bubbles</sub-title>
+    <desc lang="en">Mike goes back to Rick's Michigan spot for a t-shirt and futuristic bubble car; Robbie and Jersey look through a late collector's sprawling workshop.</desc>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <episode-num system="xmltv_ns">10.6.0/1</episode-num>
+    <episode-num system="onscreen">S11E07</episode-num>
   </programme>
-  <programme start="20261211170409 +0000" stop="20261211180625 +0000" channel="LoveNature.ca">
-    <title lang="en">Survival of the Beast</title>
-    <sub-title lang="en">Chimpanzee</sub-title>
-    <desc lang="en">Trail chimpanzees through the Rwandan forest and pick up tips on jungle dining.</desc>
-    <date>20250524</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
-    <episode-num system="onscreen">S01E04</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>http://d190bhqtoid3b.cloudfront.net/Images/S3/LNENG/HF_A01059153.jpg</image>
+  <programme start="20261214010000 +0000" stop="20261214020000 +0000" channel="History.si">
+    <title lang="en">American Pickers: Best Of</title>
+    <desc lang="en">Brothers Mike and Frank Wolfe are joined by their teammates to look back on some of the best items featured on "American Pickers."</desc>
+    <category lang="en">Reality</category>
   </programme>
-  <programme start="20261211180625 +0000" stop="20261211190856 +0000" channel="LoveNature.ca">
-    <title lang="en">Survival of the Beast</title>
-    <sub-title lang="en">Sloth Bear</sub-title>
-    <desc lang="en">Unlock the secret world of the fearless, often misunderstood sloth bear.</desc>
-    <date>20250531</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.4.0/1</episode-num>
-    <episode-num system="onscreen">S01E05</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>http://d190bhqtoid3b.cloudfront.net/Images/S3/LNENG/HF_A01059154.jpg</image>
+  <programme start="20261214020000 +0000" stop="20261214030300 +0000" channel="History.si">
+    <title lang="en">American Pickers</title>
+    <sub-title lang="en">Pinball Jack</sub-title>
+    <desc lang="en">The Wolfe brothers stumble on a keg-smashing treasure trove of brewer artifacts along with an old-time pinball machine and surprise Elvis memorabilia, before moving on to visit a classic Illinois hone</desc>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <episode-num system="xmltv_ns">22.15.0/1</episode-num>
+    <episode-num system="onscreen">S23E16</episode-num>
   </programme>
-  <programme start="20261211190856 +0000" stop="20261211200913 +0000" channel="LoveNature.ca">
-    <title lang="en">Arctic Secrets</title>
-    <sub-title lang="en">Delta Discoveries</sub-title>
-    <desc lang="en">The Mackenzie Delta is a biological hotspot where strange creatures thrive.</desc>
-    <date>20161204</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
-    <episode-num system="onscreen">S01E03</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>https://image.tmdb.org/t/p/original/jggbhPLDmadRGBoVY3v7FgHoIgf.jpg</image>
+  <programme start="20261214030300 +0000" stop="20261214040500 +0000" channel="History.si">
+    <title lang="en">American Pickers</title>
+    <sub-title lang="en">Guys and Dollhouses</sub-title>
+    <desc lang="en">After visiting a collector with a vintage marquee and rare opera house relics, pickers Frank Fritz and Mike Wolfe enter a sprawling warehouse in South Carolina, where they engage in a testy negotiatio</desc>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <episode-num system="xmltv_ns">6.3.0/1</episode-num>
+    <episode-num system="onscreen">S07E04</episode-num>
   </programme>
-  <programme start="20261211200913 +0000" stop="20261211211143 +0000" channel="LoveNature.ca">
-    <title lang="en">Animals Like Us</title>
-    <sub-title lang="en">A Penguin Proposal</sub-title>
-    <desc lang="en">Meet a lovey-dovey penguin, a flamingo makeup artist, and a lock-picking badger.</desc>
-    <date>20240505</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>https://image.tmdb.org/t/p/original/oi1O5pv0vs5AQdAK3kiNrZ8MS0i.jpg</image>
+  <programme start="20261214040500 +0000" stop="20261214050300 +0000" channel="History.si">
+    <title lang="en">American Pickers</title>
+    <sub-title lang="en">Hello Jell-O</sub-title>
+    <desc lang="en">Host Mike Wolfe discovers a vintage, century-old Jell-O ice cream wagon worth thousands of dollars, and his brother, Robbie Wolfe, finds an iconic automobile manufactured by the Ford Motor Company, so</desc>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <episode-num system="xmltv_ns">16.3.0/1</episode-num>
+    <episode-num system="onscreen">S17E04</episode-num>
   </programme>
-  <programme start="20261211211143 +0000" stop="20261211221403 +0000" channel="LoveNature.ca">
-    <title lang="en">New Kids in the Wild</title>
-    <sub-title lang="en">Dora the Baby Murqui</sub-title>
-    <desc lang="en">Learn spider monkey troop dynamics and tail-hanging technique with baby Dora.</desc>
-    <date>20230402</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">1.2.0/1</episode-num>
-    <episode-num system="onscreen">S02E03</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>https://metadata-static.plex.tv/f/cb525b2a0e/f2cb0ed1520da05f4c52045aabc3eda6.jpg</image>
+  <programme start="20261214050300 +0000" stop="20261214060200 +0000" channel="History.si">
+    <title lang="en">American Pickers: Best Of</title>
+    <desc lang="en">Brothers Mike and Frank Wolfe are joined by their teammates to look back on some of the best items featured on "American Pickers."</desc>
+    <category lang="en">Reality</category>
   </programme>
-  <programme start="20261211221403 +0000" stop="20261211231637 +0000" channel="LoveNature.ca">
-    <title lang="en">New Kids in the Wild</title>
-    <sub-title lang="en">Chinga The Lion Cub</sub-title>
-    <desc lang="en">Roam South Africa with a baby lioness and the pride that fights to protect her.</desc>
-    <date>20210314</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
-    <episode-num system="onscreen">S01E02</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>https://image.tmdb.org/t/p/original/qJEZFK1vAixYYa1KJQ3E2WJUevc.jpg</image>
+  <programme start="20261214060200 +0000" stop="20261214070400 +0000" channel="History.si">
+    <title lang="en">American Pickers</title>
+    <sub-title lang="en">Pinball Jack</sub-title>
+    <desc lang="en">The Wolfe brothers stumble on a keg-smashing treasure trove of brewer artifacts along with an old-time pinball machine and surprise Elvis memorabilia, before moving on to visit a classic Illinois hone</desc>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <episode-num system="xmltv_ns">22.15.0/1</episode-num>
+    <episode-num system="onscreen">S23E16</episode-num>
   </programme>
   <programme start="20261211231637 +0000" stop="20261212001709 +0000" channel="LoveNature.ca">
     <title lang="en">Land Of Primates</title>
@@ -2033,144 +1608,353 @@
     </rating>
     <image>http://d190bhqtoid3b.cloudfront.net/Images/S3/LNENG/HF_A01042188.jpg</image>
   </programme>
-  <programme start="20261211063000 +0000" stop="20261211073000 +0000" channel="SanskarUSA.in">
-    <title lang="en">Law &amp; Order: Special Victims Unit</title>
-    <sub-title lang="en">Dare</sub-title>
-    <desc lang="en">After a girl tragically dies, a surgeon harvests her organs with consent from her parents, which leads her death to turn into a criminal case.</desc>
-    <category lang="en">Suspense</category>
-    <category lang="en">Drama</category>
-    <episode-num system="xmltv_ns">18.15.0/1</episode-num>
-    <episode-num system="onscreen">S19E16</episode-num>
+  <programme start="20261213001440 +0000" stop="20261213004653 +0000" channel="LoveNature.ca">
+    <title lang="en">Wild Dogs: Running with the Pack</title>
+    <sub-title lang="en">Meet The Packs</sub-title>
+    <desc lang="en">Follow Julz to meet three dog packs roaming different territories in the park.</desc>
+    <date>20220730</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>https://metadata-static.plex.tv/4/gracenote/4f54ac894e166140832f66a7e74e221d.jpg</image>
   </programme>
-  <programme start="20261211073000 +0000" stop="20261211083000 +0000" channel="SanskarUSA.in">
-    <title lang="en">Law &amp; Order: Special Victims Unit</title>
-    <sub-title lang="en">Send in the Clowns</sub-title>
-    <desc lang="en">When a student goes missing while on a school trip to New York City, the police race against the clock in order to find a mysterious masked man; Fin and Stone both receive family visits.</desc>
-    <category lang="en">Suspense</category>
-    <category lang="en">Drama</category>
-    <episode-num system="xmltv_ns">18.16.0/1</episode-num>
-    <episode-num system="onscreen">S19E17</episode-num>
+  <programme start="20261213004653 +0000" stop="20261213011904 +0000" channel="LoveNature.ca">
+    <title lang="en">Wild Dogs: Running with the Pack</title>
+    <sub-title lang="en">A Close Encounter</sub-title>
+    <desc lang="en">Evade predators to hydrate, feed starving pups and cheer on the Stork Colony.</desc>
+    <date>20220730</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>https://metadata-static.plex.tv/4/gracenote/48d962b3e83523e6cf69e8dd4ac4a809.jpg</image>
   </programme>
-  <programme start="20261211083000 +0000" stop="20261211093000 +0000" channel="SanskarUSA.in">
-    <title lang="en">Law &amp; Order: Special Victims Unit</title>
-    <sub-title lang="en">Service</sub-title>
-    <desc lang="en">The squad of detectives must make their way through military red tape when a soldier is suspected of committing sexual assault.</desc>
-    <category lang="en">Suspense</category>
-    <category lang="en">Drama</category>
-    <episode-num system="xmltv_ns">18.17.0/1</episode-num>
-    <episode-num system="onscreen">S19E18</episode-num>
+  <programme start="20261213011904 +0000" stop="20261213015104 +0000" channel="LoveNature.ca">
+    <title lang="en">Wild Dogs: Running with the Pack</title>
+    <sub-title lang="en">Stork Pack in Trouble</sub-title>
+    <desc lang="en">Predators, noisy neighbours and dwindling resources threaten the curious pups.</desc>
+    <date>20220730</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>https://metadata-static.plex.tv/a/gracenote/a5460696e2ef84853a0b62175df4a78f.jpg</image>
   </programme>
-  <programme start="20261211093000 +0000" stop="20261211103000 +0000" channel="SanskarUSA.in">
-    <title lang="en">Law &amp; Order: Special Victims Unit</title>
-    <sub-title lang="en">Mama</sub-title>
-    <desc lang="en">Although an Alzheimer's patient says she was raped, her illness causes doubts for the case; Fin's sergeant orders arrive.</desc>
-    <category lang="en">Suspense</category>
-    <category lang="en">Drama</category>
-    <episode-num system="xmltv_ns">18.21.0/1</episode-num>
-    <episode-num system="onscreen">S19E22</episode-num>
+  <programme start="20261213015104 +0000" stop="20261213022319 +0000" channel="LoveNature.ca">
+    <title lang="en">Wild Dogs: Running with the Pack</title>
+    <sub-title lang="en">Big Cats, Big Trouble</sub-title>
+    <desc lang="en">Evade lions, leopards and hyenas and retreat from charging elephants.</desc>
+    <date>20220730</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
+    <episode-num system="onscreen">S01E04</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>https://metadata-static.plex.tv/3/gracenote/3a405cbfa8be67860367c95a0240c4fa.jpg</image>
   </programme>
-  <programme start="20261211103000 +0000" stop="20261211110000 +0000" channel="SanskarUSA.in">
-    <title lang="en">Forensic Files</title>
-    <sub-title lang="en">Sharper Image</sub-title>
-    <desc lang="en">Police officers arrest the most likely suspect in the murder case of a small girl, but forensic scientists are able to use advanced technology from NASA to analyze dental evidence and prove that the r</desc>
-    <category lang="en">Documentary</category>
-    <category lang="en">Suspense</category>
-    <episode-num system="xmltv_ns">11.0.0/1</episode-num>
-    <episode-num system="onscreen">S12E01</episode-num>
+  <programme start="20261213022319 +0000" stop="20261213025534 +0000" channel="LoveNature.ca">
+    <title lang="en">Wild Dogs: Running with the Pack</title>
+    <sub-title lang="en">The Lost Boy</sub-title>
+    <desc lang="en">See a new pack member try to integrate and follow Julz as he films a kill.</desc>
+    <date>20220730</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.4.0/1</episode-num>
+    <episode-num system="onscreen">S01E05</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>https://metadata-static.plex.tv/f/gracenote/f1da82062bbc0eb5deff3b95cddb08d4.jpg</image>
   </programme>
-  <programme start="20261211110000 +0000" stop="20261211120000 +0000" channel="SanskarUSA.in">
-    <title lang="en">Chicago Fire</title>
-    <sub-title lang="en">Chaos Theory</sub-title>
-    <desc lang="en">The team helps during a crisis at a community center; Severide investigates one of his own squad members; Kidd supports a teacher dealing with a post-incident spin-out.</desc>
-    <category lang="en">Action &amp; Adventure</category>
-    <category lang="en">Drama</category>
-    <episode-num system="xmltv_ns">12.9.0/1</episode-num>
-    <episode-num system="onscreen">S13E10</episode-num>
+  <programme start="20261213025534 +0000" stop="20261213032732 +0000" channel="LoveNature.ca">
+    <title lang="en">Wild Dogs: Running with the Pack</title>
+    <sub-title lang="en">Here Comes the Rain</sub-title>
+    <desc lang="en">Welcome the rains as an emotional Julz says his final farewell to the dog packs.</desc>
+    <date>20220730</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.5.0/1</episode-num>
+    <episode-num system="onscreen">S01E06</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>https://metadata-static.plex.tv/2/gracenote/22905bf69f8cb33e0d2b421a068853a7.jpg</image>
   </programme>
-  <programme start="20261211120000 +0000" stop="20261211130000 +0000" channel="SanskarUSA.in">
-    <title lang="en">Chicago Fire</title>
-    <sub-title lang="en">In the Trenches: Part 1</sub-title>
-    <desc lang="en">The city's first responders rally together following a horrific gas explosion and fire that threatens a city government building; Herrmann shadows Pascal; Violet, Novak and Dr. Frost head triage effor</desc>
-    <category lang="en">Action &amp; Adventure</category>
-    <category lang="en">Drama</category>
-    <episode-num system="xmltv_ns">12.10.0/1</episode-num>
-    <episode-num system="onscreen">S13E11</episode-num>
+  <programme start="20261213032732 +0000" stop="20261213042545 +0000" channel="LoveNature.ca">
+    <title lang="en">Land Of Gremlins</title>
+    <sub-title lang="en">Lemur Spirit</sub-title>
+    <desc lang="en">See how these endangered primates survive against all odds in a rapidly shrinking habitat.</desc>
+    <date>20151102</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>https://m.media-amazon.com/images/M/MV5BOGM5MzlkMTgtMWRkZS00NDVkLWJlMWMtYTUzOGZhZjUwYWFiXkEyXkFqcGc@._V1_.jpg</image>
   </programme>
-  <programme start="20261211130000 +0000" stop="20261211140000 +0000" channel="SanskarUSA.in">
-    <title lang="en">Chicago Fire</title>
-    <sub-title lang="en">Relief Cut</sub-title>
-    <desc lang="en">Hermann and Kylie work together to find numerous missing fire hydrants; Kidd's cousin arrives in town and some family history is revealed; Violet and Novak's patient was on the wrong end of a birthday</desc>
-    <category lang="en">Action &amp; Adventure</category>
-    <category lang="en">Drama</category>
-    <episode-num system="xmltv_ns">12.11.0/1</episode-num>
-    <episode-num system="onscreen">S13E12</episode-num>
+  <programme start="20261213042545 +0000" stop="20261213052721 +0000" channel="LoveNature.ca">
+    <title lang="en">WEIRD, WILD &amp; WONDERFUL</title>
+    <sub-title lang="en">Weird, Wild &amp; Wonderful</sub-title>
+    <desc lang="en">Investigate the colourful, quirky survival tactics of Africa’s amazing animals.</desc>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>http://d190bhqtoid3b.cloudfront.net/Images/S3/LNENG/HF_A01050681.jpg</image>
   </programme>
-  <programme start="20261211140000 +0000" stop="20261211150000 +0000" channel="SanskarUSA.in">
-    <title lang="en">Chicago Fire</title>
-    <sub-title lang="en">Born of Fire</sub-title>
-    <desc lang="en">After a dangerous rescue at an adventure park, Kidd asks Severide to make a ropes course for Girls on Fire; an enemy of Violet's returns to ask for help; Herrmann creates a specialty cocktail for Moll</desc>
-    <category lang="en">Action &amp; Adventure</category>
-    <category lang="en">Drama</category>
-    <episode-num system="xmltv_ns">12.12.0/1</episode-num>
-    <episode-num system="onscreen">S13E13</episode-num>
+  <programme start="20261213052721 +0000" stop="20261213063310 +0000" channel="LoveNature.ca">
+    <title lang="en">Under the Sea</title>
+    <sub-title lang="en">Oddities</sub-title>
+    <desc lang="en">Salute stranger-than-fiction sea creatures and their incredible adaptations.</desc>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
+    <episode-num system="onscreen">S01E04</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>http://d190bhqtoid3b.cloudfront.net/Images/S3/LNENG/HF_A01051644.jpg</image>
   </programme>
-  <programme start="20261211150000 +0000" stop="20261211160000 +0000" channel="SanskarUSA.in">
-    <title lang="en">Chicago Fire</title>
-    <sub-title lang="en">Bar Time</sub-title>
-    <desc lang="en">Someone from Novak's past joins Ambo for a late-night ride along; Hermann deals with a massive amount of Chief-level training records and incident reports; Violet catches Carver in a being untruthful.</desc>
-    <category lang="en">Action &amp; Adventure</category>
-    <category lang="en">Drama</category>
-    <episode-num system="xmltv_ns">12.13.0/1</episode-num>
-    <episode-num system="onscreen">S13E14</episode-num>
+  <programme start="20261213063310 +0000" stop="20261213073430 +0000" channel="LoveNature.ca">
+    <title lang="en">Planet Weird</title>
+    <sub-title lang="en">Fight Club</sub-title>
+    <desc lang="en">Tangle with nature’s top brawlers, who use violence to get what they need.</desc>
+    <date>20250308</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.4.0/1</episode-num>
+    <episode-num system="onscreen">S01E05</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>https://image.tmdb.org/t/p/original/d37iETVstXbz7U4QTX0Mi0f2CYW.jpg</image>
   </programme>
-  <programme start="20261211160000 +0000" stop="20261211170000 +0000" channel="SanskarUSA.in">
-    <title lang="en">Chicago Fire</title>
-    <sub-title lang="en">Too Close</sub-title>
-    <desc lang="en">Kidd and Severide anxiously await important news; Pascal wants to find the perfect anniversary gift.</desc>
-    <category lang="en">Action &amp; Adventure</category>
-    <category lang="en">Drama</category>
-    <episode-num system="xmltv_ns">12.14.0/1</episode-num>
-    <episode-num system="onscreen">S13E15</episode-num>
+  <programme start="20261213073430 +0000" stop="20261213083241 +0000" channel="LoveNature.ca">
+    <title lang="en">Africa's Hidden Kingdoms</title>
+    <sub-title lang="en">Namaqualand: The Desert Bloom</sub-title>
+    <desc lang="en">In August and September arid valleys transform into a wildflower wonderland.</desc>
+    <date>20150607</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
+    <episode-num system="onscreen">S01E04</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>https://metadata-static.plex.tv/f/gracenote/f2a4dcdd687f435b0e5b9634622365ba.jpg</image>
   </programme>
-  <programme start="20261211170000 +0000" stop="20261211192500 +0000" channel="SanskarUSA.in">
-    <title lang="en">Just Go with It</title>
-    <desc lang="en">When a bachelor who wears a wedding ring to lure women meets the woman of his dreams, he is unwilling to reveal the embarrassing truth, so he convinces his assistant to portray his divorcing wife unti</desc>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
+  <programme start="20261213083241 +0000" stop="20261213093051 +0000" channel="LoveNature.ca">
+    <title lang="en">Africa's Hidden Kingdoms</title>
+    <sub-title lang="en">De Hoop: Place Of Hope</sub-title>
+    <desc lang="en">Witness species coming back from the edge of extinction at this small refuge.</desc>
+    <date>20150614</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.4.0/1</episode-num>
+    <episode-num system="onscreen">S01E05</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>https://metadata-static.plex.tv/2/gracenote/203cf0028673efd060c0a1f6b4afc1fb.jpg</image>
   </programme>
-  <programme start="20261211192500 +0000" stop="20261211213000 +0000" channel="SanskarUSA.in">
-    <title lang="en">German Bundesliga Soccer</title>
-    <desc lang="en">Schalke 04 at Hamburger SV from Volksparkstadion</desc>
+  <programme start="20261213093051 +0000" stop="20261213103007 +0000" channel="LoveNature.ca">
+    <title lang="en">Secret Life Of The Kangaroo</title>
+    <sub-title lang="en">Mob Rules</sub-title>
+    <desc lang="en">A sociable species, the Eastern Grey kangaroos form social networks called mobs.</desc>
+    <date>20200106</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>http://d190bhqtoid3b.cloudfront.net/Images/S3/LNENG/HF_A01042186.jpg</image>
   </programme>
-  <programme start="20261211213000 +0000" stop="20261212000000 +0000" channel="SanskarUSA.in">
-    <title lang="en">Just Go with It</title>
-    <desc lang="en">When a bachelor who wears a wedding ring to lure women meets the woman of his dreams, he is unwilling to reveal the embarrassing truth, so he convinces his assistant to portray his divorcing wife unti</desc>
-    <category lang="en">Comedy</category>
-    <category lang="en">Drama</category>
+  <programme start="20261213103007 +0000" stop="20261213110000 +0000" channel="LoveNature.ca">
+    <title lang="en">Ol Pejeta Diaries</title>
+    <sub-title lang="en">White Rhinos of Enasoit</sub-title>
+    <desc lang="en">Join staff as they move two white rhinos into the reserve from a nearby ranch.</desc>
+    <date>20200107</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <rating>
+      <value>G</value>
+    </rating>
+    <image>http://d190bhqtoid3b.cloudfront.net/Images/S3/LNENG/HF_A01042331.jpg</image>
   </programme>
-  <programme start="20261212000000 +0000" stop="20261212010000 +0000" channel="SanskarUSA.in">
-    <title lang="en">The Rainmaker</title>
-    <desc lang="en">Danger follows Sarah and Megan who approach unlikely allies. Mounting debts put pressure on Tom.</desc>
+  <programme start="20261213110000 +0000" stop="20261213115810 +0000" channel="LoveNature.ca">
+    <title lang="en">Africa's Hidden Kingdoms</title>
+    <sub-title lang="en">Kogelberg</sub-title>
+    <desc lang="en">Visit a botanical wonderland void of human interference.</desc>
+    <date>20150614</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.5.0/1</episode-num>
+    <episode-num system="onscreen">S01E06</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>https://metadata-static.plex.tv/f/gracenote/f0e0afba680bab1bbf1cfc7000cf4b19.jpg</image>
   </programme>
-  <programme start="20261212010000 +0000" stop="20261212030000 +0000" channel="SanskarUSA.in">
-    <title lang="en">WWE Friday Night SmackDown</title>
-    <desc lang="en">from RAC Arena in Perth, Western Australia</desc>
+  <programme start="20261213115810 +0000" stop="20261213125957 +0000" channel="LoveNature.ca">
+    <title lang="en">HOW THE WILD THINGS SLEEP</title>
+    <sub-title lang="en">How the Wild Things Sleep</sub-title>
+    <desc lang="en">How the Wild Things Sleep explores one of science’s great mysteries: sleep in the animal kingdom.</desc>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>http://d190bhqtoid3b.cloudfront.net/Images/S3/LNENG/HF_A01044855.jpg</image>
   </programme>
-  <programme start="20261212030000 +0000" stop="20261212040000 +0000" channel="SanskarUSA.in">
-    <title lang="en">The Rainmaker</title>
-    <desc lang="en">The trial begins. A big secret comes out when Victor takes the stand. The search for the Titan Plate sends Rudy, Deck and Bruiser to an explosive stand-off.</desc>
+  <programme start="20261213125957 +0000" stop="20261213135807 +0000" channel="LoveNature.ca">
+    <title lang="en">Land Of Gremlins</title>
+    <sub-title lang="en">Castaway Island</sub-title>
+    <desc lang="en">See how Madagascar’s diverse landscapes influence plant and animal evolution.</desc>
+    <date>20151102</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>https://m.media-amazon.com/images/M/MV5BMzg2MzcyMjYtYmFkNC00MmYyLWExMzgtMmJlZjllZTc3NjUyXkEyXkFqcGc@._V1_.jpg</image>
   </programme>
-  <programme start="20261212040000 +0000" stop="20261212040400 +0000" channel="SanskarUSA.in">
-    <title lang="en">The Rainmaker</title>
-    <desc lang="en">A look inside USA's The Rainmaker episode "What You Have."</desc>
+  <programme start="20261213135807 +0000" stop="20261213145620 +0000" channel="LoveNature.ca">
+    <title lang="en">Land Of Gremlins</title>
+    <sub-title lang="en">Madagascar In Cold Blood</sub-title>
+    <desc lang="en">See Madagascar’s impressive chameleons, slithering snakes, and colourful frogs.</desc>
+    <date>20151102</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>https://m.media-amazon.com/images/M/MV5BZTg1ZWNjMzMtMGQ0Mi00ZDI5LThlNGUtZjU4YTQ1MmNjMWZjXkEyXkFqcGc@._V1_.jpg</image>
   </programme>
-  <programme start="20261212040400 +0000" stop="20261212050400 +0000" channel="SanskarUSA.in">
-    <title lang="en">The Rainmaker</title>
-    <desc lang="en">Victor faces new trouble at Medford, pressuring Rudy to get the class certified.</desc>
+  <programme start="20261213145620 +0000" stop="20261213155611 +0000" channel="LoveNature.ca">
+    <title lang="en">Wild Birds Of Australia</title>
+    <sub-title lang="en">Being a Little Penguin</sub-title>
+    <desc lang="en">Follow the story of two penguins who are fiercely dedicated to their family.</desc>
+    <date>20200106</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>http://d190bhqtoid3b.cloudfront.net/Images/S3/LNENG/HF_A01042203.jpg</image>
   </programme>
-  <programme start="20261212050400 +0000" stop="20261212060400 +0000" channel="SanskarUSA.in">
-    <title lang="en">The Rainmaker</title>
-    <desc lang="en">Danger follows Sarah and Megan who approach unlikely allies. Mounting debts put pressure on Tom.</desc>
+  <programme start="20261213155611 +0000" stop="20261213165549 +0000" channel="LoveNature.ca">
+    <title lang="en">Wild Birds Of Australia</title>
+    <sub-title lang="en">Secret Life of the Emu</sub-title>
+    <desc lang="en">Meet a male Emu preparing for the lean months that come after mating season.</desc>
+    <date>20200106</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>http://d190bhqtoid3b.cloudfront.net/Images/S3/LNENG/HF_A01042204.jpg</image>
+  </programme>
+  <programme start="20261213165549 +0000" stop="20261213175542 +0000" channel="LoveNature.ca">
+    <title lang="en">Wild Birds Of Australia</title>
+    <sub-title lang="en">Aerial Hunters</sub-title>
+    <desc lang="en">Find out how Australia’s birds of prey use special senses and traits to survive.</desc>
+    <date>20200106</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>http://d190bhqtoid3b.cloudfront.net/Images/S3/LNENG/HF_A01042205.jpg</image>
+  </programme>
+  <programme start="20261213175542 +0000" stop="20261213185519 +0000" channel="LoveNature.ca">
+    <title lang="en">Wild Birds Of Australia</title>
+    <sub-title lang="en">The Feathering Nest</sub-title>
+    <desc lang="en">Meet bird species that go to great lengths to find mates and raise their young.</desc>
+    <date>20200106</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
+    <episode-num system="onscreen">S01E04</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>http://d190bhqtoid3b.cloudfront.net/Images/S3/LNENG/HF_A01042206.jpg</image>
+  </programme>
+  <programme start="20261213185519 +0000" stop="20261213195912 +0000" channel="LoveNature.ca">
+    <title lang="en">Arabian Inferno</title>
+    <sub-title lang="en">When The Rain Comes</sub-title>
+    <desc lang="en">Watch a desert landscape transform into a lush frenzy of feeding and breeding.</desc>
+    <date>20200104</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>http://d190bhqtoid3b.cloudfront.net/Images/S3/LNENG/HF_A01042166.jpg</image>
+  </programme>
+  <programme start="20261213195912 +0000" stop="20261213210114 +0000" channel="LoveNature.ca">
+    <title lang="en">Survival of the Beast</title>
+    <sub-title lang="en">Chimpanzee</sub-title>
+    <desc lang="en">Trail chimpanzees through the Rwandan forest and pick up tips on jungle dining.</desc>
+    <date>20250524</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
+    <episode-num system="onscreen">S01E04</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>http://d190bhqtoid3b.cloudfront.net/Images/S3/LNENG/HF_A01059153.jpg</image>
+  </programme>
+  <programme start="20261213210114 +0000" stop="20261213220259 +0000" channel="LoveNature.ca">
+    <title lang="en">Survival of the Beast</title>
+    <sub-title lang="en">Sloth Bear</sub-title>
+    <desc lang="en">Unlock the secret world of the fearless, often misunderstood sloth bear.</desc>
+    <date>20250531</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.4.0/1</episode-num>
+    <episode-num system="onscreen">S01E05</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>http://d190bhqtoid3b.cloudfront.net/Images/S3/LNENG/HF_A01059154.jpg</image>
+  </programme>
+  <programme start="20261213220259 +0000" stop="20261213230301 +0000" channel="LoveNature.ca">
+    <title lang="en">Arctic Secrets</title>
+    <sub-title lang="en">Delta Discoveries</sub-title>
+    <desc lang="en">The Mackenzie Delta is a biological hotspot where strange creatures thrive.</desc>
+    <date>20161204</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>https://image.tmdb.org/t/p/original/jggbhPLDmadRGBoVY3v7FgHoIgf.jpg</image>
+  </programme>
+  <programme start="20261213230301 +0000" stop="20261214000252 +0000" channel="LoveNature.ca">
+    <title lang="en">Wild Birds Of Australia</title>
+    <sub-title lang="en">Being a Little Penguin</sub-title>
+    <desc lang="en">Follow the story of two penguins who are fiercely dedicated to their family.</desc>
+    <date>20200106</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>http://d190bhqtoid3b.cloudfront.net/Images/S3/LNENG/HF_A01042203.jpg</image>
   </programme>
   <programme start="20261212060400 +0000" stop="20261212070400 +0000" channel="SanskarUSA.in">
     <title lang="en">The Rainmaker</title>
@@ -2321,134 +2105,172 @@
     <episode-num system="xmltv_ns">4.15.0/1</episode-num>
     <episode-num system="onscreen">S05E16</episode-num>
   </programme>
-  <programme start="20261211063000 +0000" stop="20261211070000 +0000" channel="Telemundo.us">
-    <title lang="en">Caso cerrado</title>
-    <desc lang="en">La sobrina de John tiene la hemoglobina baja y se desmaya en el colegio, él sospecha de su hermana Ángela, ya que en momentos difíciles recurre a vender su sangre.</desc>
-    <rating system="MPA">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261211070000 +0000" stop="20261211080000 +0000" channel="Telemundo.us">
-    <title lang="en">En casa con Telemundo</title>
-    <desc lang="en">Una entretenida mezcla de las noticias del entretenimiento, exclusivas con estrellas de la música, el cine y la televisión, presentaciones en vivo, y el estilo de vida de los famosos.</desc>
-  </programme>
-  <programme start="20261211080000 +0000" stop="20261211090000 +0000" channel="Telemundo.us">
-    <title lang="en">En casa con Telemundo</title>
-    <desc lang="en">Una entretenida mezcla de las noticias del entretenimiento, exclusivas con estrellas de la música, el cine y la televisión, presentaciones en vivo, y el estilo de vida de los famosos.</desc>
-  </programme>
-  <programme start="20261211090000 +0000" stop="20261211100000 +0000" channel="Telemundo.us">
-    <title lang="en">La mesa caliente</title>
-    <desc lang="en">Un equipo de mujeres audaces y empoderadas, debate desde diversas perspectivas sobre el entretenimiento, los temas más candentes y controversiales que afectan a la comunidad latina en EE.UU.</desc>
-  </programme>
-  <programme start="20261211100000 +0000" stop="20261211103000 +0000" channel="Telemundo.us">
-    <title lang="en">Caso cerrado</title>
-    <desc lang="en">Vicente lucra con una asociación que lleva el nombre de su nieta desaparecida.</desc>
-    <rating system="MPA">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261211103000 +0000" stop="20261211110000 +0000" channel="Telemundo.us">
-    <title lang="en">Noticias Telemundo en la noche</title>
-    <desc lang="en">Noticias Telemundo en la Noche presenta las últimas noticias de Estados Unidos y el mundo. Arantxa Loizaga trae la información más relevante de todo lo que necesita saber al final del día.</desc>
-  </programme>
-  <programme start="20261211110000 +0000" stop="20261211120000 +0000" channel="Telemundo.us">
-    <title lang="en">Al Rojo Vivo</title>
-    <desc lang="en">Al Rojo Vivo es una de las revistas de noticias que define la agenda de la televisión en español en el EE. UU y ofrece historias nunca antes vistas que cautivan al público hispano y las presenta en un</desc>
-    <rating system="MPA">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261211120000 +0000" stop="20261211130000 +0000" channel="Telemundo.us">
-    <title lang="en">Noticias Telemundo Ahora</title>
-    <desc lang="en">Las noticias más recientes y las historias más importantes para la comunidad latina.</desc>
-  </programme>
-  <programme start="20261211130000 +0000" stop="20261211163000 +0000" channel="Telemundo.us">
-    <title lang="en">Hoy Día</title>
-    <desc lang="en">El show de las mañanas que ofrece más entretenimiento y diversión, con contenido positivo, útil e inspirador, pero sin dejar de lado los titulares y noticias que la comunidad hispana en Estados Unidos</desc>
-  </programme>
-  <programme start="20261211163000 +0000" stop="20261211170000 +0000" channel="Telemundo.us">
-    <title lang="en">Reina de corazones</title>
-    <desc lang="en">Una historia en un mundo de juegos, apuestas y secretos perversos, en la que el amor deberá someterse a muchas pruebas y obstáculos, incluso a la de atravesar las intrincadas barreras de la memoria.</desc>
+  <programme start="20261213070000 +0000" stop="20261213080000 +0000" channel="SanskarUSA.in">
+    <title lang="en">Chicago Fire</title>
+    <sub-title lang="en">A Man's Legacy</sub-title>
+    <desc lang="en">Brett tries to make a major decision in the field to someone close to the firehouse family; Otis tries to impress Lily by preparing everything for the grand opening of Molly's North; Boden gets emotio</desc>
+    <category lang="en">Action &amp; Adventure</category>
     <category lang="en">Drama</category>
+    <episode-num system="xmltv_ns">5.6.0/1</episode-num>
+    <episode-num system="onscreen">S06E07</episode-num>
   </programme>
-  <programme start="20261211170000 +0000" stop="20261211173000 +0000" channel="Telemundo.us">
-    <title lang="en">Santa Diabla</title>
-    <desc lang="en">from Miami, Fort Lauderdale, Florida</desc>
-    <rating system="MPA">
-      <value>D</value>
-    </rating>
-  </programme>
-  <programme start="20261211173000 +0000" stop="20261211180000 +0000" channel="Telemundo.us">
-    <title lang="en">Noticias Telemundo Mediodía</title>
-    <desc lang="en">Un informativo con un estilo único de narrar noticias, de una manera atractiva. Se presentan historias locales y nacionales, desde diferentes ángulos de los acontecimientos, y entrevistas.</desc>
-  </programme>
-  <programme start="20261211180000 +0000" stop="20261211190000 +0000" channel="Telemundo.us">
-    <title lang="en">En casa con Telemundo</title>
-    <desc lang="en">Una entretenida mezcla de las noticias del entretenimiento, exclusivas con estrellas de la música, el cine y la televisión, presentaciones en vivo, y el estilo de vida de los famosos.</desc>
-  </programme>
-  <programme start="20261211190000 +0000" stop="20261211200000 +0000" channel="Telemundo.us">
-    <title lang="en">En casa con Telemundo</title>
-    <desc lang="en">Una entretenida mezcla de las noticias del entretenimiento, exclusivas con estrellas de la música, el cine y la televisión, presentaciones en vivo, y el estilo de vida de los famosos.</desc>
-  </programme>
-  <programme start="20261211200000 +0000" stop="20261211210000 +0000" channel="Telemundo.us">
-    <title lang="en">La mesa caliente</title>
-    <desc lang="en">Un equipo de mujeres audaces y empoderadas, debate desde diversas perspectivas sobre el entretenimiento, los temas más candentes y controversiales que afectan a la comunidad latina en EE.UU.</desc>
-  </programme>
-  <programme start="20261211210000 +0000" stop="20261211220000 +0000" channel="Telemundo.us">
-    <title lang="en">Al Rojo Vivo</title>
-    <desc lang="en">Al Rojo Vivo es una de las revistas de noticias que define la agenda de la televisión en español en el EE. UU y ofrece historias nunca antes vistas que cautivan al público hispano y las presenta en un</desc>
-    <rating system="MPA">
-      <value>L</value>
-    </rating>
-  </programme>
-  <programme start="20261211220000 +0000" stop="20261211230000 +0000" channel="Telemundo.us">
-    <title lang="en">En casa con Telemundo</title>
-    <desc lang="en">Una entretenida mezcla de las noticias del entretenimiento, exclusivas con estrellas de la música, el cine y la televisión, presentaciones en vivo, y el estilo de vida de los famosos.</desc>
-  </programme>
-  <programme start="20261211230000 +0000" stop="20261211233000 +0000" channel="Telemundo.us">
-    <title lang="en">Noticias Telemundo Mediodía</title>
-    <desc lang="en">Un informativo con un estilo único de narrar noticias, de una manera atractiva. Se presentan historias locales y nacionales, desde diferentes ángulos de los acontecimientos, y entrevistas.</desc>
-  </programme>
-  <programme start="20261211233000 +0000" stop="20261212000000 +0000" channel="Telemundo.us">
-    <title lang="en">Noticias Telemundo</title>
-    <desc lang="en">Julio Vaqueiro presenta Edición Noticias Telemundo, la fuente de información más confiable de la comunidad hispana en Estados Unidos, sus corresponsales ofrecen las últimas noticias y entrevistas.</desc>
-  </programme>
-  <programme start="20261212000000 +0000" stop="20261212020000 +0000" channel="Telemundo.us">
-    <title lang="en">Exatlon Estados Unidos</title>
-    <sub-title lang="en">Season 11 Episode 4</sub-title>
-    <desc lang="en">Un reality show de supervivencia deportiva extrema, en el que dos equipos luchan como héroes y se enfrentan en diferentes desafíos en varias ciudades de los Estados Unidos y pondrán a prueba todas su</desc>
+  <programme start="20261213080000 +0000" stop="20261213090000 +0000" channel="SanskarUSA.in">
+    <title lang="en">Chicago Fire</title>
+    <sub-title lang="en">All the Proof</sub-title>
+    <desc lang="en">On Halloween, Foster and Brett are summoned to a home where a prank immediately turns into a serious situation; Gorsch continues his violence on Firehouse 51.</desc>
     <category lang="en">Action &amp; Adventure</category>
-    <category lang="en">Game Show</category>
-    <category lang="en">Reality</category>
-    <category lang="en">Sports</category>
-    <episode-num system="xmltv_ns">10.3.0/1</episode-num>
-    <episode-num system="onscreen">S11E04</episode-num>
+    <category lang="en">Drama</category>
+    <episode-num system="xmltv_ns">6.5.0/1</episode-num>
+    <episode-num system="onscreen">S07E06</episode-num>
   </programme>
-  <programme start="20261212020000 +0000" stop="20261212030000 +0000" channel="Telemundo.us">
-    <title lang="en">Sin Senos Sí Hay Paraíso</title>
-    <sub-title lang="en">Intercambio</sub-title>
-    <desc lang="en">Continuación de una historia polémica en la que una joven que se encargara de demostrar que no es necesario someterse a una cirugía plástica, ni recurrir al dinero fácil, para triunfar y poder sacar a</desc>
+  <programme start="20261213090000 +0000" stop="20261213100000 +0000" channel="SanskarUSA.in">
+    <title lang="en">Chicago Fire</title>
+    <sub-title lang="en">Infection, Part I</sub-title>
+    <desc lang="en">A deadly bacteria affects numerous victims across the city, which leaves Chicago's first responders and the CDC to join one another in efforts to resolve the hazardous situation; Severide becomes susp</desc>
     <category lang="en">Action &amp; Adventure</category>
+    <category lang="en">Drama</category>
+    <episode-num system="xmltv_ns">7.3.0/1</episode-num>
+    <episode-num system="onscreen">S08E04</episode-num>
+  </programme>
+  <programme start="20261213100000 +0000" stop="20261213110000 +0000" channel="SanskarUSA.in">
+    <title lang="en">Chicago Fire</title>
+    <sub-title lang="en">Take a Knee</sub-title>
+    <desc lang="en">Casey discovers a drug house on the block that shelters a female addict; a trainee is assigned to Dawson and Brett; Severide gets an unexpected visit from his father; Hermann deals with family problem</desc>
+    <category lang="en">Action &amp; Adventure</category>
+    <category lang="en">Drama</category>
+    <episode-num system="xmltv_ns">4.17.0/1</episode-num>
+    <episode-num system="onscreen">S05E18</episode-num>
+  </programme>
+  <programme start="20261213110000 +0000" stop="20261213120000 +0000" channel="SanskarUSA.in">
+    <title lang="en">The Rainmaker</title>
+    <desc lang="en">The trial begins. A big secret comes out when Victor takes the stand. The search for the Titan Plate sends Rudy, Deck and Bruiser to an explosive stand-off.</desc>
+  </programme>
+  <programme start="20261213120000 +0000" stop="20261213130000 +0000" channel="SanskarUSA.in">
+    <title lang="en">Law &amp; Order: Special Victims Unit</title>
+    <sub-title lang="en">Brothel</sub-title>
+    <desc lang="en">Fin joins an old colleague to pursue the owner of a pop-up brothel.</desc>
     <category lang="en">Suspense</category>
     <category lang="en">Drama</category>
-    <episode-num system="xmltv_ns">3.16.0/1</episode-num>
-    <episode-num system="onscreen">S04E17</episode-num>
-    <rating system="MPA">
-      <value>V</value>
-    </rating>
+    <episode-num system="xmltv_ns">19.14.0/1</episode-num>
+    <episode-num system="onscreen">S20E15</episode-num>
   </programme>
-  <programme start="20261212030000 +0000" stop="20261212040000 +0000" channel="Telemundo.us">
-    <title lang="en">Leyla</title>
+  <programme start="20261213130000 +0000" stop="20261213140000 +0000" channel="SanskarUSA.in">
+    <title lang="en">Premier League Mornings</title>
+    <desc lang="en">Analysts preview the day's action in Premier League soccer, looking at the key matchups and how the outcome of the match could have an effect on the standings, players to watch on the teams and the la</desc>
   </programme>
-  <programme start="20261212040000 +0000" stop="20261212043500 +0000" channel="Telemundo.us">
-    <title lang="en">Noticias Telemundo</title>
-    <desc lang="en">Julio Vaqueiro presenta Edición Noticias Telemundo, la fuente de información más confiable de la comunidad hispana en Estados Unidos, sus corresponsales ofrecen las últimas noticias y entrevistas.</desc>
+  <programme start="20261213140000 +0000" stop="20261213160000 +0000" channel="SanskarUSA.in">
+    <title lang="en">English Premier League Soccer</title>
+    <desc lang="en">Everton at Brighton &amp; Hove Albion from American Express Community Stadium</desc>
   </programme>
-  <programme start="20261212043500 +0000" stop="20261212045800 +0000" channel="Telemundo.us">
-    <title lang="en">Mañanitas a la Virgen de Guadalupe</title>
+  <programme start="20261213160000 +0000" stop="20261213163000 +0000" channel="SanskarUSA.in">
+    <title lang="en">Premier League Mornings</title>
+    <desc lang="en">Analysts preview the day's action in Premier League soccer, looking at the key matchups and how the outcome of the match could have an effect on the standings, players to watch on the teams and the la</desc>
   </programme>
-  <programme start="20261212045800 +0000" stop="20261212060000 +0000" channel="Telemundo.us">
-    <title lang="en">Mañanitas a la Virgen de Guadalupe</title>
+  <programme start="20261213163000 +0000" stop="20261213183000 +0000" channel="SanskarUSA.in">
+    <title lang="en">English Premier League Soccer</title>
+    <desc lang="en">Aston Villa at Coventry City from Coventry Building Society Arena</desc>
+  </programme>
+  <programme start="20261213183000 +0000" stop="20261213190000 +0000" channel="SanskarUSA.in">
+    <title lang="en">Premier League Live</title>
+    <desc lang="en">Hosts and expert analysts preview the upcoming Premier League action; coverage includes a roundtable discussion of key matchups, past meetings between the clubs, insightful commentary, predictions and</desc>
+  </programme>
+  <programme start="20261213190000 +0000" stop="20261213210000 +0000" channel="SanskarUSA.in">
+    <title lang="en">English Premier League Soccer</title>
+    <desc lang="en">Manchester United at Crystal Palace from Selhurst Park</desc>
+  </programme>
+  <programme start="20261213210000 +0000" stop="20261213213000 +0000" channel="SanskarUSA.in">
+    <title lang="en">Premier League Goal Zone</title>
+    <desc lang="en">Discussion and expert analysis of the goals scored throughout the Premier League weekend are featured, including extended highlights of the action and commentary; coverage also includes postgame inter</desc>
+  </programme>
+  <programme start="20261213213000 +0000" stop="20261213220000 +0000" channel="SanskarUSA.in">
+    <title lang="en">Forensic Files</title>
+    <sub-title lang="en">Finger Pane</sub-title>
+    <desc lang="en">Law enforcement officials on the trail of a serial killer attempt to track him down before he can strike again, and the only clue forensic investigators have to work with is a bloody fingerprint left</desc>
+    <category lang="en">Documentary</category>
+    <category lang="en">Suspense</category>
+    <episode-num system="xmltv_ns">11.13.0/1</episode-num>
+    <episode-num system="onscreen">S12E14</episode-num>
+  </programme>
+  <programme start="20261213220000 +0000" stop="20261213230000 +0000" channel="SanskarUSA.in">
+    <title lang="en">Law &amp; Order: Special Victims Unit</title>
+    <sub-title lang="en">Missing</sub-title>
+    <desc lang="en">The SVU conducts a search for a suspect when a child is found in the trunk of an abandoned vehicle.</desc>
+    <category lang="en">Suspense</category>
+    <category lang="en">Drama</category>
+    <episode-num system="xmltv_ns">19.16.0/1</episode-num>
+    <episode-num system="onscreen">S20E17</episode-num>
+  </programme>
+  <programme start="20261213230000 +0000" stop="20261214000000 +0000" channel="SanskarUSA.in">
+    <title lang="en">Law &amp; Order: Special Victims Unit</title>
+    <sub-title lang="en">Blackout</sub-title>
+    <desc lang="en">Defense Attorney Nikki Staines finds herself as a victim of rape following a police charity event; a hesitant Benson turns to her own for a suspect.</desc>
+    <category lang="en">Suspense</category>
+    <category lang="en">Drama</category>
+    <episode-num system="xmltv_ns">19.17.0/1</episode-num>
+    <episode-num system="onscreen">S20E18</episode-num>
+  </programme>
+  <programme start="20261214000000 +0000" stop="20261214010000 +0000" channel="SanskarUSA.in">
+    <title lang="en">Law &amp; Order: Special Victims Unit</title>
+    <sub-title lang="en">The Good Girl</sub-title>
+    <desc lang="en">Benson tries to unearth the secret of a pregnant teenager when she is unwilling to identity the baby's father.</desc>
+    <category lang="en">Suspense</category>
+    <category lang="en">Drama</category>
+    <episode-num system="xmltv_ns">19.19.0/1</episode-num>
+    <episode-num system="onscreen">S20E20</episode-num>
+  </programme>
+  <programme start="20261214010000 +0000" stop="20261214020000 +0000" channel="SanskarUSA.in">
+    <title lang="en">Law &amp; Order: Special Victims Unit</title>
+    <sub-title lang="en">Exchange</sub-title>
+    <desc lang="en">After a cab driver assaults a teenaged exchange student, Benson steps in to help the young girl.</desc>
+    <category lang="en">Suspense</category>
+    <category lang="en">Drama</category>
+    <episode-num system="xmltv_ns">19.20.0/1</episode-num>
+    <episode-num system="onscreen">S20E21</episode-num>
+  </programme>
+  <programme start="20261214020000 +0000" stop="20261214030000 +0000" channel="SanskarUSA.in">
+    <title lang="en">Law &amp; Order: Special Victims Unit</title>
+    <sub-title lang="en">Diss</sub-title>
+    <desc lang="en">When a pop star is assaulted in her home, which leads the squad of detectives to investigate the public feud between her rapper husband and a rival recording artist; Fin's family connection to a suspe</desc>
+    <category lang="en">Suspense</category>
+    <category lang="en">Drama</category>
+    <episode-num system="xmltv_ns">19.21.0/1</episode-num>
+    <episode-num system="onscreen">S20E22</episode-num>
+  </programme>
+  <programme start="20261214030000 +0000" stop="20261214040000 +0000" channel="SanskarUSA.in">
+    <title lang="en">Law &amp; Order: Special Victims Unit</title>
+    <sub-title lang="en">Assumptions</sub-title>
+    <desc lang="en">The squad of detectives conducts a search for two suspects, who were seen leaving the crime scene, after a Muslim lady is attacked inside of a synagogue; Benson is shocked to learn that lawyer Rob Mil</desc>
+    <category lang="en">Suspense</category>
+    <category lang="en">Drama</category>
+    <episode-num system="xmltv_ns">19.22.0/1</episode-num>
+    <episode-num system="onscreen">S20E23</episode-num>
+  </programme>
+  <programme start="20261214040000 +0000" stop="20261214050000 +0000" channel="SanskarUSA.in">
+    <title lang="en">Law &amp; Order: Special Victims Unit</title>
+    <sub-title lang="en">I'm Going to Make You a Star</sub-title>
+    <desc lang="en">Benson ends up in a risky cat-and-mouse game when an actress accuses a very successful media mogul of a rape attempt; changes that take place in the squad room leads to a dilemma for Carisi.</desc>
+    <category lang="en">Suspense</category>
+    <category lang="en">Drama</category>
+    <episode-num system="xmltv_ns">20.0.0/1</episode-num>
+    <episode-num system="onscreen">S21E01</episode-num>
+  </programme>
+  <programme start="20261214050000 +0000" stop="20261214060000 +0000" channel="SanskarUSA.in">
+    <title lang="en">Law &amp; Order: Special Victims Unit</title>
+    <sub-title lang="en">The Darkest Journey Home</sub-title>
+    <desc lang="en">Benson tries to help a young lady recall her rape; Rollins and Fin must experience a new interview method for witnesses so they can learn it.</desc>
+    <category lang="en">Suspense</category>
+    <category lang="en">Drama</category>
+    <episode-num system="xmltv_ns">20.1.0/1</episode-num>
+    <episode-num system="onscreen">S21E02</episode-num>
+  </programme>
+  <programme start="20261214060000 +0000" stop="20261214070000 +0000" channel="SanskarUSA.in">
+    <title lang="en">Law &amp; Order: Special Victims Unit</title>
+    <sub-title lang="en">The Burden of Our Choices</sub-title>
+    <desc lang="en">Rollins comes into conflict with a teenaged runaway's parents; the team unites for a special event.</desc>
+    <category lang="en">Suspense</category>
+    <category lang="en">Drama</category>
+    <episode-num system="xmltv_ns">20.3.0/1</episode-num>
+    <episode-num system="onscreen">S21E04</episode-num>
   </programme>
   <programme start="20261212060000 +0000" stop="20261212070000 +0000" channel="Telemundo.us">
     <title lang="en">Mañanitas a la Virgen de Guadalupe</title>
@@ -2588,6 +2410,123 @@
     <desc lang="en">Serie basada en la vida y los milagros del Dr. José Gregorio Hernández, un médico que donó su tiempo y sus recursos al tratamiento de pacientes de bajos recursos, antes de ser beatificado por el Papa</desc>
   </programme>
   <programme start="20261213063000 +0000" stop="20261213073000 +0000" channel="Telemundo.us">
+    <title lang="en">Sin senos sí hay paraíso: Especial</title>
+  </programme>
+  <programme start="20261213073000 +0000" stop="20261213093000 +0000" channel="Telemundo.us">
+    <title lang="en">Behind Enemy Lines</title>
+    <desc lang="en">Un piloto naval derribado en Bosnia es perseguido por un miembro de la policía secreta y por las tropas enemigas mientras que su comandante, ignorando las órdenes de la OTAN, inicia una misión de resc</desc>
+    <category lang="en">Action &amp; Adventure</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Suspense</category>
+    <rating system="MPA">
+      <value>L</value>
+    </rating>
+  </programme>
+  <programme start="20261213093000 +0000" stop="20261213100000 +0000" channel="Telemundo.us">
+    <title lang="en">Noticias Telemundo Fin de semana</title>
+    <desc lang="en">Noticias Telemundo Fin de Semana es la fuente de información más confiable de la comunidad hispana en los Estados Unidos, su galardonado equipo de corresponsales ofrece los últimos acontecimientos.</desc>
+  </programme>
+  <programme start="20261213100000 +0000" stop="20261213103000 +0000" channel="Telemundo.us">
+    <title lang="en">Caso cerrado</title>
+    <desc lang="en">En un festival, los hijos, esposa y amante de un hombre se confrontaron; una pareja descubre que la niñera del hijo de ellos es una exdrogadicta.</desc>
+    <rating system="MPA">
+      <value>L</value>
+    </rating>
+  </programme>
+  <programme start="20261213103000 +0000" stop="20261213110000 +0000" channel="Telemundo.us">
+    <title lang="en">Programa pagado</title>
+    <desc lang="en">Espacio dedicado a la publicidad de productos comerciales patrocinados por diferentes compañías.</desc>
+  </programme>
+  <programme start="20261213110000 +0000" stop="20261213112500 +0000" channel="Telemundo.us">
+    <title lang="en">Fútbol Estelar</title>
+    <desc lang="en">Todo el fútbol europeo en un solo lugar. Goles, mejores jugadas, noticias, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
+  </programme>
+  <programme start="20261213112500 +0000" stop="20261213133000 +0000" channel="Telemundo.us">
+    <title lang="en">Fútbol de Italia Serie A</title>
+    <desc lang="en">Roma vs Lazio desde Stadio Olimpico</desc>
+  </programme>
+  <programme start="20261213133000 +0000" stop="20261213135500 +0000" channel="Telemundo.us">
+    <title lang="en">Fútbol Estelar</title>
+    <desc lang="en">Todo el fútbol europeo en un solo lugar. Goles, mejores jugadas, noticias, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
+  </programme>
+  <programme start="20261213135500 +0000" stop="20261213160000 +0000" channel="Telemundo.us">
+    <title lang="en">Fútbol de Italia Serie A</title>
+    <desc lang="en">Torino vs Internazionale desde Stadio Giuseppe Meazza</desc>
+  </programme>
+  <programme start="20261213160000 +0000" stop="20261213162500 +0000" channel="Telemundo.us">
+    <title lang="en">Fútbol Estelar</title>
+    <desc lang="en">Todo el fútbol europeo en un solo lugar. Goles, mejores jugadas, noticias, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
+  </programme>
+  <programme start="20261213162500 +0000" stop="20261213183000 +0000" channel="Telemundo.us">
+    <title lang="en">Fútbol Alemán - Bundesliga</title>
+    <desc lang="en">Bayern Munich vs Hoffenheim desde PreZero Arena</desc>
+  </programme>
+  <programme start="20261213183000 +0000" stop="20261213190000 +0000" channel="Telemundo.us">
+    <title lang="en">Tercer Tiempo</title>
+    <desc lang="en">Revive los goles y las mejores jugadas de cada jornada. Análisis y las reacciones de los protagonistas en Tercer Tiempo, con lo mejor de la Premier League, Bundesliga y Serie A.</desc>
+  </programme>
+  <programme start="20261213190000 +0000" stop="20261213193000 +0000" channel="Telemundo.us">
+    <title lang="en">Planeta Tierra</title>
+    <desc lang="en">Una mirada a la flora, fauna y los ecosistemas que componen la naturaleza del lugar que los humanos llaman hogar, el planeta Tierra.</desc>
+  </programme>
+  <programme start="20261213193000 +0000" stop="20261213200000 +0000" channel="Telemundo.us">
+    <title lang="en">Mutual of Omaha's Reino Animal: Protegiendo La Naturaleza</title>
+    <desc lang="en">Ballenas grises recuperadas de la extinción sorprenden en su migración. Entre crías curiosas, tecnología de rastreo y desafíos climáticos, está claro que su resistencia asombra.</desc>
+  </programme>
+  <programme start="20261213200000 +0000" stop="20261213223000 +0000" channel="Telemundo.us">
+    <title lang="en">Amistoso Internacional</title>
+    <desc lang="en">Jamaica vs United States</desc>
+  </programme>
+  <programme start="20261213223000 +0000" stop="20261213230000 +0000" channel="Telemundo.us">
+    <title lang="en">Fútbol Estelar</title>
+    <desc lang="en">Todo el fútbol europeo en un solo lugar. Goles, mejores jugadas, noticias, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
+  </programme>
+  <programme start="20261213230000 +0000" stop="20261213233000 +0000" channel="Telemundo.us">
+    <title lang="en">Caso cerrado</title>
+    <desc lang="en">La abogada Ana María Polo resuelve toda clase problemas y conflictos, investigando cada uno de ellos para encontrar la mejor solución, viéndose envuelta en algunas ocasiones en las escandalosas batall</desc>
+    <rating system="MPA">
+      <value>L</value>
+    </rating>
+  </programme>
+  <programme start="20261213233000 +0000" stop="20261214000000 +0000" channel="Telemundo.us">
+    <title lang="en">Noticias Telemundo Fin de semana</title>
+    <desc lang="en">Noticias Telemundo Fin de Semana es la fuente de información más confiable de la comunidad hispana en los Estados Unidos, su galardonado equipo de corresponsales ofrece los últimos acontecimientos.</desc>
+  </programme>
+  <programme start="20261214000000 +0000" stop="20261214011500 +0000" channel="Telemundo.us">
+    <title lang="en">Exatlon Estados Unidos</title>
+    <sub-title lang="en">Season 11 Episode 5</sub-title>
+    <desc lang="en">Un reality show de supervivencia deportiva extrema, en el que dos equipos luchan como héroes y se enfrentan en diferentes desafíos en varias ciudades de los Estados Unidos y pondrán a prueba todas su</desc>
+    <category lang="en">Action &amp; Adventure</category>
+    <category lang="en">Game Show</category>
+    <category lang="en">Reality</category>
+    <category lang="en">Sports</category>
+    <episode-num system="xmltv_ns">10.4.0/1</episode-num>
+    <episode-num system="onscreen">S11E05</episode-num>
+  </programme>
+  <programme start="20261214011500 +0000" stop="20261214020000 +0000" channel="Telemundo.us">
+    <title lang="en">Fútbol Estelar</title>
+    <desc lang="en">Todo el fútbol europeo en un solo lugar. Goles, mejores jugadas, noticias, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
+  </programme>
+  <programme start="20261214020000 +0000" stop="20261214040000 +0000" channel="Telemundo.us">
+    <title lang="en">Fútbol Liga MX</title>
+    <desc lang="en">Cruz Azul vs Guadalajara desde Estadio AKRON</desc>
+  </programme>
+  <programme start="20261214040000 +0000" stop="20261214043000 +0000" channel="Telemundo.us">
+    <title lang="en">Fútbol Estelar Liga MX: Homenaje al Campeon</title>
+  </programme>
+  <programme start="20261214043000 +0000" stop="20261214050000 +0000" channel="Telemundo.us">
+    <title lang="en">Noticias Telemundo Fin de semana</title>
+    <desc lang="en">Noticias Telemundo Fin de Semana es la fuente de información más confiable de la comunidad hispana en los Estados Unidos, su galardonado equipo de corresponsales ofrece los últimos acontecimientos.</desc>
+  </programme>
+  <programme start="20261214050000 +0000" stop="20261214053000 +0000" channel="Telemundo.us">
+    <title lang="en">Noticias Telemundo Fin de semana</title>
+    <desc lang="en">Noticias Telemundo Fin de Semana es la fuente de información más confiable de la comunidad hispana en los Estados Unidos, su galardonado equipo de corresponsales ofrece los últimos acontecimientos.</desc>
+  </programme>
+  <programme start="20261214053000 +0000" stop="20261214060000 +0000" channel="Telemundo.us">
+    <title lang="en">El Pelotazo</title>
+    <desc lang="en">La nueva y refrescante apuesta de Telemundo Deportes: cobertura completa de los mejores eventos, invitados y mucha polémica; el seguimiento detallado de equipos, jugadores y partidos más destacados.</desc>
+  </programme>
+  <programme start="20261214060000 +0000" stop="20261214071500 +0000" channel="Telemundo.us">
     <title lang="en">Sin senos sí hay paraíso: Especial</title>
   </programme>
 </tv>
