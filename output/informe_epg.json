@@ -96,7 +96,7 @@
     "feed_id": "",
     "coincidencia": "sí",
     "guias_catalogo": 82,
-    "programas_encontrados": 96
+    "programas_encontrados": 100
   },
   {
     "canal_lista": "BETHEL TV",
@@ -767,7 +767,7 @@
     "feed_id": "",
     "coincidencia": "sí",
     "guias_catalogo": 0,
-    "programas_encontrados": 49
+    "programas_encontrados": 53
   },
   {
     "canal_lista": "Home & Health HD",
@@ -888,7 +888,7 @@
     "feed_id": "",
     "coincidencia": "sí",
     "guias_catalogo": 41,
-    "programas_encontrados": 48
+    "programas_encontrados": 50
   },
   {
     "canal_lista": "MEGA HD",
@@ -969,12 +969,12 @@
   },
   {
     "canal_lista": "Movistar Deportes",
-    "tvg_id": "",
-    "tvg_name": "",
-    "catalog_id": "",
-    "pais_catalogo": "",
+    "tvg_id": "MovistarDeportes.pe",
+    "tvg_name": "Movistar Deportes",
+    "catalog_id": "MovistarDeportes.pe",
+    "pais_catalogo": "PE",
     "feed_id": "",
-    "coincidencia": "sin ID",
+    "coincidencia": "sí",
     "guias_catalogo": 0,
     "programas_encontrados": 0
   },
@@ -1035,13 +1035,13 @@
   },
   {
     "canal_lista": "Nuestra Tele",
-    "tvg_id": "NuestraTeleInternacional.co",
-    "tvg_name": "Nuestra Tele Internacional",
-    "catalog_id": "NuestraTeleInternacional.co",
-    "pais_catalogo": "CO",
+    "tvg_id": "",
+    "tvg_name": "",
+    "catalog_id": "",
+    "pais_catalogo": "",
     "feed_id": "",
-    "coincidencia": "sí",
-    "guias_catalogo": 1,
+    "coincidencia": "sin ID",
+    "guias_catalogo": 0,
     "programas_encontrados": 0
   },
   {
@@ -1361,7 +1361,7 @@
     "feed_id": "",
     "coincidencia": "sí",
     "guias_catalogo": 5,
-    "programas_encontrados": 52
+    "programas_encontrados": 53
   },
   {
     "canal_lista": "Tlnovelas",
@@ -1409,14 +1409,14 @@
   },
   {
     "canal_lista": "USA",
-    "tvg_id": "SanskarUSA.in",
-    "tvg_name": "Sanskar USA",
-    "catalog_id": "SanskarUSA.in",
-    "pais_catalogo": "IN",
+    "tvg_id": "",
+    "tvg_name": "",
+    "catalog_id": "",
+    "pais_catalogo": "",
     "feed_id": "",
-    "coincidencia": "sí",
+    "coincidencia": "sin ID",
     "guias_catalogo": 0,
-    "programas_encontrados": 50
+    "programas_encontrados": 0
   },
   {
     "canal_lista": "VISION MUSICA",
