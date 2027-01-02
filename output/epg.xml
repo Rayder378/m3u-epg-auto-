@@ -16,17 +16,17 @@
     <display-name>Telemundo</display-name>
     <icon src="https://www.mediamoves.com/wp-content/uploads/2012/11/Telemundo-logo-2012-e1358145354448.jpg" />
   </channel>
-  <programme start="20270101000000 +0000" stop="20270101013000 +0000" channel="BBCNews.uk">
-    <title lang="en">New Year's Eve Live</title>
-    <desc lang="en">Join BBC News to see in 2027 with full coverage of the world-famous London fireworks and Hogmanay festivities in Edinburgh along with the best of the New Year celebrations from around the world.</desc>
-    <date>20270101</date>
-    <image>https://metadata-static.plex.tv/7/gracenote/7149f4ec161cecbd64e6bbd4dae032f7.jpg</image>
+  <programme start="20270102000000 +0000" stop="20270102003000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <date>20270102</date>
+    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
   </programme>
-  <programme start="20270101000000 +0000" stop="20270101043000 +0000" channel="BBCNews.uk">
+  <programme start="20270102000000 +0000" stop="20270102043000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <sub-title lang="en">BBC News</sub-title>
     <desc lang="en">no info available</desc>
-    <date>20270101</date>
+    <date>20270102</date>
     <category lang="en">no info available</category>
     <category lang="en">no info available</category>
     <icon src="https://images.pluto.tv/channels/65d92a8c8b24c80008e285c0/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
@@ -34,581 +34,53 @@
       <value>no rating</value>
     </rating>
   </programme>
-  <programme start="20270101013000 +0000" stop="20270101020000 +0000" channel="BBCNews.uk">
-    <title lang="en">Tech Now</title>
-    <desc lang="en">Alasdair Keane is in Naples exploring how tech is transforming the America's Cup race, as Yasmin Morgan-Griffiths visits the Swiss startup that wants to generate electricity using railway tracks.</desc>
-    <date>20261121</date>
-    <category lang="en">Documentary</category>
-    <category lang="en">Technology</category>
-    <category lang="en">Science</category>
-    <category lang="en">Bingeworthy</category>
-    <category lang="en">Explore</category>
-    <image>https://metadata-static.plex.tv/5/gracenote/5507fe79acd9615f7b9052eacd4212a9.jpg</image>
-  </programme>
-  <programme start="20270101020000 +0000" stop="20270101023000 +0000" channel="BBCNews.uk">
-    <title lang="en">Newsday</title>
-    <desc lang="en">International news from London and Singapore.</desc>
-    <date>20270101</date>
-    <image>https://metadata-static.plex.tv/c/gracenote/c11a08122acb03370979cc71b1be18e5.jpg</image>
-  </programme>
-  <programme start="20270101023000 +0000" stop="20270101030000 +0000" channel="BBCNews.uk">
-    <title lang="en">Discovering the World's Table</title>
-    <desc lang="en">Experts embark on a culinary journey to shed light on international food scenes and provide insights into the region's most interesting delicacies.</desc>
-    <date>20270101</date>
-    <image>https://metadata-static.plex.tv/e/gracenote/e2d9556710e8d071101e4eb50805e717.jpg</image>
-  </programme>
-  <programme start="20270101030000 +0000" stop="20270101033000 +0000" channel="BBCNews.uk">
-    <title lang="en">Newsday</title>
-    <desc lang="en">International news from London and Singapore.</desc>
-    <date>20270101</date>
-    <image>https://metadata-static.plex.tv/c/gracenote/c11a08122acb03370979cc71b1be18e5.jpg</image>
-  </programme>
-  <programme start="20270101033000 +0000" stop="20270101040000 +0000" channel="BBCNews.uk">
-    <title lang="en">Clive Myrie's African Adventure</title>
-    <sub-title lang="en">Durban</sub-title>
-    <desc lang="en">Clive gets onto the anti-poaching front line protecting South Africa's magnificent rhino and tries to stay upright as he takes to the ocean with a surf school for street kids.</desc>
-    <date>20260127</date>
-    <category lang="en">Travel</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Bingeworthy</category>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
-    <episode-num system="onscreen">S01E02</episode-num>
-    <image>https://metadata-static.plex.tv/2/gracenote/2f2492bd60f6f8a81ac1b2b2b1c5dd90.jpg</image>
-  </programme>
-  <programme start="20270101040000 +0000" stop="20270101043000 +0000" channel="BBCNews.uk">
-    <title lang="en">Newsday</title>
-    <desc lang="en">International news from London and Singapore.</desc>
-    <date>20270101</date>
-    <image>https://metadata-static.plex.tv/c/gracenote/c11a08122acb03370979cc71b1be18e5.jpg</image>
-  </programme>
-  <programme start="20270101043000 +0000" stop="20270101050000 +0000" channel="BBCNews.uk">
-    <title lang="en">Adventures in Conservation: Snow Leopards</title>
-    <sub-title lang="en">Adventures in Conservation: Snow Leopards</sub-title>
-    <desc lang="en">Michaela Strachan travels to Uzbekistan's remote mountain ranges in search of one of the world's most elusive big cats, the snow leopard.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/6986c0132d86f875354ee53d/tile_1771521126893.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101050000 +0000" stop="20270101053000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101053000 +0000" stop="20270101060000 +0000" channel="BBCNews.uk">
-    <title lang="en">TechXplore</title>
-    <sub-title lang="en">World Cup: The Future of Football</sub-title>
-    <desc lang="en">As soccer fever sweeps the globe, Paul Carter discovers how technology is transforming the game and leaving a legacy for future generations.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/667f7fd2fe060c001335daed/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101060000 +0000" stop="20270101063000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101063000 +0000" stop="20270101070000 +0000" channel="BBCNews.uk">
-    <title lang="en">Talking Movies</title>
-    <sub-title lang="en">Review of 2026</sub-title>
-    <desc lang="en">Talking Movies looks back at the year's cinematic trends and assesses how the industry has responded to the challenges of Artificial Intelligence and increased studio consolidation.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd261316305f0013e0fec1/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20270101070000 +0000" stop="20270101073000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101073000 +0000" stop="20270101080000 +0000" channel="BBCNews.uk">
-    <title lang="en">Baby Brain: What's Really Going On?</title>
-    <sub-title lang="en">Baby Brain: What's Really Going On?</sub-title>
-    <desc lang="en">Forgetfulness, brain fog, the inability to focus - baby brain is a concept many mums can relate to. But what's really going on inside the brains of mums-to-be? We go inside the world's largest study.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/69c44cf35791ba8c13ecf0d6/tile_1797635773896.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101080000 +0000" stop="20270101083000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101083000 +0000" stop="20270101090000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">Artemis II: Return to the Moon</sub-title>
-    <desc lang="en">Four astronauts; one historic mission; watch as the crew of Artemis II wave goodbye to Earth, their family and friends to make a mark in the story of space travel.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101090000 +0000" stop="20270101093000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101093000 +0000" stop="20270101100000 +0000" channel="BBCNews.uk">
-    <title lang="en">The President's Path</title>
-    <sub-title lang="en">The President's Path</sub-title>
-    <desc lang="en">Caitriona Perry, Sumi Somaskanda and Katty Kay discuss the state of the 2024 US election and how they prepare for the election night.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/66e32530e087310013fe2485/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101100000 +0000" stop="20270101103000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="BBCNews.uk">
-    <title lang="en">AI Decoded</title>
-    <sub-title lang="en">The Year in Artificial Intelligence</sub-title>
-    <desc lang="en">AI Decoded looks at the year's developments in artificial intelligence, and explores what might lie ahead.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/67f7f9446baaac5c466bd93a/tile_1761284447344.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101110000 +0000" stop="20270101113000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101113000 +0000" stop="20270101120000 +0000" channel="BBCNews.uk">
-    <title lang="en">Talking Movies</title>
-    <sub-title lang="en">Review of 2026</sub-title>
-    <desc lang="en">Talking Movies looks back at the year's cinematic trends and assesses how the industry has responded to the challenges of Artificial Intelligence and increased studio consolidation.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd261316305f0013e0fec1/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20270101120000 +0000" stop="20270101123000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101123000 +0000" stop="20270101130000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101130000 +0000" stop="20270101133000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101133000 +0000" stop="20270101140000 +0000" channel="BBCNews.uk">
-    <title lang="en">Baby Brain: What's Really Going On?</title>
-    <sub-title lang="en">Baby Brain: What's Really Going On?</sub-title>
-    <desc lang="en">Forgetfulness, brain fog, the inability to focus - baby brain is a concept many mums can relate to. But what's really going on inside the brains of mums-to-be? We go inside the world's largest study.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/69c44cf35791ba8c13ecf0d6/tile_1797635773896.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101140000 +0000" stop="20270101143000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101143000 +0000" stop="20270101150000 +0000" channel="BBCNews.uk">
-    <title lang="en">John Simpson: 60 Years at the BBC</title>
-    <sub-title lang="en">John Simpson: 60 Years at the BBC</sub-title>
-    <desc lang="en">John Simpson looks back at his extraordinary 60-year career at the BBC - reporting on the biggest global news stories of our times.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/6b173a91de814ee7f1e2ca42/tile_1796684533920.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101150000 +0000" stop="20270101153000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101153000 +0000" stop="20270101160000 +0000" channel="BBCNews.uk">
-    <title lang="en">Review</title>
-    <sub-title lang="en">The Royal Year</sub-title>
-    <desc lang="en">Reflecting on significant events for the royal family this year.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/692fb5fb0c94b06078b1d80c/tile_1764749358001.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101160000 +0000" stop="20270101163000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="BBCNews.uk">
-    <title lang="en">Talking Movies</title>
-    <sub-title lang="en">Review of 2026</sub-title>
-    <desc lang="en">Talking Movies looks back at the year's cinematic trends and assesses how the industry has responded to the challenges of Artificial Intelligence and increased studio consolidation.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd261316305f0013e0fec1/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>TV-PG</value>
-    </rating>
-  </programme>
-  <programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="BBCNews.uk">
-    <title lang="en">Focus on Africa</title>
-    <sub-title lang="en">Focus on Africa</sub-title>
-    <desc lang="en">The anchors deliver the latest stories and developments on a wide range of topics from all over Africa and around the world.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260f16305f0013e0f8b8/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="BBCNews.uk">
-    <title lang="en">Review</title>
-    <sub-title lang="en">2026 We Remember</sub-title>
-    <desc lang="en">BBC News remembers some of those who have left us.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/692fb5fb0c94b06078b1d80c/tile_1764749358001.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="BBCNews.uk">
-    <title lang="en">Review</title>
-    <sub-title lang="en">The Biggest Stories</sub-title>
-    <desc lang="en">BBC News looks back at some of the biggest stories of the year.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/692fb5fb0c94b06078b1d80c/tile_1764749358001.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="BBCNews.uk">
-    <title lang="en">Baby Brain: What's Really Going On?</title>
-    <sub-title lang="en">Baby Brain: What's Really Going On?</sub-title>
-    <desc lang="en">Forgetfulness, brain fog, the inability to focus - baby brain is a concept many mums can relate to. But what's really going on inside the brains of mums-to-be? We go inside the world's largest study.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/69c44cf35791ba8c13ecf0d6/tile_1797635773896.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101210000 +0000" stop="20270101213000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101213000 +0000" stop="20270101220000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="BBCNews.uk">
-    <title lang="en">Talking Business</title>
-    <sub-title lang="en">Talking Business</sub-title>
-    <desc lang="en">The host sits down with experts to shed light on various issues from the business world and interviews them on the latest innovations in technology.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260f16305f0013e0f99f/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101230000 +0000" stop="20270101233000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270101233000 +0000" stop="20270102000000 +0000" channel="BBCNews.uk">
-    <title lang="en">The President's Path</title>
-    <sub-title lang="en">The President's Path</sub-title>
-    <desc lang="en">Caitriona Perry, Sumi Somaskanda and Katty Kay discuss the state of the 2024 US election and how they prepare for the election night.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/66e32530e087310013fe2485/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
-  <programme start="20270102000000 +0000" stop="20270102003000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
-  </programme>
   <programme start="20270102003000 +0000" stop="20270102010000 +0000" channel="BBCNews.uk">
     <title lang="en">Tech Now</title>
-    <sub-title lang="en">Tech Now</sub-title>
     <desc lang="en">Exploring the innovation and technology shaping our lives; bringing you the inside track on global trends and advancements happening in the tech space.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/67cbb2cd75fa845700f076b3/tile_1796987804627.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
+    <date>20270102</date>
+    <image>https://metadata-static.plex.tv/5/gracenote/56f84dde048ccd6c6515ec5d686cdb4a.jpg</image>
   </programme>
   <programme start="20270102010000 +0000" stop="20270102013000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
+    <date>20270102</date>
+    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
   </programme>
   <programme start="20270102013000 +0000" stop="20270102020000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
+    <date>20270102</date>
+    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
   </programme>
   <programme start="20270102020000 +0000" stop="20270102023000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
+    <date>20270102</date>
+    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
   </programme>
   <programme start="20270102023000 +0000" stop="20270102030000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
+    <date>20270102</date>
+    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
   </programme>
   <programme start="20270102030000 +0000" stop="20270102033000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
+    <date>20270102</date>
+    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
   </programme>
   <programme start="20270102033000 +0000" stop="20270102040000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
+    <date>20270102</date>
+    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
   </programme>
   <programme start="20270102040000 +0000" stop="20270102043000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <category lang="en">News &amp; Information</category>
-    <category lang="en">News &amp; Information</category>
-    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
-    <rating>
-      <value>Not Rated</value>
-    </rating>
+    <date>20270102</date>
+    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
   </programme>
   <programme start="20270102043000 +0000" stop="20270102050000 +0000" channel="BBCNews.uk">
     <title lang="en">The Travel Show</title>
@@ -658,115 +130,532 @@
     <title lang="en">Tech Now</title>
     <sub-title lang="en">Weather Balloons: Forecasting the Future</sub-title>
     <desc lang="en">Alasdair Keane is in San Francisco to see high-altitude balloons improving weather forecasting; Adrienne Murray is in Iceland exploring tech being used to detect and protect from volcanoes.</desc>
-    <date>20270102</date>
-    <category lang="en">Documentary</category>
-    <category lang="en">Technology</category>
-    <category lang="en">Science</category>
-    <category lang="en">News</category>
-    <category lang="en">Bingeworthy</category>
-    <category lang="en">Explore</category>
-    <image>https://metadata-static.plex.tv/5/gracenote/56f84dde048ccd6c6515ec5d686cdb4a.jpg</image>
-  </programme>
-  <programme start="20270102063000 +0000" stop="20270104233000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">no info available</desc>
-    <date>20270101</date>
-    <category lang="en">no info available</category>
-    <category lang="en">no info available</category>
-    <icon src="https://images.pluto.tv/channels/65d92a8c8b24c80008e285c0/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/67cbb2cd75fa845700f076b3/tile_1796987804627.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     <rating>
-      <value>no rating</value>
-    </rating>
-  </programme>
-  <programme start="20270102063000 +0000" stop="20270105233000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <sub-title lang="en">BBC News</sub-title>
-    <desc lang="en">no info available</desc>
-    <date>20270101</date>
-    <category lang="en">no info available</category>
-    <category lang="en">no info available</category>
-    <icon src="https://images.pluto.tv/channels/65d92a8c8b24c80008e285c0/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
-    <rating>
-      <value>no rating</value>
+      <value>Not Rated</value>
     </rating>
   </programme>
   <programme start="20270102070000 +0000" stop="20270102073000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20270102</date>
-    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
   </programme>
   <programme start="20270102073000 +0000" stop="20270102080000 +0000" channel="BBCNews.uk">
     <title lang="en">Clive Myrie's African Adventure</title>
     <sub-title lang="en">Accra</sub-title>
     <desc lang="en">Clive gets a restyle at one of the world's biggest second-hand markets, learns Ghanaian grooves from Beyoncé video star Dance God Lloyd and learns the art of fantasy coffins.</desc>
-    <date>20260129</date>
-    <category lang="en">Travel</category>
-    <category lang="en">Documentary</category>
-    <category lang="en">Bingeworthy</category>
-    <category lang="en">Explore</category>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/6aa4ce677102b85b82b0e77d/tile_1789197431192.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
     <episode-num system="xmltv_ns">0.3.0/1</episode-num>
     <episode-num system="onscreen">S01E04</episode-num>
-    <image>https://metadata-static.plex.tv/7/gracenote/7ddd863f00b42e03349baa2b8ff9dd91.jpg</image>
+    <rating>
+      <value>Not Rated</value>
+    </rating>
   </programme>
   <programme start="20270102080000 +0000" stop="20270102083000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20270102</date>
-    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
   </programme>
   <programme start="20270102083000 +0000" stop="20270102090000 +0000" channel="BBCNews.uk">
     <title lang="en">The President's Path</title>
     <sub-title lang="en">A Year in Review - Part 2</sub-title>
     <desc lang="en">Caitríona Perry, Sumi Somaskanda, Courtney Subramanian and Bernd Debusmann Jr. look back on U.S. politics during the second half of 2025.</desc>
-    <date>20251226</date>
-    <category lang="en">News</category>
-    <category lang="en">Politics</category>
-    <category lang="en">Talk</category>
-    <category lang="en">Bingeworthy</category>
-    <image>https://metadata-static.plex.tv/9/gracenote/9118d0891cbbb9bd1bb062e2180d5948.jpg</image>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/66e32530e087310013fe2485/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
   </programme>
   <programme start="20270102090000 +0000" stop="20270102100000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20270102</date>
-    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
   </programme>
   <programme start="20270102100000 +0000" stop="20270102103000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20270102</date>
-    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
   </programme>
   <programme start="20270102103000 +0000" stop="20270102110000 +0000" channel="BBCNews.uk">
     <title lang="en">Talking Business</title>
+    <sub-title lang="en">Talking Business</sub-title>
     <desc lang="en">The host sits down with experts to shed light on various issues from the business world and interviews them on the latest innovations in technology.</desc>
-    <date>20270102</date>
-    <image>https://metadata-static.plex.tv/5/gracenote/5cd168d729371271e3c4721f24b2ff1e.jpg</image>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260f16305f0013e0f99f/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
   </programme>
   <programme start="20270102110000 +0000" stop="20270102113000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20270102</date>
-    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
   </programme>
   <programme start="20270102113000 +0000" stop="20270102120000 +0000" channel="BBCNews.uk">
     <title lang="en">The Engineers</title>
     <sub-title lang="en">Flying at the Edge</sub-title>
     <desc lang="en">Aviation is being reimagined: vertical take-off passenger cars for cities, hydrogen-powered planes for zero-carbon travel, and hypersonic flights cutting London-Sydney to under two hours worldwide.</desc>
-    <date>20260821</date>
-    <category lang="en">News</category>
-    <category lang="en">Bingeworthy</category>
-    <image>https://metadata-static.plex.tv/b/gracenote/b4b2a3d289af8d957003ec5887e20aa1.jpg</image>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/6a6d6f76099657513d454991/tile_1785568321877.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
   </programme>
   <programme start="20270102120000 +0000" stop="20270102123000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20270102</date>
-    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
   </programme>
   <programme start="20270102123000 +0000" stop="20270102130000 +0000" channel="BBCNews.uk">
+    <title lang="en">TechXplore</title>
+    <sub-title lang="en">Tokyo Deaflymmpics</sub-title>
+    <desc lang="en">Paul Carter travels to Japan to dive into the Deaflympics, where elite performance meets cutting-edge innovation to smash barriers and supercharge inclusion.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/667f7fd2fe060c001335daed/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20270102130000 +0000" stop="20270102133000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20270102133000 +0000" stop="20270102140000 +0000" channel="BBCNews.uk">
+    <title lang="en">The Climate Question</title>
+    <sub-title lang="en">Does Clean Tech Harm the Planet?</sub-title>
+    <desc lang="en">The clean technology transition is driving huge demand for lithium and copper; the author James Crawford has been to Chile and the USA to investigate the past and future of mining these metals.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/69d6acd03312e3048ec86498/tile_1775740228588.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20270102140000 +0000" stop="20270102143000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="BBCNews.uk">
+    <title lang="en">Fighting For Freedom: Bilal Fawaz</title>
+    <sub-title lang="en">Fighting For Freedom: Bilal Fawaz</sub-title>
+    <desc lang="en">The story of the British champion boxer who remains without a British passport after living in the country for more than two decades.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/6a8f45e220b6387cd0edff91/tile_1788517129665.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20270102153000 +0000" stop="20270102160000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">Artemis II: Return to the Moon</sub-title>
+    <desc lang="en">Four astronauts; one historic mission; watch as the crew of Artemis II wave goodbye to Earth, their family and friends to make a mark in the story of space travel.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20270102160000 +0000" stop="20270102163000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="BBCNews.uk">
+    <title lang="en">The Engineers</title>
+    <sub-title lang="en">Flying at the Edge</sub-title>
+    <desc lang="en">Aviation is being reimagined: vertical take-off passenger cars for cities, hydrogen-powered planes for zero-carbon travel, and hypersonic flights cutting London-Sydney to under two hours worldwide.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/6a6d6f76099657513d454991/tile_1785568321877.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="BBCNews.uk">
+    <title lang="en">Tech Now</title>
+    <sub-title lang="en">Weather Balloons: Forecasting the Future</sub-title>
+    <desc lang="en">Alasdair Keane is in San Francisco to see high-altitude balloons improving weather forecasting; Adrienne Murray is in Iceland exploring tech being used to detect and protect from volcanoes.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/67cbb2cd75fa845700f076b3/tile_1796987804627.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20270102190000 +0000" stop="20270102193000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="BBCNews.uk">
+    <title lang="en">The Travel Show</title>
+    <sub-title lang="en">Brazil: Wild in the Ocean</sub-title>
+    <desc lang="en">Zoologist and nature enthusiast, Lira Valencia heads to Brazil's coastline.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260e16305f0013e0f759/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="BBCNews.uk">
+    <title lang="en">The Climate Question</title>
+    <sub-title lang="en">Does Clean Tech Harm the Planet?</sub-title>
+    <desc lang="en">The clean technology transition is driving huge demand for lithium and copper; the author James Crawford has been to Chile and the USA to investigate the past and future of mining these metals.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/69d6acd03312e3048ec86498/tile_1775740228588.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20270102210000 +0000" stop="20270102220000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20270102220000 +0000" stop="20270102230000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20270102230000 +0000" stop="20270102233000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20270102233000 +0000" stop="20270103000000 +0000" channel="BBCNews.uk">
+    <title lang="en">Talking Business</title>
+    <sub-title lang="en">Talking Business</sub-title>
+    <desc lang="en">The host sits down with experts to shed light on various issues from the business world and interviews them on the latest innovations in technology.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260f16305f0013e0f99f/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20270103000000 +0000" stop="20270103003000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20270103003000 +0000" stop="20270103010000 +0000" channel="BBCNews.uk">
+    <title lang="en">TechXplore</title>
+    <sub-title lang="en">Tokyo Deaflymmpics</sub-title>
+    <desc lang="en">Paul Carter travels to Japan to dive into the Deaflympics, where elite performance meets cutting-edge innovation to smash barriers and supercharge inclusion.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/667f7fd2fe060c001335daed/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20270103010000 +0000" stop="20270103013000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20270103013000 +0000" stop="20270103020000 +0000" channel="BBCNews.uk">
+    <title lang="en">The Engineers</title>
+    <sub-title lang="en">Flying at the Edge</sub-title>
+    <desc lang="en">Aviation is being reimagined: vertical take-off passenger cars for cities, hydrogen-powered planes for zero-carbon travel, and hypersonic flights cutting London-Sydney to under two hours worldwide.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/6a6d6f76099657513d454991/tile_1785568321877.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20270103020000 +0000" stop="20270103023000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20270103023000 +0000" stop="20270103030000 +0000" channel="BBCNews.uk">
+    <title lang="en">The Climate Question</title>
+    <sub-title lang="en">Does Clean Tech Harm the Planet?</sub-title>
+    <desc lang="en">The clean technology transition is driving huge demand for lithium and copper; the author James Crawford has been to Chile and the USA to investigate the past and future of mining these metals.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/69d6acd03312e3048ec86498/tile_1775740228588.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20270103030000 +0000" stop="20270103033000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20270103033000 +0000" stop="20270103040000 +0000" channel="BBCNews.uk">
+    <title lang="en">The President's Path</title>
+    <sub-title lang="en">A Year in Review - Part 2</sub-title>
+    <desc lang="en">Caitríona Perry, Sumi Somaskanda, Courtney Subramanian and Bernd Debusmann Jr. look back on U.S. politics during the second half of 2025.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/66e32530e087310013fe2485/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20270103040000 +0000" stop="20270103043000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20270103043000 +0000" stop="20270103050000 +0000" channel="BBCNews.uk">
+    <title lang="en">Clive Myrie's African Adventure</title>
+    <sub-title lang="en">Accra</sub-title>
+    <desc lang="en">Clive gets a restyle at one of the world's biggest second-hand markets, learns Ghanaian grooves from Beyoncé video star Dance God Lloyd and learns the art of fantasy coffins.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/6aa4ce677102b85b82b0e77d/tile_1789197431192.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
+    <episode-num system="onscreen">S01E04</episode-num>
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20270103050000 +0000" stop="20270103053000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20270103053000 +0000" stop="20270103060000 +0000" channel="BBCNews.uk">
+    <title lang="en">Talking Business</title>
+    <sub-title lang="en">Talking Business</sub-title>
+    <desc lang="en">The host sits down with experts to shed light on various issues from the business world and interviews them on the latest innovations in technology.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260f16305f0013e0f99f/tile.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20270103060000 +0000" stop="20270103063000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <category lang="en">News &amp; Information</category>
+    <category lang="en">News &amp; Information</category>
+    <icon src="https://images.pluto.tv/series/65dd260c16305f0013e0f697/tile_1793230867217.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=660&amp;q=75&amp;w=660" />
+    <rating>
+      <value>Not Rated</value>
+    </rating>
+  </programme>
+  <programme start="20270103063000 +0000" stop="20270103070000 +0000" channel="BBCNews.uk">
+    <title lang="en">The Travel Show</title>
+    <sub-title lang="en">Brazil: Wild in the Ocean</sub-title>
+    <desc lang="en">Zoologist and nature enthusiast, Lira Valencia heads to Brazil's coastline.</desc>
+    <date>20261121</date>
+    <category lang="en">Travel</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Bingeworthy</category>
+    <category lang="en">Explore</category>
+    <image>https://metadata-static.plex.tv/c/gracenote/c6408028e2570697a5b0d1c937524bf1.jpg</image>
+  </programme>
+  <programme start="20270103063000 +0000" stop="20270105233000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">no info available</desc>
+    <date>20270102</date>
+    <category lang="en">no info available</category>
+    <category lang="en">no info available</category>
+    <icon src="https://images.pluto.tv/channels/65d92a8c8b24c80008e285c0/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
+    <rating>
+      <value>no rating</value>
+    </rating>
+  </programme>
+  <programme start="20270103063000 +0000" stop="20270106233000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <sub-title lang="en">BBC News</sub-title>
+    <desc lang="en">no info available</desc>
+    <date>20270102</date>
+    <category lang="en">no info available</category>
+    <category lang="en">no info available</category>
+    <icon src="https://images.pluto.tv/channels/65d92a8c8b24c80008e285c0/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
+    <rating>
+      <value>no rating</value>
+    </rating>
+  </programme>
+  <programme start="20270103070000 +0000" stop="20270103073000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <date>20270103</date>
+    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
+  </programme>
+  <programme start="20270103073000 +0000" stop="20270103080000 +0000" channel="BBCNews.uk">
     <title lang="en">TechXplore</title>
     <sub-title lang="en">Tokyo Deaflymmpics</sub-title>
     <desc lang="en">Paul Carter travels to Japan to dive into the Deaflympics, where elite performance meets cutting-edge innovation to smash barriers and supercharge inclusion.</desc>
@@ -778,40 +667,13 @@
     <category lang="en">Explore</category>
     <image>https://metadata-static.plex.tv/f/gracenote/f2d872ef419305950851e54d2699a9b6.jpg</image>
   </programme>
-  <programme start="20270102130000 +0000" stop="20270102133000 +0000" channel="BBCNews.uk">
+  <programme start="20270103080000 +0000" stop="20270103083000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20270102</date>
+    <date>20270103</date>
     <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
   </programme>
-  <programme start="20270102133000 +0000" stop="20270102140000 +0000" channel="BBCNews.uk">
-    <title lang="en">The Climate Question</title>
-    <sub-title lang="en">Does Clean Tech Harm the Planet?</sub-title>
-    <desc lang="en">The clean technology transition is driving huge demand for lithium and copper; the author James Crawford has been to Chile and the USA to investigate the past and future of mining these metals.</desc>
-    <date>20261224</date>
-    <category lang="en">News</category>
-    <category lang="en">Bingeworthy</category>
-    <image>https://metadata-static.plex.tv/4/gracenote/40199cacbefaebe9bd6791efaaf98903.jpg</image>
-  </programme>
-  <programme start="20270102140000 +0000" stop="20270102143000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20270102</date>
-    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
-  </programme>
-  <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="BBCNews.uk">
-    <title lang="en">Fighting For Freedom: Bilal Fawaz</title>
-    <desc lang="en">The story of the British champion boxer who remains without a British passport after living in the country for more than two decades.</desc>
-    <date>20270102</date>
-    <image>https://metadata-static.plex.tv/a/gracenote/ae04a7536dacf596f830a3fa2b82d76c.jpg</image>
-  </programme>
-  <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20270102</date>
-    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
-  </programme>
-  <programme start="20270102153000 +0000" stop="20270102160000 +0000" channel="BBCNews.uk">
+  <programme start="20270103083000 +0000" stop="20270103090000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <sub-title lang="en">Artemis II: Return to the Moon</sub-title>
     <desc lang="en">Four astronauts; one historic mission; watch as the crew of Artemis II wave goodbye to Earth, their family and friends to make a mark in the story of space travel.</desc>
@@ -820,34 +682,70 @@
     <category lang="en">Bingeworthy</category>
     <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
   </programme>
-  <programme start="20270102160000 +0000" stop="20270102163000 +0000" channel="BBCNews.uk">
+  <programme start="20270103090000 +0000" stop="20270103100000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20270102</date>
+    <date>20270103</date>
     <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
   </programme>
-  <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="BBCNews.uk">
-    <title lang="en">The Engineers</title>
-    <sub-title lang="en">Flying at the Edge</sub-title>
-    <desc lang="en">Aviation is being reimagined: vertical take-off passenger cars for cities, hydrogen-powered planes for zero-carbon travel, and hypersonic flights cutting London-Sydney to under two hours worldwide.</desc>
-    <date>20260821</date>
-    <category lang="en">News</category>
+  <programme start="20270103100000 +0000" stop="20270103103000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <date>20270103</date>
+    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
+  </programme>
+  <programme start="20270103103000 +0000" stop="20270103110000 +0000" channel="BBCNews.uk">
+    <title lang="en">Focus on Africa</title>
+    <sub-title lang="en">The Conversation</sub-title>
+    <desc lang="en">This week, Focus on Africa: The Conversation explores a shift in Africa's migration story, as diaspora Africans raised in the West return home, sharing personal experiences and perspectives.</desc>
+    <date>20260704</date>
+    <category lang="en">Documentary</category>
+    <category lang="en">Nature</category>
     <category lang="en">Bingeworthy</category>
-    <image>https://metadata-static.plex.tv/b/gracenote/b4b2a3d289af8d957003ec5887e20aa1.jpg</image>
+    <category lang="en">Explore</category>
+    <image>https://metadata-static.plex.tv/d/gracenote/d056cf562de3e5d8112ea1f885bff352.jpg</image>
   </programme>
-  <programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="BBCNews.uk">
+  <programme start="20270103110000 +0000" stop="20270103113000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20270102</date>
+    <date>20270103</date>
     <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
   </programme>
-  <programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="BBCNews.uk">
+  <programme start="20270103113000 +0000" stop="20270103120000 +0000" channel="BBCNews.uk">
+    <title lang="en">The President's Path</title>
+    <sub-title lang="en">A Year in Review - Part 2</sub-title>
+    <desc lang="en">Caitríona Perry, Sumi Somaskanda, Courtney Subramanian and Bernd Debusmann Jr. look back on U.S. politics during the second half of 2025.</desc>
+    <date>20251226</date>
+    <category lang="en">News</category>
+    <category lang="en">Politics</category>
+    <category lang="en">Talk</category>
+    <category lang="en">Bingeworthy</category>
+    <image>https://metadata-static.plex.tv/9/gracenote/9118d0891cbbb9bd1bb062e2180d5948.jpg</image>
+  </programme>
+  <programme start="20270103120000 +0000" stop="20270103123000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20270102</date>
+    <date>20270103</date>
     <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
   </programme>
-  <programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="BBCNews.uk">
+  <programme start="20270103123000 +0000" stop="20270103130000 +0000" channel="BBCNews.uk">
+    <title lang="en">The Travel Show</title>
+    <sub-title lang="en">Brazil: Wild in the Ocean</sub-title>
+    <desc lang="en">Zoologist and nature enthusiast, Lira Valencia heads to Brazil's coastline.</desc>
+    <date>20261121</date>
+    <category lang="en">Travel</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Bingeworthy</category>
+    <category lang="en">Explore</category>
+    <image>https://metadata-static.plex.tv/c/gracenote/c6408028e2570697a5b0d1c937524bf1.jpg</image>
+  </programme>
+  <programme start="20270103130000 +0000" stop="20270103133000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <date>20270103</date>
+    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
+  </programme>
+  <programme start="20270103133000 +0000" stop="20270103140000 +0000" channel="BBCNews.uk">
     <title lang="en">Tech Now</title>
     <sub-title lang="en">Weather Balloons: Forecasting the Future</sub-title>
     <desc lang="en">Alasdair Keane is in San Francisco to see high-altitude balloons improving weather forecasting; Adrienne Murray is in Iceland exploring tech being used to detect and protect from volcanoes.</desc>
@@ -860,183 +758,154 @@
     <category lang="en">Explore</category>
     <image>https://metadata-static.plex.tv/5/gracenote/56f84dde048ccd6c6515ec5d686cdb4a.jpg</image>
   </programme>
-  <programme start="20270102190000 +0000" stop="20270102193000 +0000" channel="BBCNews.uk">
+  <programme start="20270103140000 +0000" stop="20270103143000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20270102</date>
+    <date>20270103</date>
     <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
   </programme>
-  <programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="BBCNews.uk">
-    <title lang="en">The Travel Show</title>
-    <sub-title lang="en">Brazil: Wild in the Ocean</sub-title>
-    <desc lang="en">Zoologist and nature enthusiast, Lira Valencia heads to Brazil's coastline.</desc>
-    <date>20261121</date>
+  <programme start="20270103143000 +0000" stop="20270103150000 +0000" channel="BBCNews.uk">
+    <title lang="en">Clive Myrie's African Adventure</title>
+    <sub-title lang="en">Accra</sub-title>
+    <desc lang="en">Clive gets a restyle at one of the world's biggest second-hand markets, learns Ghanaian grooves from Beyoncé video star Dance God Lloyd and learns the art of fantasy coffins.</desc>
+    <date>20260129</date>
     <category lang="en">Travel</category>
     <category lang="en">Documentary</category>
     <category lang="en">Bingeworthy</category>
     <category lang="en">Explore</category>
-    <image>https://metadata-static.plex.tv/c/gracenote/c6408028e2570697a5b0d1c937524bf1.jpg</image>
+    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
+    <episode-num system="onscreen">S01E04</episode-num>
+    <image>https://metadata-static.plex.tv/7/gracenote/7ddd863f00b42e03349baa2b8ff9dd91.jpg</image>
   </programme>
-  <programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="BBCNews.uk">
+  <programme start="20270103150000 +0000" stop="20270103153000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20270102</date>
+    <date>20270103</date>
     <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
   </programme>
-  <programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="BBCNews.uk">
-    <title lang="en">The Climate Question</title>
-    <sub-title lang="en">Does Clean Tech Harm the Planet?</sub-title>
-    <desc lang="en">The clean technology transition is driving huge demand for lithium and copper; the author James Crawford has been to Chile and the USA to investigate the past and future of mining these metals.</desc>
-    <date>20261224</date>
+  <programme start="20270103153000 +0000" stop="20270103160000 +0000" channel="BBCNews.uk">
+    <title lang="en">The President's Path</title>
+    <sub-title lang="en">A Year in Review - Part 2</sub-title>
+    <desc lang="en">Caitríona Perry, Sumi Somaskanda, Courtney Subramanian and Bernd Debusmann Jr. look back on U.S. politics during the second half of 2025.</desc>
+    <date>20251226</date>
     <category lang="en">News</category>
+    <category lang="en">Politics</category>
+    <category lang="en">Talk</category>
     <category lang="en">Bingeworthy</category>
-    <image>https://metadata-static.plex.tv/4/gracenote/40199cacbefaebe9bd6791efaaf98903.jpg</image>
+    <image>https://metadata-static.plex.tv/9/gracenote/9118d0891cbbb9bd1bb062e2180d5948.jpg</image>
   </programme>
-  <programme start="20270102210000 +0000" stop="20270102220000 +0000" channel="BBCNews.uk">
+  <programme start="20270103160000 +0000" stop="20270103163000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20270102</date>
+    <date>20270103</date>
     <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
   </programme>
-  <programme start="20270102220000 +0000" stop="20270102230000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20270102</date>
-    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
-  </programme>
-  <programme start="20270102230000 +0000" stop="20270102233000 +0000" channel="BBCNews.uk">
-    <title lang="en">BBC News</title>
-    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
-    <date>20270102</date>
-    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
-  </programme>
-  <programme start="20270102233000 +0000" stop="20270103000000 +0000" channel="BBCNews.uk">
+  <programme start="20270103163000 +0000" stop="20270103170000 +0000" channel="BBCNews.uk">
     <title lang="en">Talking Business</title>
     <desc lang="en">The host sits down with experts to shed light on various issues from the business world and interviews them on the latest innovations in technology.</desc>
-    <date>20270102</date>
+    <date>20270103</date>
     <image>https://metadata-static.plex.tv/5/gracenote/5cd168d729371271e3c4721f24b2ff1e.jpg</image>
   </programme>
-  <programme start="20270103000000 +0000" stop="20270106233000 +0000" channel="BBCNews.uk">
+  <programme start="20270103170000 +0000" stop="20270103180000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <date>20270103</date>
+    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
+  </programme>
+  <programme start="20270103180000 +0000" stop="20270103183000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <date>20270103</date>
+    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
+  </programme>
+  <programme start="20270103183000 +0000" stop="20270103190000 +0000" channel="BBCNews.uk">
+    <title lang="en">Focus on Africa</title>
+    <sub-title lang="en">The Conversation</sub-title>
+    <desc lang="en">This week, Focus on Africa: The Conversation explores a shift in Africa's migration story, as diaspora Africans raised in the West return home, sharing personal experiences and perspectives.</desc>
+    <date>20260704</date>
+    <category lang="en">Documentary</category>
+    <category lang="en">Nature</category>
+    <category lang="en">Bingeworthy</category>
+    <category lang="en">Explore</category>
+    <image>https://metadata-static.plex.tv/d/gracenote/d056cf562de3e5d8112ea1f885bff352.jpg</image>
+  </programme>
+  <programme start="20270103190000 +0000" stop="20270103193000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <date>20270103</date>
+    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
+  </programme>
+  <programme start="20270103193000 +0000" stop="20270103200000 +0000" channel="BBCNews.uk">
+    <title lang="en">TechXplore</title>
+    <sub-title lang="en">Tokyo Deaflymmpics</sub-title>
+    <desc lang="en">Paul Carter travels to Japan to dive into the Deaflympics, where elite performance meets cutting-edge innovation to smash barriers and supercharge inclusion.</desc>
+    <date>20260214</date>
+    <category lang="en">Science</category>
+    <category lang="en">Technology</category>
+    <category lang="en">News</category>
+    <category lang="en">Bingeworthy</category>
+    <category lang="en">Explore</category>
+    <image>https://metadata-static.plex.tv/f/gracenote/f2d872ef419305950851e54d2699a9b6.jpg</image>
+  </programme>
+  <programme start="20270103200000 +0000" stop="20270103203000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <date>20270103</date>
+    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
+  </programme>
+  <programme start="20270103203000 +0000" stop="20270103210000 +0000" channel="BBCNews.uk">
+    <title lang="en">Clive Myrie's African Adventure</title>
+    <sub-title lang="en">Accra</sub-title>
+    <desc lang="en">Clive gets a restyle at one of the world's biggest second-hand markets, learns Ghanaian grooves from Beyoncé video star Dance God Lloyd and learns the art of fantasy coffins.</desc>
+    <date>20260129</date>
+    <category lang="en">Travel</category>
+    <category lang="en">Documentary</category>
+    <category lang="en">Bingeworthy</category>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
+    <episode-num system="onscreen">S01E04</episode-num>
+    <image>https://metadata-static.plex.tv/7/gracenote/7ddd863f00b42e03349baa2b8ff9dd91.jpg</image>
+  </programme>
+  <programme start="20270103210000 +0000" stop="20270103220000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <date>20270103</date>
+    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
+  </programme>
+  <programme start="20270103220000 +0000" stop="20270103230000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <date>20270103</date>
+    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
+  </programme>
+  <programme start="20270103230000 +0000" stop="20270103233000 +0000" channel="BBCNews.uk">
+    <title lang="en">BBC News</title>
+    <desc lang="en">Twenty-four hours a day, the latest national and international stories as they break.</desc>
+    <date>20270103</date>
+    <image>https://metadata-static.plex.tv/2/gracenote/24e292e90bf65112140de258520c9279.jpg</image>
+  </programme>
+  <programme start="20270103233000 +0000" stop="20270104000000 +0000" channel="BBCNews.uk">
+    <title lang="en">The President's Path</title>
+    <sub-title lang="en">A Year in Review - Part 2</sub-title>
+    <desc lang="en">Caitríona Perry, Sumi Somaskanda, Courtney Subramanian and Bernd Debusmann Jr. look back on U.S. politics during the second half of 2025.</desc>
+    <date>20251226</date>
+    <category lang="en">News</category>
+    <category lang="en">Politics</category>
+    <category lang="en">Talk</category>
+    <category lang="en">Bingeworthy</category>
+    <image>https://metadata-static.plex.tv/9/gracenote/9118d0891cbbb9bd1bb062e2180d5948.jpg</image>
+  </programme>
+  <programme start="20270104000000 +0000" stop="20270107233000 +0000" channel="BBCNews.uk">
     <title lang="en">BBC News</title>
     <sub-title lang="en">BBC News</sub-title>
     <desc lang="en">no info available</desc>
-    <date>20270101</date>
+    <date>20270102</date>
     <category lang="en">no info available</category>
     <category lang="en">no info available</category>
     <icon src="https://images.pluto.tv/channels/65d92a8c8b24c80008e285c0/featuredImage.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=1600" />
     <rating>
       <value>no rating</value>
     </rating>
-  </programme>
-  <programme start="20270101060400 +0000" stop="20270101070600 +0000" channel="History.si">
-    <title lang="en">Mysteries Unearthed with Danny Trejo</title>
-    <desc lang="en">Host Danny Trejo explores stunning discoveries including a deadly find under a national park, a Nazi-era weapon sunk near New Jersey and more.</desc>
-  </programme>
-  <programme start="20270101070600 +0000" stop="20270101080500 +0000" channel="History.si">
-    <title lang="en">Mysteries Unearthed with Danny Trejo</title>
-    <desc lang="en">From James Bond's legendary submarine car uncovered in a storage unit, to a rock-and-roll guitar with a past as loud as its sound, and locomotives resting side by side on the ocean floor.</desc>
-  </programme>
-  <programme start="20270101080500 +0000" stop="20270101090100 +0000" channel="History.si">
-    <title lang="en">Mysteries Unearthed with Danny Trejo</title>
-    <desc lang="en">The world's greatest fortunes often surface in the most unlikely places. From a Fabergé egg found at a humble flea market, to rare baseball cards hidden inside an old piano, or even a backyard sapphir</desc>
-  </programme>
-  <programme start="20270101090100 +0000" stop="20270101093000 +0000" channel="History.si">
-    <title lang="en">Paid Program</title>
-    <desc lang="en">Sponsored television programming.</desc>
-  </programme>
-  <programme start="20270101093000 +0000" stop="20270101100000 +0000" channel="History.si">
-    <title lang="en">Paid Program</title>
-    <desc lang="en">Sponsored television programming.</desc>
-  </programme>
-  <programme start="20270101100000 +0000" stop="20270101103000 +0000" channel="History.si">
-    <title lang="en">Paid Program</title>
-    <desc lang="en">Sponsored television programming.</desc>
-  </programme>
-  <programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="History.si">
-    <title lang="en">Paid Program</title>
-    <desc lang="en">Sponsored television programming.</desc>
-  </programme>
-  <programme start="20270101110000 +0000" stop="20270101113000 +0000" channel="History.si">
-    <title lang="en">Amazing Facts</title>
-    <desc lang="en">World-renowned pastor Doug Batchelor presents interested viewers and members of his faithful congregation with a studious hour of spiritually relevant topics, including Bible prophecies, messages from</desc>
-    <category lang="en">Documentary</category>
-    <category lang="en">News</category>
-  </programme>
-  <programme start="20270101113000 +0000" stop="20270101120000 +0000" channel="History.si">
-    <title lang="en">David Jeremiah</title>
-    <desc lang="en">A message of hope from David Jeremiah of Turning Point.</desc>
-  </programme>
-  <programme start="20270101120000 +0000" stop="20270101130000 +0000" channel="History.si">
-    <title lang="en">The UnBelievable with Dan Aykroyd</title>
-    <desc lang="en">Uncover the wild beginnings behind ordinary objects, legendary figures, and even the sayings we use every day. Why did Abraham Lincoln once step into the wrestling ring? How do million-dollar birds pr</desc>
-  </programme>
-  <programme start="20270101130000 +0000" stop="20270101140000 +0000" channel="History.si">
-    <title lang="en">The UnBelievable with Dan Aykroyd</title>
-    <desc lang="en">They say seeing is believing-but these sightings will make you question everything. From stone-throwing jungle apes, to swarms of sinister clowns stalking the suburbs, to skies raining down murderous</desc>
-  </programme>
-  <programme start="20270101140000 +0000" stop="20270101150000 +0000" channel="History.si">
-    <title lang="en">The UnBelievable with Dan Aykroyd</title>
-    <desc lang="en">From donkey baseball and octopus wrestling to a scientist who swallows uranium, these are the jaw-dropping spectacles that left crowds in awe.</desc>
-  </programme>
-  <programme start="20270101150000 +0000" stop="20270101160000 +0000" channel="History.si">
-    <title lang="en">The UnBelievable with Dan Aykroyd</title>
-    <desc lang="en">Host Dan Aykroyd explores strange sports throughout history, including toe wrestling, a pageant for the world's ugliest pets and more.</desc>
-  </programme>
-  <programme start="20270101160000 +0000" stop="20270101170000 +0000" channel="History.si">
-    <title lang="en">The UnBelievable with Dan Aykroyd</title>
-    <desc lang="en">The world is full of creatures who make you look twice.</desc>
-  </programme>
-  <programme start="20270101170000 +0000" stop="20270101180000 +0000" channel="History.si">
-    <title lang="en">The UnBelievable with Dan Aykroyd</title>
-    <desc lang="en">Host Dan Aykroyd explores historical tales of revenge, including a man who built a homemade tank to settle a zoning dispute, an emperor who had his wife's lover pickled and more.</desc>
-  </programme>
-  <programme start="20270101180000 +0000" stop="20270101190000 +0000" channel="History.si">
-    <title lang="en">The UnBelievable with Dan Aykroyd</title>
-    <desc lang="en">Some of Earth's most remarkable creatures push the limits of belief - from a headless chicken who toured the nation, to a goat who tipped the scales of war, to dolphins drafted into Cold War espionage</desc>
-  </programme>
-  <programme start="20270101190000 +0000" stop="20270101200000 +0000" channel="History.si">
-    <title lang="en">The UnBelievable with Dan Aykroyd</title>
-    <desc lang="en">Host Dan Aykroyd explores bizarre experiments and tests, including using monkey glands to achieve immortality, hypnotizing secret assassins, and more.</desc>
-  </programme>
-  <programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="History.si">
-    <title lang="en">The UnBelievable with Dan Aykroyd</title>
-    <desc lang="en">Host Dan Aykroyd explores stories of fantastic creatures, including a bear that fought for the Allies in World War II, evidence of real-life hobbit-humans in ancient Indonesia, Canadian gerbils traine</desc>
-  </programme>
-  <programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="History.si">
-    <title lang="en">The UnBelievable with Dan Aykroyd</title>
-    <desc lang="en">Host Dan Aykroyd explores strange afflictions throughout history, including a family with blue skin, a girl with a strange allergy and a laughing plague.</desc>
-  </programme>
-  <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="History.si">
-    <title lang="en">The UnBelievable with Dan Aykroyd</title>
-    <desc lang="en">Host Dan Aykroyd explores strange locales across the world, including a city with a commuter zipline, a town full of monkeys and more.</desc>
-  </programme>
-  <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="History.si">
-    <title lang="en">The UnBelievable with Dan Aykroyd</title>
-    <desc lang="en">History is full of people pushing the limits, but some are more astonishing than others. Like the man who single-handedly liberated a town during World War II. Or an epic robbery in Buenos Aires that</desc>
-  </programme>
-  <programme start="20270102000000 +0000" stop="20270102010000 +0000" channel="History.si">
-    <title lang="en">The UnBelievable with Dan Aykroyd</title>
-    <desc lang="en">Host Dan Aykroyd explores strange discoveries through history, including a severed foot on a beach or evidence of supposed tiny aliens from outer space.</desc>
-  </programme>
-  <programme start="20270102010000 +0000" stop="20270102020000 +0000" channel="History.si">
-    <title lang="en">The UnBelievable with Dan Aykroyd</title>
-    <desc lang="en">Actor Dan Aykroyd hosts explorations of unbelievable inventions, creatures and more.</desc>
-  </programme>
-  <programme start="20270102020000 +0000" stop="20270102030300 +0000" channel="History.si">
-    <title lang="en">The UnBelievable with Dan Aykroyd</title>
-    <desc lang="en">Actor Dan Aykroyd hosts explorations of unbelievable inventions, creatures and more.</desc>
-  </programme>
-  <programme start="20270102030300 +0000" stop="20270102040500 +0000" channel="History.si">
-    <title lang="en">The UnBelievable with Dan Aykroyd</title>
-    <desc lang="en">Host Dan Aykroyd explores unconventional weapons, including pigeon-manned missiles, a firearm-equipped helmet and incendiary sports gear.</desc>
-  </programme>
-  <programme start="20270102040500 +0000" stop="20270102050300 +0000" channel="History.si">
-    <title lang="en">The UnBelievable with Dan Aykroyd</title>
-    <desc lang="en">When the sun sets, strange things come alive. Imagine a full-scale war waged against thousands of invading frogs, an artist who only paints while sleepwalking, and battlefield wounds that literally gl</desc>
-  </programme>
-  <programme start="20270102050300 +0000" stop="20270102060500 +0000" channel="History.si">
-    <title lang="en">The UnBelievable with Dan Aykroyd</title>
-    <desc lang="en">Actor Dan Aykroyd hosts explorations of unbelievable inventions, creatures and more.</desc>
   </programme>
   <programme start="20270102060500 +0000" stop="20270102070600 +0000" channel="History.si">
     <title lang="en">The UnBelievable with Dan Aykroyd</title>
@@ -1191,288 +1060,178 @@
       <value>V</value>
     </rating>
   </programme>
-  <programme start="20261231235901 +0000" stop="20270101005747 +0000" channel="LoveNature.ca">
-    <title lang="en">Surviving the Serengeti</title>
-    <desc lang="en">Watch seasonal rains push an epic animal migration into Serengeti National Park.</desc>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>PG</value>
+  <programme start="20270103070600 +0000" stop="20270103080500 +0000" channel="History.si">
+    <title lang="en">World War II with Tom Hanks</title>
+    <desc lang="en">The most terrible weapon ever created will change the course of the war in the Pacific.</desc>
+    <rating system="MPA">
+      <value>V</value>
     </rating>
-    <image>http://d190bhqtoid3b.cloudfront.net/Images/S3/LNENG/HF_A01054943.jpg</image>
   </programme>
-  <programme start="20270101005747 +0000" stop="20270101015809 +0000" channel="LoveNature.ca">
-    <title lang="en">Guardians Of The Wild</title>
-    <sub-title lang="en">Predators Uncovered</sub-title>
-    <desc lang="en">Learn what studying carnivores can tell scientists about the valley’s ecosystem.</desc>
-    <date>20180419</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
-    <episode-num system="onscreen">S01E03</episode-num>
-    <rating>
-      <value>PG</value>
+  <programme start="20270103080500 +0000" stop="20270103090100 +0000" channel="History.si">
+    <title lang="en">World War II with Tom Hanks</title>
+    <desc lang="en">The immediate aftermath of World War II reshaped global politics for decades to come. The two great victors went from allies to adversaries.</desc>
+    <rating system="MPA">
+      <value>V</value>
     </rating>
-    <image>https://image.tmdb.org/t/p/original/o9nzVqTcp5Wq5kGNUubQ1aO7gLu.jpg</image>
   </programme>
-  <programme start="20270101015809 +0000" stop="20270101025630 +0000" channel="LoveNature.ca">
-    <title lang="en">Babies of the Plains</title>
-    <desc lang="en">Learn the rules of play, patience, and survival with Africa’s youngest wildlife.</desc>
-    <category lang="en">Explore</category>
-    <rating>
-      <value>PG</value>
+  <programme start="20270103090100 +0000" stop="20270103110000 +0000" channel="History.si">
+    <title lang="en">CSN Mint</title>
+    <desc lang="en">Learn about the wonderful world of Coin Collecting.</desc>
+  </programme>
+  <programme start="20270103110000 +0000" stop="20270103120000 +0000" channel="History.si">
+    <title lang="en">CSN Mint</title>
+    <desc lang="en">Learn about the wonderful world of Coin Collecting.</desc>
+  </programme>
+  <programme start="20270103120000 +0000" stop="20270103130000 +0000" channel="History.si">
+    <title lang="en">Modern Marvels</title>
+    <desc lang="en">Examined are hi-tech innovations in military equipment, such as advanced training facilities and tents, GPS-guided air drops, fire-retardant uniforms and other gear designed for the protecting the mod</desc>
+    <category lang="en">Documentary</category>
+  </programme>
+  <programme start="20270103130000 +0000" stop="20270103140000 +0000" channel="History.si">
+    <title lang="en">Modern Marvels: WWII</title>
+    <desc lang="en">WWIl unleashes revolutionary superweapons that redefine warfare. From Britain's Bouncing Bomb and Grand Slam, to America's B-29 Superfortress, these innovations shatter defences and lay the groundwork</desc>
+    <rating system="MPA">
+      <value>V</value>
     </rating>
-    <image>http://d190bhqtoid3b.cloudfront.net/Images/S3/LNENG/series_babiesoftheplains_2x3.jpg</image>
   </programme>
-  <programme start="20270101025630 +0000" stop="20270101035510 +0000" channel="LoveNature.ca">
-    <title lang="en">Africa's Wild Horizons</title>
-    <sub-title lang="en">Africa's Great Oasis - The Okavango</sub-title>
-    <desc lang="en">Experience a lush, beautiful, and life-giving delta in the Kalahari Desert.</desc>
-    <date>20160326</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
-    <episode-num system="onscreen">S01E03</episode-num>
-    <rating>
-      <value>PG</value>
+  <programme start="20270103140000 +0000" stop="20270103150000 +0000" channel="History.si">
+    <title lang="en">Modern Marvels: WWII</title>
+    <desc lang="en">From blasting through mountains, to building gigantic infrastructure across the sea, to the biggest battleship in history, and iconic builds like the Pentagon and the Maginot Line, WWll engineering is</desc>
+    <rating system="MPA">
+      <value>V</value>
     </rating>
-    <image>https://image.tmdb.org/t/p/original/yb9IOu3Okce3VtzaeOeA7ITiKPQ.jpg</image>
   </programme>
-  <programme start="20270101035510 +0000" stop="20270101045529 +0000" channel="LoveNature.ca">
-    <title lang="en">Brazil Untamed</title>
-    <sub-title lang="en">Jaguar Den</sub-title>
-    <desc lang="en">See a young jaguar test his hunting skills on a surprisingly powerful caiman.</desc>
-    <date>20160507</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
-    <episode-num system="onscreen">S01E04</episode-num>
-    <rating>
-      <value>PG</value>
+  <programme start="20270103150000 +0000" stop="20270103160000 +0000" channel="History.si">
+    <title lang="en">Modern Marvels: WWII</title>
+    <desc lang="en">Necessity sparks wartime ingenuity, turning compact tools into powerful weapons. From the Bazooka and Cavity Magnetron radar, to the Enigma code machine, engineers and scientists create faster, smarte</desc>
+    <rating system="MPA">
+      <value>V</value>
     </rating>
-    <image>https://image.tmdb.org/t/p/original/jMqsB3OIpMwVJilZHGX6wtIqTJz.jpg</image>
   </programme>
-  <programme start="20270101045529 +0000" stop="20270101055549 +0000" channel="LoveNature.ca">
-    <title lang="en">Brazil Untamed</title>
-    <sub-title lang="en">Cat Country</sub-title>
-    <desc lang="en">See how scientists track elusive ocelots, which are coming back to the Pantanal.</desc>
-    <date>20160514</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.4.0/1</episode-num>
-    <episode-num system="onscreen">S01E05</episode-num>
-    <rating>
-      <value>PG</value>
+  <programme start="20270103160000 +0000" stop="20270103170000 +0000" channel="History.si">
+    <title lang="en">World War II with Tom Hanks</title>
+    <desc lang="en">In September 1939, Germany invades Poland, setting the stage for the most destructive war in history.</desc>
+    <rating system="MPA">
+      <value>V</value>
     </rating>
-    <image>https://image.tmdb.org/t/p/original/fJAYikk5YTAWiI84Abw5CFV61rb.jpg</image>
   </programme>
-  <programme start="20270101055549 +0000" stop="20270101065610 +0000" channel="LoveNature.ca">
-    <title lang="en">Africa's Hunters</title>
-    <sub-title lang="en">The Misfits</sub-title>
-    <desc lang="en">A young lion cub must conquer overwhelming hardships to survive.</desc>
-    <date>20170420</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
-    <episode-num system="onscreen">S01E04</episode-num>
-    <rating>
-      <value>PG</value>
+  <programme start="20270103170000 +0000" stop="20270103180000 +0000" channel="History.si">
+    <title lang="en">World War II with Tom Hanks</title>
+    <desc lang="en">After toppling the Netherlands and Belgium, Nazi Germany pushes further west. The Allies scramble to support France as Churchill is forced to defend Britain from the skies and FDR rushes to mobilize w</desc>
+    <rating system="MPA">
+      <value>V</value>
     </rating>
-    <image>https://image.tmdb.org/t/p/original/7D3cMSPB8xDw1ksmj2RiGEnkHlt.jpg</image>
   </programme>
-  <programme start="20270101065610 +0000" stop="20270101075448 +0000" channel="LoveNature.ca">
-    <title lang="en">Waterworld Africa</title>
-    <sub-title lang="en">Urban Penguins</sub-title>
-    <desc lang="en">Living alongside humans tests an unusual colony of African penguins.</desc>
-    <date>20160806</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
-    <episode-num system="onscreen">S01E03</episode-num>
-    <rating>
-      <value>PG</value>
+  <programme start="20270103180000 +0000" stop="20270103190000 +0000" channel="History.si">
+    <title lang="en">World War II with Tom Hanks</title>
+    <desc lang="en">The story of Operation Barbarossa, Hitler's massive surprise invasion of the Soviet Union in 1941, the largest and costliest land offensive in human history.</desc>
+    <rating system="MPA">
+      <value>V</value>
     </rating>
-    <image>https://metadata-static.plex.tv/4/cb525b2a0e/4cb174e215ea871a2b4466a44703add8.jpg</image>
   </programme>
-  <programme start="20270101075448 +0000" stop="20270101085325 +0000" channel="LoveNature.ca">
-    <title lang="en">Waterworld Africa</title>
-    <sub-title lang="en">Precious Waters</sub-title>
-    <desc lang="en">Competition for water heats up during the long dry season in Africa’s savannas.</desc>
-    <date>20160813</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
-    <episode-num system="onscreen">S01E04</episode-num>
-    <rating>
-      <value>PG</value>
+  <programme start="20270103190000 +0000" stop="20270103200000 +0000" channel="History.si">
+    <title lang="en">World War II with Tom Hanks</title>
+    <desc lang="en">Japan escalates their war in China, drawing increasing US sanctions and widespread outrage. Driven by resource shortages and military ideology, Japan attacks Pearl Harbor in a move that will reshape t</desc>
+    <rating system="MPA">
+      <value>V</value>
     </rating>
-    <image>https://metadata-static.plex.tv/3/gracenote/3b7fd873a6feb715c556eb94b50fb311.jpg</image>
   </programme>
-  <programme start="20270101085325 +0000" stop="20270101095620 +0000" channel="LoveNature.ca">
-    <title lang="en">Wild Hunters</title>
-    <sub-title lang="en">Cats</sub-title>
-    <desc lang="en">See how wildcats’ strength and agility make them deadly killing machines.</desc>
-    <date>20190804</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>PG</value>
+  <programme start="20270103200000 +0000" stop="20270103210000 +0000" channel="History.si">
+    <title lang="en">World War II with Tom Hanks</title>
+    <desc lang="en">How America's battle to control the seas against the terrifying German U-boats in the Atlantic and Japan's fearsome Navy in the Pacific ultimately turns the tide of the war.</desc>
+    <rating system="MPA">
+      <value>V</value>
     </rating>
-    <image>https://image.tmdb.org/t/p/original/vdEiE3AEO3iajn37jO1EgpAvVZP.jpg</image>
   </programme>
-  <programme start="20270101095620 +0000" stop="20270101110000 +0000" channel="LoveNature.ca">
-    <title lang="en">Leopard Dynasty The Rise of Rana</title>
-    <desc lang="en">See a young leopard battle his ruthless father to become the king of the forest.</desc>
-    <date>19920427</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>http://d190bhqtoid3b.cloudfront.net/Images/S3/LNENG/HF_A01055735.jpg</image>
+  <programme start="20270103210000 +0000" stop="20270103220000 +0000" channel="History.si">
+    <title lang="en">American Pickers</title>
+    <sub-title lang="en">No Instructions Needed</sub-title>
+    <desc lang="en">Mike and Jersey look through a huge collection of early tech while Robbie investigates a one-of-a-kind mystery car with no owner's manual.</desc>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <episode-num system="xmltv_ns">25.28.0/1</episode-num>
+    <episode-num system="onscreen">S26E29</episode-num>
   </programme>
-  <programme start="20270101110000 +0000" stop="20270101115838 +0000" channel="LoveNature.ca">
-    <title lang="en">Waterworld Africa</title>
-    <sub-title lang="en">The Blue Lagoon</sub-title>
-    <desc lang="en">An extraordinary South African cove hosts an abundance of marine and bird life.</desc>
-    <date>20160820</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.4.0/1</episode-num>
-    <episode-num system="onscreen">S01E05</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>https://metadata-static.plex.tv/d/cb525b2a0e/def21b197421fe3da34bea24b0adf378.jpg</image>
+  <programme start="20270103220000 +0000" stop="20270103230000 +0000" channel="History.si">
+    <title lang="en">American Pickers</title>
+    <sub-title lang="en">Mega Pick Madness</sub-title>
+    <desc lang="en">A piece of Civil Rights history; a rare Schwinn Paramount; a folk-art masterpiece.</desc>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <episode-num system="xmltv_ns">23.13.0/1</episode-num>
+    <episode-num system="onscreen">S24E14</episode-num>
   </programme>
-  <programme start="20270101115838 +0000" stop="20270101125716 +0000" channel="LoveNature.ca">
-    <title lang="en">Waterworld Africa</title>
-    <sub-title lang="en">The Chobe River</sub-title>
-    <desc lang="en">A great African river becomes a magnet for wildlife during the dry season.</desc>
-    <date>20160827</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.5.0/1</episode-num>
-    <episode-num system="onscreen">S01E06</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>https://metadata-static.plex.tv/2/cb525b2a0e/220e0e22694c3ec285cf76bba0ede8cd.jpg</image>
+  <programme start="20270103230000 +0000" stop="20270104000000 +0000" channel="History.si">
+    <title lang="en">American Pickers</title>
+    <sub-title lang="en">A Hard Rain's Gonna Fall</sub-title>
+    <desc lang="en">Mike and Frank may have a very difficult time arriving at an agreeable price while negotiating over an American sports car so rare that they have not even heard of it, but they are determined to make</desc>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <episode-num system="xmltv_ns">12.8.0/1</episode-num>
+    <episode-num system="onscreen">S13E09</episode-num>
   </programme>
-  <programme start="20270101125716 +0000" stop="20270101135935 +0000" channel="LoveNature.ca">
-    <title lang="en">After The Wildfires</title>
-    <sub-title lang="en">After the Wildfires</sub-title>
-    <desc lang="en">Probe the pivotal role fire plays in shaping Australia’s natural environment.</desc>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>http://d190bhqtoid3b.cloudfront.net/Images/S3/LNENG/HF_A01049583.jpg</image>
+  <programme start="20270104000000 +0000" stop="20270104010000 +0000" channel="History.si">
+    <title lang="en">American Pickers</title>
+    <sub-title lang="en">The Million Dollar Mistake</sub-title>
+    <desc lang="en">Frank may buy a vintage Harley Sportster from an extraordinary property in upstate New York, and after meeting a couple with a lifetime of automotive memorabilia, Frank makes a surprise appearance on</desc>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <episode-num system="xmltv_ns">7.1.0/1</episode-num>
+    <episode-num system="onscreen">S08E02</episode-num>
   </programme>
-  <programme start="20270101135935 +0000" stop="20270101150158 +0000" channel="LoveNature.ca">
-    <title lang="en">Kenya Wildlife Diaries</title>
-    <sub-title lang="en">Vanishing Wilderness</sub-title>
-    <desc lang="en">See how Lewa copes with the growing population and what it means for wildlife.</desc>
-    <date>20200106</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
-    <episode-num system="onscreen">S01E04</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>http://d190bhqtoid3b.cloudfront.net/Images/S3/LNENG/HF_A01042180.jpg</image>
+  <programme start="20270104010000 +0000" stop="20270104020200 +0000" channel="History.si">
+    <title lang="en">American Pickers</title>
+    <sub-title lang="en">Corvette Me Not</sub-title>
+    <desc lang="en">Mike searches for a classic Corvette; Robbie and Jersey go through 150 years of history on a Michigan family farm.</desc>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <episode-num system="xmltv_ns">23.4.0/1</episode-num>
+    <episode-num system="onscreen">S24E05</episode-num>
   </programme>
-  <programme start="20270101150158 +0000" stop="20270101160231 +0000" channel="LoveNature.ca">
-    <title lang="en">Guardians Of The Wild</title>
-    <sub-title lang="en">Elephant Rescue</sub-title>
-    <desc lang="en">Watch three orphaned elephants learn the skills needed to survive in the bush.</desc>
-    <date>20160924</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>https://metadata-static.plex.tv/a/cb525b2a0e/ab47f18563d4fbe9f96c3802e874e6df.jpg</image>
+  <programme start="20270104020200 +0000" stop="20270104030500 +0000" channel="History.si">
+    <title lang="en">American Pickers</title>
+    <sub-title lang="en">Junkyard Jewels</sub-title>
+    <desc lang="en">Robbie and Jersey search architectural salvage from a massive cache; Mike strives to rescue a trio of broken and beaten Porsches.</desc>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <episode-num system="xmltv_ns">18.26.0/1</episode-num>
+    <episode-num system="onscreen">S19E27</episode-num>
   </programme>
-  <programme start="20270101160231 +0000" stop="20270101170247 +0000" channel="LoveNature.ca">
-    <title lang="en">Guardians Of The Wild</title>
-    <sub-title lang="en">Camp Phoenix Herd</sub-title>
-    <desc lang="en">Meet young orphaned elephant Tafika as he reaches a big choice in his training.</desc>
-    <date>20161001</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
-    <episode-num system="onscreen">S01E02</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>https://metadata-static.plex.tv/2/cb525b2a0e/2762802b143a5d07e34753c84af526da.jpg</image>
+  <programme start="20270104030500 +0000" stop="20270104040500 +0000" channel="History.si">
+    <title lang="en">American Pickers</title>
+    <sub-title lang="en">It's a Woody</sub-title>
+    <desc lang="en">Robbie looks at a woody trailer; Mike gets a top-of-the-line mechanic to help revive a group of ultra-rare Harleys and Indians.</desc>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <episode-num system="xmltv_ns">10.17.0/1</episode-num>
+    <episode-num system="onscreen">S11E18</episode-num>
   </programme>
-  <programme start="20270101170247 +0000" stop="20270101180325 +0000" channel="LoveNature.ca">
-    <title lang="en">HF_A01059144</title>
-    <category lang="en">Explore</category>
-    <image>https://provider-static.plex.tv/epg/images/thumbnails/LoveNature_Artwork_Vertical.jpg</image>
+  <programme start="20270104040500 +0000" stop="20270104050300 +0000" channel="History.si">
+    <title lang="en">American Pickers</title>
+    <sub-title lang="en">Double Bubble Trouble</sub-title>
+    <desc lang="en">Mike and Frank go see a hot rod mechanic who possesses an expensive collection of bubbletop cars.</desc>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <episode-num system="xmltv_ns">17.8.0/1</episode-num>
+    <episode-num system="onscreen">S18E09</episode-num>
   </programme>
-  <programme start="20270101180325 +0000" stop="20270101190544 +0000" channel="LoveNature.ca">
-    <title lang="en">Pride Rules</title>
-    <sub-title lang="en">Einstein Must Go!</sub-title>
-    <desc lang="en">Learn how the pride handles a four-year-old male who has overstayed his welcome.</desc>
-    <date>20250313</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>https://image.tmdb.org/t/p/original/uWElbqwA5rrlRhjQGtrPT67Uaed.jpg</image>
+  <programme start="20270104050300 +0000" stop="20270104060400 +0000" channel="History.si">
+    <title lang="en">American Pickers</title>
+    <sub-title lang="en">Corvette Me Not</sub-title>
+    <desc lang="en">Mike searches for a classic Corvette; Robbie and Jersey go through 150 years of history on a Michigan family farm.</desc>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <episode-num system="xmltv_ns">23.4.0/1</episode-num>
+    <episode-num system="onscreen">S24E05</episode-num>
   </programme>
-  <programme start="20270101190544 +0000" stop="20270101200817 +0000" channel="LoveNature.ca">
-    <title lang="en">Pride Rules</title>
-    <sub-title lang="en">Adapt or Die</sub-title>
-    <desc lang="en">Watch Einstein try to go solo as drought and violence thin the pride’s ranks.</desc>
-    <date>20250314</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
-    <episode-num system="onscreen">S01E02</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>https://image.tmdb.org/t/p/original/gpteCBd5kFdaFqo8mR4fwPfZ3pK.jpg</image>
-  </programme>
-  <programme start="20270101200817 +0000" stop="20270101211037 +0000" channel="LoveNature.ca">
-    <title lang="en">New Kids in the Wild</title>
-    <sub-title lang="en">Dora the Baby Murqui</sub-title>
-    <desc lang="en">Learn spider monkey troop dynamics and tail-hanging technique with baby Dora.</desc>
-    <date>20230402</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">1.2.0/1</episode-num>
-    <episode-num system="onscreen">S02E03</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>https://metadata-static.plex.tv/f/cb525b2a0e/f2cb0ed1520da05f4c52045aabc3eda6.jpg</image>
-  </programme>
-  <programme start="20270101211037 +0000" stop="20270101221311 +0000" channel="LoveNature.ca">
-    <title lang="en">New Kids in the Wild</title>
-    <sub-title lang="en">Chinga The Lion Cub</sub-title>
-    <desc lang="en">Roam South Africa with a baby lioness and the pride that fights to protect her.</desc>
-    <date>20210314</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
-    <episode-num system="onscreen">S01E02</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>https://image.tmdb.org/t/p/original/qJEZFK1vAixYYa1KJQ3E2WJUevc.jpg</image>
-  </programme>
-  <programme start="20270101221311 +0000" stop="20270101231529 +0000" channel="LoveNature.ca">
-    <title lang="en">New Kids in the Wild</title>
-    <sub-title lang="en">Chico The Baby Capuchin</sub-title>
-    <desc lang="en">Explore the Brazilian forest alongside a dangerously curious baby capuchin.</desc>
-    <date>20210314</date>
-    <category lang="en">Explore</category>
-    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
-    <episode-num system="onscreen">S01E04</episode-num>
-    <rating>
-      <value>PG</value>
-    </rating>
-    <image>https://image.tmdb.org/t/p/original/hMPcSGF9qt7KjWLZK49149AcJpJ.jpg</image>
+  <programme start="20270104060400 +0000" stop="20270104070600 +0000" channel="History.si">
+    <title lang="en">American Pickers</title>
+    <sub-title lang="en">Junkyard Jewels</sub-title>
+    <desc lang="en">Robbie and Jersey search architectural salvage from a massive cache; Mike strives to rescue a trio of broken and beaten Porsches.</desc>
+    <category lang="en">Documentary</category>
+    <category lang="en">Reality</category>
+    <episode-num system="xmltv_ns">18.26.0/1</episode-num>
+    <episode-num system="onscreen">S19E27</episode-num>
   </programme>
   <programme start="20270101231529 +0000" stop="20270102001601 +0000" channel="LoveNature.ca">
     <title lang="en">Guardians Of The Wild</title>
@@ -1798,132 +1557,304 @@
     </rating>
     <image>http://d190bhqtoid3b.cloudfront.net/Images/S3/LNENG/HF_A01042250.jpg</image>
   </programme>
-  <programme start="20270101063000 +0000" stop="20270101093000 +0000" channel="Telemundo.us">
-    <title lang="en">Premios Billboard de la Música Latina</title>
-    <desc lang="en">Los Premios Billboard de la Música Latina reconocen a Rosalía con el Premio Billboard Salón de la Fama por su innovadora carrera y a Rubén Blades con el Billboard Ícono por su trayectoria.</desc>
-  </programme>
-  <programme start="20270101093000 +0000" stop="20270101100000 +0000" channel="Telemundo.us">
-    <title lang="en">Caso cerrado</title>
-    <desc lang="en">La abogada Ana María Polo resuelve toda clase problemas y conflictos, investigando cada uno de ellos para encontrar la mejor solución, viéndose envuelta en algunas ocasiones en las escandalosas batall</desc>
-    <rating system="MPA">
-      <value>L</value>
+  <programme start="20270103004827 +0000" stop="20270103014850 +0000" channel="LoveNature.ca">
+    <title lang="en">Volcanic Odysseys</title>
+    <sub-title lang="en">Restless Giants</sub-title>
+    <desc lang="en">See how Japan copes with a volcanic crisis when an island is hit by eruption.</desc>
+    <date>20200106</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">1.3.0/1</episode-num>
+    <episode-num system="onscreen">S02E04</episode-num>
+    <rating>
+      <value>PG</value>
     </rating>
+    <image>http://d190bhqtoid3b.cloudfront.net/Images/S3/LNENG/HF_A01042251.jpg</image>
   </programme>
-  <programme start="20270101100000 +0000" stop="20270101103000 +0000" channel="Telemundo.us">
-    <title lang="en">Caso cerrado</title>
-    <desc lang="en">Un accidente camino a la boda mandó al novio al hospital, ahora hay que tomar decisiones sobre su pierna, tiene el fémur destrozado, hay dos opciones: amputarla o ponerle una prótesis.</desc>
-    <rating system="MPA">
-      <value>L</value>
+  <programme start="20270103014850 +0000" stop="20270103024927 +0000" channel="LoveNature.ca">
+    <title lang="en">Volcanic Odysseys</title>
+    <sub-title lang="en">In the Path of a Volcano</sub-title>
+    <desc lang="en">Learn about two volcanoes that threaten the people living in their paths.</desc>
+    <date>20200106</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">1.4.0/1</episode-num>
+    <episode-num system="onscreen">S02E05</episode-num>
+    <rating>
+      <value>PG</value>
     </rating>
+    <image>http://d190bhqtoid3b.cloudfront.net/Images/S3/LNENG/HF_A01042252.jpg</image>
   </programme>
-  <programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="Telemundo.us">
-    <title lang="en">Caso cerrado</title>
-    <desc lang="en">La abogada Ana María Polo resuelve toda clase problemas y conflictos, investigando cada uno de ellos para encontrar la mejor solución, viéndose envuelta en algunas ocasiones en las escandalosas batall</desc>
-    <rating system="MPA">
-      <value>L</value>
+  <programme start="20270103024927 +0000" stop="20270103034923 +0000" channel="LoveNature.ca">
+    <title lang="en">Secret Life Of The Koala</title>
+    <sub-title lang="en">Koala Country</sub-title>
+    <desc lang="en">Learn how the lives of koalas vary in different parts of Australia.</desc>
+    <date>20200106</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>PG</value>
     </rating>
+    <image>http://d190bhqtoid3b.cloudfront.net/Images/S3/LNENG/HF_A01042189.jpg</image>
   </programme>
-  <programme start="20270101110000 +0000" stop="20270101120000 +0000" channel="Telemundo.us">
-    <title lang="en">Al Rojo Vivo</title>
-    <desc lang="en">Al Rojo Vivo es una de las revistas de noticias que define la agenda de la televisión en español en el EE. UU y ofrece historias nunca antes vistas que cautivan al público hispano y las presenta en un</desc>
-    <rating system="MPA">
-      <value>L</value>
+  <programme start="20270103034923 +0000" stop="20270103045001 +0000" channel="LoveNature.ca">
+    <title lang="en">Secret Life Of The Koala</title>
+    <sub-title lang="en">Breeding Season</sub-title>
+    <desc lang="en">Koala behaviour changes dramatically during mating season.</desc>
+    <date>20200106</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <rating>
+      <value>PG</value>
     </rating>
+    <image>http://d190bhqtoid3b.cloudfront.net/Images/S3/LNENG/HF_A01042190.jpg</image>
   </programme>
-  <programme start="20270101120000 +0000" stop="20270101130000 +0000" channel="Telemundo.us">
-    <title lang="en">Noticias Telemundo Ahora</title>
-    <desc lang="en">Las noticias más recientes y las historias más importantes para la comunidad latina.</desc>
-  </programme>
-  <programme start="20270101130000 +0000" stop="20270101140000 +0000" channel="Telemundo.us">
-    <title lang="en">Hoy Día</title>
-    <desc lang="en">El show de las mañanas que ofrece más entretenimiento y diversión, con contenido positivo, útil e inspirador, pero sin dejar de lado los titulares y noticias que la comunidad hispana en Estados Unidos</desc>
-  </programme>
-  <programme start="20270101140000 +0000" stop="20270101160000 +0000" channel="Telemundo.us">
-    <title lang="en">Hoy Día</title>
-    <desc lang="en">El show de las mañanas que ofrece más entretenimiento y diversión, con contenido positivo, útil e inspirador, pero sin dejar de lado los titulares y noticias que la comunidad hispana en Estados Unidos</desc>
-  </programme>
-  <programme start="20270101160000 +0000" stop="20270101180000 +0000" channel="Telemundo.us">
-    <title lang="en">Desfile de Las Rosas</title>
-  </programme>
-  <programme start="20270101180000 +0000" stop="20270101190000 +0000" channel="Telemundo.us">
-    <title lang="en">En casa con Telemundo</title>
-    <desc lang="en">Una entretenida mezcla de las noticias del entretenimiento, exclusivas con estrellas de la música, el cine y la televisión, presentaciones en vivo, y el estilo de vida de los famosos.</desc>
-  </programme>
-  <programme start="20270101190000 +0000" stop="20270101200000 +0000" channel="Telemundo.us">
-    <title lang="en">En casa con Telemundo</title>
-    <desc lang="en">Una entretenida mezcla de las noticias del entretenimiento, exclusivas con estrellas de la música, el cine y la televisión, presentaciones en vivo, y el estilo de vida de los famosos.</desc>
-  </programme>
-  <programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="Telemundo.us">
-    <title lang="en">La mesa caliente</title>
-    <desc lang="en">Un equipo de mujeres audaces y empoderadas, debate desde diversas perspectivas sobre el entretenimiento, los temas más candentes y controversiales que afectan a la comunidad latina en EE.UU.</desc>
-  </programme>
-  <programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="Telemundo.us">
-    <title lang="en">Al Rojo Vivo</title>
-    <desc lang="en">Al Rojo Vivo es una de las revistas de noticias que define la agenda de la televisión en español en el EE. UU y ofrece historias nunca antes vistas que cautivan al público hispano y las presenta en un</desc>
-    <rating system="MPA">
-      <value>L</value>
+  <programme start="20270103045001 +0000" stop="20270103052110 +0000" channel="LoveNature.ca">
+    <title lang="en">Strange Creatures</title>
+    <sub-title lang="en">Ocean Oddballs</sub-title>
+    <desc lang="en">Take a look at some (literally) shocking fish and killer crustaceans.</desc>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">1.2.0/1</episode-num>
+    <episode-num system="onscreen">S02E03</episode-num>
+    <rating>
+      <value>PG</value>
     </rating>
+    <image>http://d190bhqtoid3b.cloudfront.net/Images/S3/LNENG/HF_A01058726.jpg</image>
   </programme>
-  <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="Telemundo.us">
-    <title lang="en">En casa con Telemundo</title>
-    <desc lang="en">Una entretenida mezcla de las noticias del entretenimiento, exclusivas con estrellas de la música, el cine y la televisión, presentaciones en vivo, y el estilo de vida de los famosos.</desc>
-  </programme>
-  <programme start="20270101230000 +0000" stop="20270101233000 +0000" channel="Telemundo.us">
-    <title lang="en">Caso cerrado</title>
-    <desc lang="en">La abogada Ana María Polo resuelve toda clase problemas y conflictos, investigando cada uno de ellos para encontrar la mejor solución, viéndose envuelta en algunas ocasiones en las escandalosas batall</desc>
-    <rating system="MPA">
-      <value>L</value>
+  <programme start="20270103052110 +0000" stop="20270103062425 +0000" channel="LoveNature.ca">
+    <title lang="en">The Egg: Bursting into Life</title>
+    <desc lang="en">Look inside this miracle of nature, in all its different and magical forms.</desc>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>PG</value>
     </rating>
+    <image>http://d190bhqtoid3b.cloudfront.net/Images/S3/LNENG/HF_A01052989.jpg</image>
   </programme>
-  <programme start="20270101233000 +0000" stop="20270102000000 +0000" channel="Telemundo.us">
-    <title lang="en">Noticias Telemundo</title>
-    <desc lang="en">Julio Vaqueiro presenta Edición Noticias Telemundo, la fuente de información más confiable de la comunidad hispana en Estados Unidos, sus corresponsales ofrecen las últimas noticias y entrevistas.</desc>
-  </programme>
-  <programme start="20270102000000 +0000" stop="20270102020000 +0000" channel="Telemundo.us">
-    <title lang="en">Exatlon Estados Unidos</title>
-    <sub-title lang="en">Season 11 Episode 21</sub-title>
-    <desc lang="en">Un reality show de supervivencia deportiva extrema, en el que dos equipos luchan como héroes y se enfrentan en diferentes desafíos en varias ciudades de los Estados Unidos y pondrán a prueba todas su</desc>
-    <category lang="en">Action &amp; Adventure</category>
-    <category lang="en">Game Show</category>
-    <category lang="en">Reality</category>
-    <category lang="en">Sports</category>
-    <episode-num system="xmltv_ns">10.20.0/1</episode-num>
-    <episode-num system="onscreen">S11E21</episode-num>
-  </programme>
-  <programme start="20270102020000 +0000" stop="20270102030000 +0000" channel="Telemundo.us">
-    <title lang="en">Sin Senos Sí Hay Paraíso</title>
-    <sub-title lang="en">Renace la ilusión</sub-title>
-    <desc lang="en">Continuación de una historia polémica en la que una joven que se encargara de demostrar que no es necesario someterse a una cirugía plástica, ni recurrir al dinero fácil, para triunfar y poder sacar a</desc>
-    <category lang="en">Action &amp; Adventure</category>
-    <category lang="en">Suspense</category>
-    <category lang="en">Drama</category>
-    <episode-num system="xmltv_ns">3.28.0/1</episode-num>
-    <episode-num system="onscreen">S04E29</episode-num>
-    <rating system="MPA">
-      <value>V</value>
+  <programme start="20270103062425 +0000" stop="20270103072814 +0000" channel="LoveNature.ca">
+    <title lang="en">WEBS &amp; WINGS: NATURE'S TINY BALLET</title>
+    <sub-title lang="en">A Fly’s Tale</sub-title>
+    <desc lang="en">Learn why nature’s garbage collectors are actually helpers, not nuisances.</desc>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <rating>
+      <value>PG</value>
     </rating>
+    <image>http://d190bhqtoid3b.cloudfront.net/Images/S3/LNENG/HF_A01052801.jpg</image>
   </programme>
-  <programme start="20270102030000 +0000" stop="20270102040000 +0000" channel="Telemundo.us">
-    <title lang="en">Leyla</title>
-  </programme>
-  <programme start="20270102040000 +0000" stop="20270102043500 +0000" channel="Telemundo.us">
-    <title lang="en">Noticias Telemundo</title>
-    <desc lang="en">Julio Vaqueiro presenta Edición Noticias Telemundo, la fuente de información más confiable de la comunidad hispana en Estados Unidos, sus corresponsales ofrecen las últimas noticias y entrevistas.</desc>
-  </programme>
-  <programme start="20270102043500 +0000" stop="20270102050000 +0000" channel="Telemundo.us">
-    <title lang="en">Noticias Telemundo en la noche</title>
-    <desc lang="en">Noticias Telemundo en la Noche presenta las últimas noticias de Estados Unidos y el mundo. Arantxa Loizaga trae la información más relevante de todo lo que necesita saber al final del día.</desc>
-  </programme>
-  <programme start="20270102050000 +0000" stop="20270102053000 +0000" channel="Telemundo.us">
-    <title lang="en">El Pelotazo</title>
-    <desc lang="en">La nueva y refrescante apuesta de Telemundo Deportes: cobertura completa de los mejores eventos, invitados y mucha polémica; el seguimiento detallado de equipos, jugadores y partidos más destacados.</desc>
-  </programme>
-  <programme start="20270102053000 +0000" stop="20270102060000 +0000" channel="Telemundo.us">
-    <title lang="en">Caso cerrado</title>
-    <desc lang="en">La abogada Ana María Polo resuelve toda clase problemas y conflictos, investigando cada uno de ellos para encontrar la mejor solución, viéndose envuelta en algunas ocasiones en las escandalosas batall</desc>
-    <rating system="MPA">
-      <value>L</value>
+  <programme start="20270103072814 +0000" stop="20270103083020 +0000" channel="LoveNature.ca">
+    <title lang="en">Planet Weird</title>
+    <sub-title lang="en">Sidekicks</sub-title>
+    <desc lang="en">Probe strange alliances and partnerships that ensure mutual success in the wild.</desc>
+    <date>20250301</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
+    <episode-num system="onscreen">S01E04</episode-num>
+    <rating>
+      <value>PG</value>
     </rating>
+    <image>https://image.tmdb.org/t/p/original/7M2ZF8NKCtJHuRzKGTFaI8lhVGG.jpg</image>
+  </programme>
+  <programme start="20270103083020 +0000" stop="20270103093035 +0000" channel="LoveNature.ca">
+    <title lang="en">Waterworld Africa</title>
+    <sub-title lang="en">Wetland Wonder</sub-title>
+    <desc lang="en">Discover the challenges of South Africa’s greatest wetland, Lake St. Lucia.</desc>
+    <date>20160910</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.7.0/1</episode-num>
+    <episode-num system="onscreen">S01E08</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>https://metadata-static.plex.tv/9/gracenote/99ed0902c28c6e4cbb4b76d46f79b120.jpg</image>
+  </programme>
+  <programme start="20270103093035 +0000" stop="20270103103045 +0000" channel="LoveNature.ca">
+    <title lang="en">Waterworld Africa</title>
+    <sub-title lang="en">Source to Sea</sub-title>
+    <desc lang="en">Follow a river’s epic quest past myriad landscapes to find the Indian ocean.</desc>
+    <date>20160903</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.6.0/1</episode-num>
+    <episode-num system="onscreen">S01E07</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>https://metadata-static.plex.tv/e/gracenote/eb2b60a30039dd623018d14c02f00c22.jpg</image>
+  </programme>
+  <programme start="20270103103045 +0000" stop="20270103110000 +0000" channel="LoveNature.ca">
+    <title lang="en">Strange Creatures</title>
+    <sub-title lang="en">Chemical Weapons</sub-title>
+    <desc lang="en">Check out the killer tools of cuttlefish, giant centipedes, and other hunters.</desc>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">1.0.0/1</episode-num>
+    <episode-num system="onscreen">S02E01</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>http://d190bhqtoid3b.cloudfront.net/Images/S3/LNENG/HF_A01058724.jpg</image>
+  </programme>
+  <programme start="20270103110000 +0000" stop="20270103120018 +0000" channel="LoveNature.ca">
+    <title lang="en">Guardians Of The Wild</title>
+    <sub-title lang="en">Elephant Rescue</sub-title>
+    <desc lang="en">Watch three orphaned elephants learn the skills needed to survive in the bush.</desc>
+    <date>20160924</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>https://metadata-static.plex.tv/a/cb525b2a0e/ab47f18563d4fbe9f96c3802e874e6df.jpg</image>
+  </programme>
+  <programme start="20270103120018 +0000" stop="20270103130035 +0000" channel="LoveNature.ca">
+    <title lang="en">Guardians Of The Wild</title>
+    <sub-title lang="en">Camp Phoenix Herd</sub-title>
+    <desc lang="en">Meet young orphaned elephant Tafika as he reaches a big choice in his training.</desc>
+    <date>20161001</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>https://metadata-static.plex.tv/2/cb525b2a0e/2762802b143a5d07e34753c84af526da.jpg</image>
+  </programme>
+  <programme start="20270103130035 +0000" stop="20270103140330 +0000" channel="LoveNature.ca">
+    <title lang="en">Wild Hunters</title>
+    <sub-title lang="en">Cats</sub-title>
+    <desc lang="en">See how wildcats’ strength and agility make them deadly killing machines.</desc>
+    <date>20190804</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>https://image.tmdb.org/t/p/original/vdEiE3AEO3iajn37jO1EgpAvVZP.jpg</image>
+  </programme>
+  <programme start="20270103140330 +0000" stop="20270103150622 +0000" channel="LoveNature.ca">
+    <title lang="en">Wild Hunters</title>
+    <sub-title lang="en">Reptiles</sub-title>
+    <desc lang="en">Learn how the crocodile has maintained its status as a great aquatic predator.</desc>
+    <date>20190811</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>https://image.tmdb.org/t/p/original/vAndTb0fRuXpl4N3VvQrsag5AFo.jpg</image>
+  </programme>
+  <programme start="20270103150622 +0000" stop="20270103161032 +0000" channel="LoveNature.ca">
+    <title lang="en">Wild Hunters</title>
+    <sub-title lang="en">Snakes</sub-title>
+    <desc lang="en">See how the venomous bites and suffocating embraces of snakes turn lethal.</desc>
+    <date>20190818</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>https://image.tmdb.org/t/p/original/6fTG6CNuogHdkRCQD1BS9cDnzjI.jpg</image>
+  </programme>
+  <programme start="20270103161032 +0000" stop="20270103171305 +0000" channel="LoveNature.ca">
+    <title lang="en">Wild Hunters</title>
+    <sub-title lang="en">Wolves and Jackals</sub-title>
+    <desc lang="en">Explore how wolf packs work together to become extreme hunting machines.</desc>
+    <date>20190825</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.3.0/1</episode-num>
+    <episode-num system="onscreen">S01E04</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>https://metadata-static.plex.tv/4/gracenote/444604419d9220348d6331255f63e1d4.jpg</image>
+  </programme>
+  <programme start="20270103171305 +0000" stop="20270103181628 +0000" channel="LoveNature.ca">
+    <title lang="en">Wild Hunters</title>
+    <sub-title lang="en">Bears</sub-title>
+    <desc lang="en">See how the changing seasons drive bears to extreme behaviour.</desc>
+    <date>20190901</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.4.0/1</episode-num>
+    <episode-num system="onscreen">S01E05</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>https://metadata-static.plex.tv/a/gracenote/a12a691cdfc8818b4ebc7dae621c2cfc.jpg</image>
+  </programme>
+  <programme start="20270103181628 +0000" stop="20270103191900 +0000" channel="LoveNature.ca">
+    <title lang="en">Wild Hunters</title>
+    <sub-title lang="en">Fish</sub-title>
+    <desc lang="en">Travel from oceans to rivers to witness aquatic predators in action.</desc>
+    <date>20190908</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.5.0/1</episode-num>
+    <episode-num system="onscreen">S01E06</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>https://metadata-static.plex.tv/4/gracenote/4a66bc39b45143bf3d3be0400659243b.jpg</image>
+  </programme>
+  <programme start="20270103191900 +0000" stop="20270103202423 +0000" channel="LoveNature.ca">
+    <title lang="en">Wild Hunters</title>
+    <sub-title lang="en">Spiders and Scorpions</sub-title>
+    <desc lang="en">See how arachnids use strong senses and lethal weapons to trap and poison prey.</desc>
+    <date>20190922</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.7.0/1</episode-num>
+    <episode-num system="onscreen">S01E08</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>https://metadata-static.plex.tv/8/gracenote/89ec27488292d718c1e0f93b3ff0fb00.jpg</image>
+  </programme>
+  <programme start="20270103202423 +0000" stop="20270103212846 +0000" channel="LoveNature.ca">
+    <title lang="en">HF_A01059144</title>
+    <category lang="en">Explore</category>
+    <image>https://provider-static.plex.tv/epg/images/thumbnails/LoveNature_Artwork_Vertical.jpg</image>
+  </programme>
+  <programme start="20270103212846 +0000" stop="20270103223150 +0000" channel="LoveNature.ca">
+    <title lang="en">Pride Rules</title>
+    <sub-title lang="en">Einstein Must Go!</sub-title>
+    <desc lang="en">Learn how the pride handles a four-year-old male who has overstayed his welcome.</desc>
+    <date>20250313</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.0.0/1</episode-num>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>https://image.tmdb.org/t/p/original/uWElbqwA5rrlRhjQGtrPT67Uaed.jpg</image>
+  </programme>
+  <programme start="20270103223150 +0000" stop="20270103233408 +0000" channel="LoveNature.ca">
+    <title lang="en">Pride Rules</title>
+    <sub-title lang="en">Adapt or Die</sub-title>
+    <desc lang="en">Watch Einstein try to go solo as drought and violence thin the pride’s ranks.</desc>
+    <date>20250314</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.1.0/1</episode-num>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>https://image.tmdb.org/t/p/original/gpteCBd5kFdaFqo8mR4fwPfZ3pK.jpg</image>
+  </programme>
+  <programme start="20270103233408 +0000" stop="20270104003819 +0000" channel="LoveNature.ca">
+    <title lang="en">Wild Hunters</title>
+    <sub-title lang="en">Snakes</sub-title>
+    <desc lang="en">See how the venomous bites and suffocating embraces of snakes turn lethal.</desc>
+    <date>20190818</date>
+    <category lang="en">Explore</category>
+    <episode-num system="xmltv_ns">0.2.0/1</episode-num>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <rating>
+      <value>PG</value>
+    </rating>
+    <image>https://image.tmdb.org/t/p/original/6fTG6CNuogHdkRCQD1BS9cDnzjI.jpg</image>
   </programme>
   <programme start="20270102060000 +0000" stop="20270102070000 +0000" channel="Telemundo.us">
     <title lang="en">Acércate a Rocio</title>
@@ -2052,5 +1983,153 @@
     <rating system="MPA">
       <value>L</value>
     </rating>
+  </programme>
+  <programme start="20270103073000 +0000" stop="20270103093000 +0000" channel="Telemundo.us">
+    <title lang="en">Mi querido viejo</title>
+    <desc lang="en">Un hombre, que está obsesionado con la fama y la gloria y lucha para abrirse camino, se da cuenta que ha perdido lo más importante que tenía en la vida, el amor de su hijo, debe hacer algo para recupe</desc>
+    <rating system="MPA">
+      <value>D</value>
+    </rating>
+  </programme>
+  <programme start="20270103093000 +0000" stop="20270103100000 +0000" channel="Telemundo.us">
+    <title lang="en">Noticias Telemundo Fin de semana</title>
+    <desc lang="en">Noticias Telemundo Fin de Semana es la fuente de información más confiable de la comunidad hispana en los Estados Unidos, su galardonado equipo de corresponsales ofrece los últimos acontecimientos.</desc>
+  </programme>
+  <programme start="20270103100000 +0000" stop="20270103103000 +0000" channel="Telemundo.us">
+    <title lang="en">Caso cerrado</title>
+    <desc lang="en">Yuly quiere emanciparse de su mamá y que además corra con sus gastos, porque la espía, usa unos lentes que en realidad tienen una cámara secreta con la que graba todos sus movimientos.</desc>
+    <rating system="MPA">
+      <value>L</value>
+    </rating>
+  </programme>
+  <programme start="20270103103000 +0000" stop="20270103110000 +0000" channel="Telemundo.us">
+    <title lang="en">Programa pagado</title>
+    <desc lang="en">Espacio dedicado a la publicidad de productos comerciales patrocinados por diferentes compañías.</desc>
+  </programme>
+  <programme start="20270103110000 +0000" stop="20270103113000 +0000" channel="Telemundo.us">
+    <title lang="en">Programa pagado</title>
+    <desc lang="en">Espacio dedicado a la publicidad de productos comerciales patrocinados por diferentes compañías.</desc>
+  </programme>
+  <programme start="20270103113000 +0000" stop="20270103120000 +0000" channel="Telemundo.us">
+    <title lang="en">Programa pagado</title>
+    <desc lang="en">Espacio dedicado a la publicidad de productos comerciales patrocinados por diferentes compañías.</desc>
+  </programme>
+  <programme start="20270103120000 +0000" stop="20270103123000 +0000" channel="Telemundo.us">
+    <title lang="en">Programa pagado</title>
+    <desc lang="en">Espacio dedicado a la publicidad de productos comerciales patrocinados por diferentes compañías.</desc>
+  </programme>
+  <programme start="20270103123000 +0000" stop="20270103130000 +0000" channel="Telemundo.us">
+    <title lang="en">Network Paid Programming</title>
+  </programme>
+  <programme start="20270103130000 +0000" stop="20270103133000 +0000" channel="Telemundo.us">
+    <title lang="en">Pequeños en la naturaleza</title>
+    <desc lang="en">Las más curiosas y fascinantes crías de los animales que habitan el planeta superan los desafíos ambientales, establecen estrechas relaciones con sus padres en el reino animal, y aprenden, mientras ju</desc>
+  </programme>
+  <programme start="20270103133000 +0000" stop="20270103140000 +0000" channel="Telemundo.us">
+    <title lang="en">Earth Odyssey with Dylan Dreyer</title>
+    <sub-title lang="en">Los animales emblemáticos de India</sub-title>
+    <desc lang="en">Majestuosos mamíferos como el rinoceronte, el elefante indio y el escurridizo panda rojo habitan diversos ecosistemas que convierten a India en uno de los refugios más fascinantes del planeta.</desc>
+    <category lang="en">Documentary</category>
+    <category lang="en">Action &amp; Adventure</category>
+    <episode-num system="xmltv_ns">7.5.0/1</episode-num>
+    <episode-num system="onscreen">S08E06</episode-num>
+  </programme>
+  <programme start="20270103140000 +0000" stop="20270103143000 +0000" channel="Telemundo.us">
+    <title lang="en">Harlem Globetrotters: Play It Forward</title>
+    <sub-title lang="en">Junto a tiburones ballena</sub-title>
+    <desc lang="en">Los Globetrotters llevan a veteranos previamente heridos a nadar con tiburones ballena en Atlanta; el grupo decide actualizar el tema musical Globetrotter utilizando un programa de educación artística</desc>
+    <category lang="en">Reality</category>
+    <episode-num system="xmltv_ns">0.13.0/1</episode-num>
+    <episode-num system="onscreen">S01E14</episode-num>
+  </programme>
+  <programme start="20270103143000 +0000" stop="20270103150000 +0000" channel="Telemundo.us">
+    <title lang="en">Explorando Estados Unidos</title>
+    <desc lang="en">Kelsey Grammer viaja por todo el país celebrando la historia estadounidense, explorando las personas, lugares e ideas que dieron forma a nuestra nación.</desc>
+  </programme>
+  <programme start="20270103150000 +0000" stop="20270103153000 +0000" channel="Telemundo.us">
+    <title lang="en">Mutual of Omaha's Reino Animal: Protegiendo La Naturaleza</title>
+    <desc lang="en">En las costas de California, Peter y Dr. Rae estudian a tiburones blancos que invaden el territorio de las nutrias marinas y ayudan en la recuperación de estas especies en hábitats restaurados.</desc>
+  </programme>
+  <programme start="20270103153000 +0000" stop="20270103160000 +0000" channel="Telemundo.us">
+    <title lang="en">Mutual of Omaha's Reino Animal: Protegiendo La Naturaleza</title>
+    <desc lang="en">La Gran Barrera de Coral, la estructura viviente más grande del planeta revela su belleza y fragilidad mientras avanzan proyectos para restaurar corales y rehabilitar tortugas marinas heridas.</desc>
+  </programme>
+  <programme start="20270103160000 +0000" stop="20270103183000 +0000" channel="Telemundo.us">
+    <title lang="en">Fútbol de Inglaterra</title>
+    <desc lang="en">Tottenham Hotspur vs Manchester City desde Etihad Stadium</desc>
+  </programme>
+  <programme start="20270103183000 +0000" stop="20270103190000 +0000" channel="Telemundo.us">
+    <title lang="en">Tercer Tiempo</title>
+    <desc lang="en">Revive los goles y las mejores jugadas de cada jornada. Análisis y las reacciones de los protagonistas en Tercer Tiempo, con lo mejor de la Premier League, Bundesliga y Serie A.</desc>
+  </programme>
+  <programme start="20270103190000 +0000" stop="20270103193000 +0000" channel="Telemundo.us">
+    <title lang="en">Fútbol Estelar</title>
+    <desc lang="en">Todo el fútbol europeo en un solo lugar. Goles, mejores jugadas, noticias, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
+  </programme>
+  <programme start="20270103193000 +0000" stop="20270103220000 +0000" channel="Telemundo.us">
+    <title lang="en">Fútbol de Italia Serie A</title>
+    <desc lang="en">Juventus vs Bologna desde Stadio Renato Dall'Ara</desc>
+  </programme>
+  <programme start="20270103220000 +0000" stop="20270103230000 +0000" channel="Telemundo.us">
+    <title lang="en">Acércate a Rocio</title>
+    <desc lang="en">Norma está preocupada y molesta porque su hija Liz vende fotos íntimas e involucra a su hermana menor. La joven, por su parte, solo le interesa el dinero, sin importar el riesgo.</desc>
+    <rating system="MPA">
+      <value>D</value>
+    </rating>
+  </programme>
+  <programme start="20270103230000 +0000" stop="20270103233000 +0000" channel="Telemundo.us">
+    <title lang="en">Caso cerrado</title>
+    <desc lang="en">La abogada Ana María Polo resuelve toda clase problemas y conflictos, investigando cada uno de ellos para encontrar la mejor solución, viéndose envuelta en algunas ocasiones en las escandalosas batall</desc>
+    <rating system="MPA">
+      <value>L</value>
+    </rating>
+  </programme>
+  <programme start="20270103233000 +0000" stop="20270104000000 +0000" channel="Telemundo.us">
+    <title lang="en">Noticias Telemundo Fin de semana</title>
+    <desc lang="en">Noticias Telemundo Fin de Semana es la fuente de información más confiable de la comunidad hispana en los Estados Unidos, su galardonado equipo de corresponsales ofrece los últimos acontecimientos.</desc>
+  </programme>
+  <programme start="20270104000000 +0000" stop="20270104005800 +0000" channel="Telemundo.us">
+    <title lang="en">Exatlon Estados Unidos</title>
+    <sub-title lang="en">Season 11 Episode 22</sub-title>
+    <desc lang="en">Un reality show de supervivencia deportiva extrema, en el que dos equipos luchan como héroes y se enfrentan en diferentes desafíos en varias ciudades de los Estados Unidos y pondrán a prueba todas su</desc>
+    <category lang="en">Action &amp; Adventure</category>
+    <category lang="en">Game Show</category>
+    <category lang="en">Reality</category>
+    <category lang="en">Sports</category>
+    <episode-num system="xmltv_ns">10.21.0/1</episode-num>
+    <episode-num system="onscreen">S11E22</episode-num>
+  </programme>
+  <programme start="20270104005800 +0000" stop="20270104030000 +0000" channel="Telemundo.us">
+    <title lang="en">Exatlon Estados Unidos</title>
+    <sub-title lang="en">Season 11 Episode 22</sub-title>
+    <desc lang="en">Un reality show de supervivencia deportiva extrema, en el que dos equipos luchan como héroes y se enfrentan en diferentes desafíos en varias ciudades de los Estados Unidos y pondrán a prueba todas su</desc>
+    <category lang="en">Action &amp; Adventure</category>
+    <category lang="en">Game Show</category>
+    <category lang="en">Reality</category>
+    <category lang="en">Sports</category>
+    <episode-num system="xmltv_ns">10.21.0/1</episode-num>
+    <episode-num system="onscreen">S11E22</episode-num>
+  </programme>
+  <programme start="20270104030000 +0000" stop="20270104040000 +0000" channel="Telemundo.us">
+    <title lang="en">Pica y se extiende</title>
+    <desc lang="en">Lo picante, sexy y controversial de La Casa de los Famosos, lo mejor del entretenimiento, presentaciones en vivo y las celebridades que formaron parte del reality más popular de la televisión.</desc>
+  </programme>
+  <programme start="20270104040000 +0000" stop="20270104043000 +0000" channel="Telemundo.us">
+    <title lang="en">Noticias Telemundo Fin de semana</title>
+    <desc lang="en">Noticias Telemundo Fin de Semana es la fuente de información más confiable de la comunidad hispana en los Estados Unidos, su galardonado equipo de corresponsales ofrece los últimos acontecimientos.</desc>
+  </programme>
+  <programme start="20270104043000 +0000" stop="20270104050000 +0000" channel="Telemundo.us">
+    <title lang="en">Noticias Telemundo Fin de semana</title>
+    <desc lang="en">Noticias Telemundo Fin de Semana es la fuente de información más confiable de la comunidad hispana en los Estados Unidos, su galardonado equipo de corresponsales ofrece los últimos acontecimientos.</desc>
+  </programme>
+  <programme start="20270104050000 +0000" stop="20270104053000 +0000" channel="Telemundo.us">
+    <title lang="en">El Pelotazo</title>
+    <desc lang="en">La nueva y refrescante apuesta de Telemundo Deportes: cobertura completa de los mejores eventos, invitados y mucha polémica; el seguimiento detallado de equipos, jugadores y partidos más destacados.</desc>
+  </programme>
+  <programme start="20270104053000 +0000" stop="20270104073000 +0000" channel="Telemundo.us">
+    <title lang="en">Fast &amp; Furious</title>
+    <desc lang="en">El agente Brian O'Conner descubre que el ex convicto fugitivo Dom Toretto ha llegado a Los Ángeles para descubrir la verdad tras el crimen de alto perfil cometido por un enemigo común, y pronto deben</desc>
+    <category lang="en">Action &amp; Adventure</category>
+    <category lang="en">Suspense</category>
   </programme>
 </tv>
